@@ -1,0 +1,76 @@
+order,decision,reason
+1,exclude,primary outcome continuous
+2,exclude,primary outcome continuous
+3,exclude,three arms
+4,exclude,primary outcome continuous
+5,include,
+6,exclude,cluster randomised (GPs)
+7,exclude,primary outcome continuous
+8,exclude,primary outcome continuous
+9,exclude,primary outcome continuous
+10,include,
+11,include,
+12,include,
+13,exclude,primary outcome continuous
+14,exclude,extension study; primary outcome continuous
+15,include,
+16,include,
+17,include,
+18,include,
+19,include,
+20,include,
+21,exclude,primary outcome continuous
+22,exclude,primary outcome continuous
+23,exclude,primary outcome continuous
+24,include,
+25,include,
+26,exclude,primary outcome time-to-event
+27,include,
+28,include,
+29,exclude,primary outcome continuous
+30,exclude,primary outcome continuous
+31,include,
+32,exclude,primary outcome continuous
+33,exclude,primary outcome continuous
+34,include,
+35,include,
+36,include,
+37,include,
+38,exclude,primary outcome continuous
+39,exclude,long-term follow-up report; primary outcome time-to-event
+40,include,
+41,exclude,primary outcome continuous
+42,exclude,primary outcome continuous
+43,include,
+44,exclude,primary outcome continuous
+45,exclude,not a randomised comparison (cohort)
+46,include,
+47,exclude,primary outcome continuous
+48,exclude,primary effect time-to-event (hazard ratio)
+49,exclude,primary outcome continuous
+50,exclude,primary effect time-to-event (hazard ratio)
+51,include,
+52,include,
+53,include,
+54,include,
+55,exclude,primary effect reported as vaccine efficacy only
+56,exclude,economic evaluation alongside trial
+57,exclude,primary outcome continuous
+58,exclude,primary outcome continuous
+59,exclude,primary outcome continuous
+60,exclude,three arms
+61,exclude,three arms
+62,exclude,primary outcome time-to-event
+63,include,
+64,include,
+65,exclude,three arms
+66,exclude,primary outcome continuous
+67,exclude,primary outcome time-to-event
+68,exclude,primary outcome continuous
+69,exclude,primary outcome continuous
+70,exclude,no per-arm results for the primary outcome
+71,include,
+72,exclude,primary outcome ordinal
+73,exclude,primary outcome continuous
+74,exclude,secondary analysis; win ratio
+75,include,

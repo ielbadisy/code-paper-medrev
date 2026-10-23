@@ -1,0 +1,5 @@
+protocol.md
+*.log
+.Rhistory
+.RData
+.Rproj.user/
