@@ -169,3 +169,40 @@ writeLines(c("\\begin{tabular}{@{}lcccc@{}}", "\\toprule",
                      pct(w[["correct.codex medrev"]]), pct(w[["correct.codex naive"]])),
              "\\bottomrule", "\\end{tabular}"), "manuscript/tables/tabS1.tex")
 writeLines(capture.output(sessionInfo()), "results/session-info.txt")
+
+# ---- numbers.tex: every number cited in the manuscript text, as LaTeX macros ----------
+TL <- c(claude = "Cl", codex = "Gp"); AL <- c(medrev = "M", naive = "P")
+mac <- character()
+def <- function(name, val) mac <<- c(mac, sprintf("\\newcommand{\\%s}{%s}", name, val))
+for (j in 1:4) with(CELLS[j, ], {
+  k <- paste0(TL[tool], AL[arm])
+  a <- x$accuracy[x$accuracy$tool == tool & x$accuracy$arm == arm, ]
+  def(paste0("acc", k), sprintf("%s\\%% (95\\%% CI %s--%s)", pct(a$est), pct(a$lo), pct(a$hi)))
+  def(paste0("exact", k), paste0(pct(get(x$trial_exact, "est", tool, arm)), "\\%"))
+  e <- s$error[s$tool == tool & s$arm == arm]
+  def(paste0("notabs", k), sum(e %in% c("hallucination", "derived value", "value not in source")))
+  def(paste0("omit", k), sum(e %in% "omission")); def(paste0("wrong", k), sum(e %in% "wrong value"))
+  def(paste0("swap", k), sum(e %in% "arm swap"))
+  for (m in c("as_written", "null_when_absent", "vocab", "completeness"))
+    def(paste0(gsub("_", "", m), k), paste0(pct(get(fid, m, tool, arm)), "\\%"))
+  def(paste0("grounded", k), paste0(pct(get(fid, "grounded", tool, arm)), "\\%"))
+  def(paste0("agree", k), paste0(pct(get(x$agreement, "value", tool, arm)), "\\%"))
+  def(paste0("kappa", k), formatC(get(x$kappa, "kappa", tool, arm), format = "f", digits = 2))
+  def(paste0("check", k), formatC(get(x$burden, "to_check_per_trial", tool, arm), format = "f", digits = 2))
+  def(paste0("tok", k), round(get(x$verbosity, "output_tokens", tool, arm)))
+  def(paste0("sec", k), formatC(get(x$verbosity, "seconds", tool, arm), format = "f", digits = 1))
+  def(paste0("outside", k), paste0(pct(get(x$verbosity, "any_outside", tool, arm), 0), "\\%"))
+})
+for (t in names(TL)) with(d[d$tool == t, ], {
+  def(paste0("diff", TL[t]), sprintf("%s percentage points (95\\%% CI %s to %s)", pct(diff), pct(lo), pct(hi)))
+  def(paste0("mcn", TL[t]), formatC(mcnemar_p, format = "f", digits = 3))
+})
+det <- read.csv("results/tab-detect.csv")
+def("flagsTotal", sum(det$flagged)); def("errMedrev", sum(det$errors))
+def("resid", sprintf("%s--%s\\%%", pct(min(det$residual_error)), pct(max(det$residual_error))))
+def("nValues", NV); def("nCalls", nrow(read.csv("results/calls.csv")))
+def("seedSwapVis", sprintf("%d of %d", sd$eligible.detected[sd$type == "arm_swap"], sd$eligible.n[sd$type == "arm_swap"]))
+def("seedSwapAll", sprintf("%d of %d", sd$detected.detected[sd$type == "arm_swap"], sd$detected.n[sd$type == "arm_swap"]))
+def("seedOther", sum(sd$detected.detected[sd$type != "arm_swap"]))
+def("seedOtherN", sum(sd$detected.n[sd$type != "arm_swap"]))
+writeLines(mac, "manuscript/numbers.tex")
