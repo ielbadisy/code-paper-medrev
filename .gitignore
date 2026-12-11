@@ -12,3 +12,6 @@ manuscript/*.fls
 manuscript/*.out
 manuscript/*.run.xml
 results/archive/
+results/runs/
+results/smoke/
+results/*.log
