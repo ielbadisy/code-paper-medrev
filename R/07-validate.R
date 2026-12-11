@@ -1,10 +1,10 @@
-# 06-validate.R: deterministic checks of medrev, no model (protocol section 5).
+# 07-validate.R: deterministic checks of medrev, no model (protocol section 5).
 # (a) effect sizes from medrev's internals vs metafor::escalc() on the gold counts,
 #     and CI-derived log effects vs a hand formula;
 # (b) seeded-error test of verify(): corrupt correct medrev-arm extractions, re-run verify().
 #     arm_swap exchanges whole e/c objects (value and quote), so only the
 #     effect_direction rule can see it, and only when the reported CI excludes 1.
-# Input:  data/gold.csv, data/candidates.csv, results/runs/<tool>-medrev-r*.rds
+# Input:  data/gold.csv, data/candidates.csv, results/extractions.csv, results/issues.csv
 # Output: results/tab-escalc.csv, results/tab-seeded.csv
 
 suppressMessages(library(medrev))
@@ -83,18 +83,20 @@ flagged <- function(row, o) {
   c(detected = nrow(iss) > 0, checks = paste(sort(unique(iss$check)), collapse = ";"))
 }
 
-runs <- list.files("results/runs", "-medrev-r\\d\\.rds$", full.names = TRUE)
-pool <- do.call(rbind, lapply(runs, function(f) {
-  x <- readRDS(f); d <- as.data.frame(x$insights); i <- as.data.frame(x$issues)
-  bad <- i$record_id[i$severity %in% c("error", "warning")]
-  d <- d[!d$record_id %in% bad & !is.na(d$data), ]; d$run <- basename(f); d
-}))
+ext <- read.csv("results/extractions.csv")
+iss <- read.csv("results/issues.csv")
+bad <- with(iss[iss$severity %in% c("error", "warning"), ], paste(tool, rep, order))
+ext$order <- gold$order[match(ext$record_id, gold$record_id)]
+pool <- transform(ext[!paste(ext$tool, ext$rep, ext$order) %in% bad & !is.na(ext$data), ],
+                  run = paste(tool, rep), text = NA_character_)
+pool <- pool[c(.mr_cols <- c("insight_id", "type", "record_id", "chunk_ids", "n_chunks", "text", "data",
+                             "model", "at"), "run")]
 TYPES <- c(number = 50, quote = 50, ci_swap = 50, events_n = 50, arm_swap = 50)
 seeded <- do.call(rbind, lapply(names(TYPES), function(type) {
   out <- list()
   for (i in sample(nrow(pool), nrow(pool) * 4, replace = TRUE)) {
     if (length(out) == TYPES[[type]]) break
-    row <- pool[i, setdiff(names(pool), "run")]
+    row <- pool[i, .mr_cols]
     o <- jsonlite::fromJSON(row$data, simplifyVector = FALSE)
     o2 <- corrupt(o, gold[gold$record_id == row$record_id, ], type)
     if (is.null(o2) || !identical(flagged(row, o)[["detected"]], "FALSE")) next
