@@ -23,11 +23,25 @@ log_call <- function(tool, model, prompt_tokens, output_tokens, seconds, respons
     response = response, stringsAsFactors = FALSE)
 }
 
-run_cli <- function(cmd, args, input) {
+# Empty output means the CLI failed (usage limit, network), not a model answer:
+# retry with backoff, then stop so a failed call never enters the results.
+run_cli <- function(cmd, args, input, tries = 4L) {
   pf <- tempfile(fileext = ".txt"); writeLines(input, pf, useBytes = TRUE)
   on.exit(unlink(pf))
-  out <- suppressWarnings(system2(cmd, args, stdin = pf, stdout = TRUE, stderr = FALSE))
-  paste(out, collapse = "\n")
+  for (i in seq_len(tries)) {
+    out <- paste(suppressWarnings(system2(cmd, args, stdin = pf, stdout = TRUE, stderr = FALSE)),
+                 collapse = "\n")
+    if (ok_out(cmd, out)) return(out)
+    Sys.sleep(30 * i)
+  }
+  stop(cmd, " returned no usable output after ", tries, " tries")
+}
+
+ok_out <- function(cmd, out) {
+  if (!nzchar(trimws(out))) return(FALSE)
+  if (cmd != "claude") return(grepl('"agent_message"', out, fixed = TRUE))
+  j <- tryCatch(jsonlite::fromJSON(out, simplifyVector = FALSE), error = function(e) list())
+  !isTRUE(j$is_error) && nzchar(j$result %||% "")
 }
 
 claude_cli <- function(model = .models$claude$model) {
