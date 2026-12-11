@@ -2,6 +2,8 @@
 # (a) effect sizes from medrev's internals vs metafor::escalc() on the gold counts,
 #     and CI-derived log effects vs a hand formula;
 # (b) seeded-error test of verify(): corrupt correct medrev-arm extractions, re-run verify().
+#     arm_swap exchanges whole e/c objects (value and quote), so only the
+#     effect_direction rule can see it, and only when the reported CI excludes 1.
 # Input:  data/gold.csv, data/candidates.csv, results/runs/<tool>-medrev-r*.rds
 # Output: results/tab-escalc.csv, results/tab-seeded.csv
 
@@ -64,6 +66,11 @@ corrupt <- function(o, g, type) switch(type,
     if (!ok_val(o, g, "ci_low") || !ok_val(o, g, "ci_high")) return(NULL)
     tmp <- o$ci_low; o$ci_low <- o$ci_high; o$ci_high <- tmp; o
   },
+  arm_swap = {
+    f4 <- c("events_e", "n_e", "events_c", "n_c")
+    if (!all(vapply(f4, function(k) ok_val(o, g, k), TRUE))) return(NULL)
+    o[f4] <- o[c("events_c", "n_c", "events_e", "n_e")]; o
+  },
   events_n = {
     arm <- sample(c("e", "c"), 1); ev <- paste0("events_", arm); n <- paste0("n_", arm)
     if (!ok_val(o, g, ev) || !ok_val(o, g, n)) return(NULL)
@@ -82,7 +89,7 @@ pool <- do.call(rbind, lapply(runs, function(f) {
   bad <- i$record_id[i$severity %in% c("error", "warning")]
   d <- d[!d$record_id %in% bad & !is.na(d$data), ]; d$run <- basename(f); d
 }))
-TYPES <- c(number = 50, quote = 50, ci_swap = 50, events_n = 50)
+TYPES <- c(number = 50, quote = 50, ci_swap = 50, events_n = 50, arm_swap = 50)
 seeded <- do.call(rbind, lapply(names(TYPES), function(type) {
   out <- list()
   for (i in sample(nrow(pool), nrow(pool) * 4, replace = TRUE)) {
@@ -96,7 +103,14 @@ seeded <- do.call(rbind, lapply(names(TYPES), function(type) {
   }
   do.call(rbind, out)
 }))
+# A swap is visible to effect_direction only for a ratio whose CI excludes 1.
+gs <- gold[match(seeded$record_id, gold$record_id), ]
+seeded$eligible <- seeded$type != "arm_swap" |
+  (gs$measure %in% c("OR", "RR", "HR") & (gs$ci_low > 1 | gs$ci_high < 1) %in% TRUE)
 write.csv(seeded, "results/seeded-errors.csv", row.names = FALSE)
-tab <- aggregate(detected ~ type, transform(seeded, detected = detected == "TRUE"),
-                 function(x) c(n = length(x), detected = sum(x), rate = mean(x)))
-write.csv(do.call(data.frame, tab), "results/tab-seeded.csv", row.names = FALSE)
+sd <- transform(seeded, detected = detected == "TRUE")
+rate <- function(x) c(n = length(x), detected = sum(x), rate = mean(x))
+tab <- merge(do.call(data.frame, aggregate(detected ~ type, sd, rate)),
+             setNames(do.call(data.frame, aggregate(detected ~ type, sd[sd$eligible, ], rate)),
+                      c("type", "eligible.n", "eligible.detected", "eligible.rate")))
+write.csv(tab, "results/tab-seeded.csv", row.names = FALSE)

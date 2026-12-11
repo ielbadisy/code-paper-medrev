@@ -104,7 +104,7 @@ agree <- aggregate(value ~ tool + arm, agree, mean)
 acc_sd <- aggregate(correct ~ tool + arm, aggregate(correct ~ tool + arm + rep, s, mean), sd)
 # Fleiss kappa for measure across the 3 runs (raters = runs, subjects = trials).
 fleiss <- function(lab) {
-  k <- sort(unique(unlist(lab))); n <- ncol(lab)
+  lab <- trimws(lab); k <- sort(unique(as.vector(lab))); n <- ncol(lab)  # as.matrix pads strings
   cnt <- t(apply(lab, 1, function(z) table(factor(z, k))))
   pj <- colSums(cnt) / sum(cnt); Pi <- (rowSums(cnt^2) - n) / (n * (n - 1))
   (mean(Pi) - sum(pj^2)) / (1 - sum(pj^2))
