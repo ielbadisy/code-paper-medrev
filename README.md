@@ -25,7 +25,7 @@ Rscript R/05-score.R && Rscript R/06-analyse.R && Rscript R/07-validate.R && Rsc
 | 4 | `04-export.R` | `results/runs/*.rds` | `results/calls.csv`, `results/extractions.csv` |
 | 5 | `05-score.R` | `results/calls.csv`, `results/extractions.csv`, `data/` | `results/values.csv`, `results/responses.csv`, `results/issues.csv` |
 | 6 | `06-analyse.R` | step 5 output | `results/tab-*.csv` |
-| 7 | `07-validate.R` | `data/`, `results/extractions.csv`, `results/issues.csv` | `results/tab-escalc.csv`, `results/tab-seeded.csv`, `results/seeded-errors.csv` |
+| 7 | `07-validate.R` | `data/`, `results/extractions.csv`, `results/issues.csv` | `results/tab-escalc.csv`, `results/tab-seeded.csv`, `results/seeded-errors.csv`, `results/tab-hand.csv` |
 | 8 | `08-report.R` | `results/` | figures, tables, `results/session-info.txt` |
 | 9 | `09-prompts.R` | `data/`, `R/form.R` | `results/prompt-medrev.txt`, `results/prompt-plain.txt` |
 
@@ -56,6 +56,6 @@ folder with `Rscript example/medrev-end-to-end.R`; it needs network access and a
 
 ## Software
 
-R 4.5.1, medrev 0.8.4, metafor 4.8.0, basetable 1.5.1. `results/session-info.txt` lists every
+R 4.5.1, medrev 0.8.5, metafor 4.8.0, basetable 1.5.1. `results/session-info.txt` lists every
 package version. Step 5 re-runs `verify()` with the installed medrev on the stored extractions; the
 model outputs are fixed.

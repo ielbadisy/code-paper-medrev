@@ -1,0 +1,3 @@
+"order","field","check","severity","value","message"
+5,"events_e","effect_direction","warning","9","counts favour the other arm than the reported OR 3.53; arms may be swapped"
+51,"ci_low","ratio_nonpositive","error","0","OR must be positive"

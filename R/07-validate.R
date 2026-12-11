@@ -4,8 +4,9 @@
 # (b) seeded-error test of verify(): corrupt correct medrev-arm extractions, re-run verify().
 #     arm_swap exchanges whole e/c objects (value and quote), so only the
 #     effect_direction rule can see it, and only when the reported CI excludes 1.
+# (c) the rules of verify() on the hand-built reference standard, read with manual().
 # Input:  data/gold.csv, data/candidates.csv, results/extractions.csv, results/issues.csv
-# Output: results/tab-escalc.csv, results/tab-seeded.csv
+# Output: results/tab-escalc.csv, results/tab-seeded.csv, results/tab-hand.csv
 
 suppressMessages(library(medrev))
 set.seed(20261211)
@@ -116,3 +117,10 @@ tab <- merge(do.call(data.frame, aggregate(detected ~ type, sd, rate)),
              setNames(do.call(data.frame, aggregate(detected ~ type, sd[sd$eligible, ], rate)),
                       c("type", "eligible.n", "eligible.detected", "eligible.rate")))
 write.csv(tab, "results/tab-seeded.csv", row.names = FALSE)
+
+# (c) data extracted by hand, through the same rules
+hand <- manual(gold[intersect(c("record_id", form("ma", "binary")$field), names(gold))], form("ma", "binary"))
+ih <- as.data.frame(verify(hand))
+write.csv(data.frame(order = gold$order[match(ih$record_id, gold$record_id)],
+                     ih[c("field", "check", "severity", "value", "message")]),
+          "results/tab-hand.csv", row.names = FALSE)
