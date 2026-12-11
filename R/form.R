@@ -1,4 +1,4 @@
-# form.R: the extraction form used by both conditions (sourced by 03-run.R and 05-score.R).
+# form.R: the extraction form of both conditions and the plain prompt (sourced by 03, 05 and 09).
 
 # One study-level form: study characteristics plus the primary binary outcome.
 f <- medrev::form("sr",
@@ -21,3 +21,14 @@ f <- medrev::form("sr",
       "upper bound of its 95% confidence interval",
       "p-value for the primary comparison"),
     choices = c(rep("", 7), "OR;RR;RD;HR;MD;SMD", rep("", 4))))
+
+# The naive arm asks for the same keys with the same descriptions, as a user
+# would write it: no quotes, no null rule, no "as written" rule, no choices.
+naive_prompt <- function(abstract) {
+  d <- as.data.frame(f)
+  paste0(
+    "Extract the following information from this randomized controlled trial ",
+    "abstract and return it as JSON.\n\n",
+    paste(sprintf("- %s: %s", d$field, d$description), collapse = "\n"),
+    "\n\nABSTRACT:\n", abstract)
+}

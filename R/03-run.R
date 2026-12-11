@@ -34,17 +34,6 @@ stopifnot(all(key$record_id %in% as.data.frame(ch)$record_id))
 
 source("R/form.R")  # the extraction form: study characteristics + primary binary outcome
 
-# The naive arm asks for the same keys with the same descriptions, as a user
-# would write it: no quotes, no null rule, no "as written" rule, no choices.
-naive_prompt <- function(abstract) {
-  d <- as.data.frame(f)
-  paste0(
-    "Extract the following information from this randomized controlled trial ",
-    "abstract and return it as JSON.\n\n",
-    paste(sprintf("- %s: %s", d$field, d$description), collapse = "\n"),
-    "\n\nABSTRACT:\n", abstract)
-}
-
 run_medrev <- function(llm) {
   t0 <- Sys.time()
   ins <- extract(ch, llm = llm, form = f, model = tool)
