@@ -1,6 +1,6 @@
-# 05-analyse.R: summary metrics of protocol sections 4 and 6.
-# Input:  results/values.csv, results/responses.csv (from 04-score.R), data/gold.csv
-# Output: results/tab-*.csv (one table per metric family), results/summary.rds
+# 06-analyse.R: summary metrics of protocol sections 4 and 6.
+# Input:  results/values.csv, results/responses.csv (from 05-score.R), data/gold.csv
+# Output: results/tab-*.csv (one table per metric family)
 
 set.seed(20261211)
 v <- read.csv("results/values.csv"); r <- read.csv("results/responses.csv")
@@ -121,4 +121,3 @@ tabs <- list(parse = parse, accuracy = acc, accuracy_field = acc_field, errors =
              agreement = agree, acc_sd = acc_sd, kappa = kap)
 for (n in names(tabs)) write.csv(tabs[[n]], sprintf("results/tab-%s.csv", n),
                                  row.names = n == "errors")
-saveRDS(tabs, "results/summary.rds")
