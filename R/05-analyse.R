@@ -48,7 +48,9 @@ diff <- do.call(rbind, lapply(split(w, w$tool), function(g) {
 # Ratio measures from estimate and CI (log scale, se from the CI width).
 es <- function(est, lo, hi) {
   ok <- !is.na(est) & !is.na(lo) & !is.na(hi) & est > 0 & lo > 0 & hi > lo
-  data.frame(yi = ifelse(ok, log(est), NA), sei = ifelse(ok, (log(hi) - log(lo)) / (2 * qnorm(.975)), NA))
+  yi <- sei <- rep(NA_real_, length(est))
+  yi[ok] <- log(est[ok]); sei[ok] <- (log(hi[ok]) - log(lo[ok])) / (2 * qnorm(.975))
+  data.frame(yi = yi, sei = sei)
 }
 num <- function(fd) {
   x <- s[s$field == fd, c("tool", "arm", "rep", "order", "value")]

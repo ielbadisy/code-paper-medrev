@@ -2,7 +2,7 @@
 # Input:  results/runs/*.rds, data/gold.csv, data/candidates.csv
 # Output: results/values.csv    one row per tool x arm x run x trial x field
 #         results/responses.csv one row per model call (verbosity, cost, time)
-#         results/issues.csv    verify() issues of the medrev arm
+#         results/issues.csv    verify() issues of the medrev arm (re-run with installed medrev)
 # Metric definitions: protocol section 4.
 
 suppressMessages(library(medrev))
@@ -14,6 +14,14 @@ f <- readRDS("results/form.rds")
 gold <- read.csv("data/gold.csv", colClasses = c(registration = "character"))
 cand <- read.csv("data/candidates.csv", colClasses = c(pmid = "character"))
 abstract <- setNames(cand$abstract, cand$order)
+
+# verify() is deterministic, so it is re-run here on the stored extractions with
+# the installed medrev, not read from the run files: flags reflect the released
+# checks, while the model outputs stay fixed.
+s <- cand[cand$order %in% gold$order, ]
+ch <- suppressMessages(chunk(medrev(data.frame(title = s$title, pmid = s$pmid, doi = s$doi,
+                                               journal = s$journal, year = s$year, abstract = s$abstract),
+                                    source = "europepmc"), size = 2000, overlap = 100, which = "all"))
 
 scored <- c("registration", "n_total", "events_e", "n_e", "events_c", "n_c",
             "measure", "estimate", "ci_low", "ci_high", "p_value")
@@ -62,6 +70,7 @@ for (fl in files) {
       quote = vapply(f$field, function(fd) if (is.null(o)) NA_character_ else as.character(o[[fd]]$quote), ""),
       parsed = !is.null(o), row.names = NULL)
   }
+  if (m$arm == "medrev") x$issues <- suppressMessages(verify(x$insights, ch))
   if (m$arm == "medrev" && nrow(x$issues)) {
     i <- as.data.frame(x$issues)
     i$order <- key$order[match(i$record_id, key$record_id)]
