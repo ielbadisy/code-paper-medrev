@@ -1,0 +1,5 @@
+"","arm swap","derived value","hallucination","omission","value not in source","wrong value"
+"claude medrev",2,0,0,15,0,12
+"claude naive",0,18,6,2,6,12
+"codex medrev",6,0,0,30,0,0
+"codex naive",12,18,6,2,0,8

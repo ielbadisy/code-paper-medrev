@@ -1,0 +1,5 @@
+"tool","arm","quote_coverage","quote_fidelity","num_in_quote","grounded"
+"claude","medrev",1,1,1,0.992786885245902
+"codex","medrev",1,1,1,1
+"claude","naive",0,NA,NA,0.913486005089059
+"codex","naive",0,NA,NA,0.892630241423126

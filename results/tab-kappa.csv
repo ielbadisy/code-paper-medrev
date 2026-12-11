@@ -1,0 +1,5 @@
+"tool","arm","kappa"
+"claude","medrev",1
+"codex","medrev",1
+"claude","naive",0.823897730237412
+"codex","naive",0.759293928857983

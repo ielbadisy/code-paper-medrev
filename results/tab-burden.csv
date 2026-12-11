@@ -1,0 +1,5 @@
+"tool","arm","auto_verified","to_check_per_trial"
+"claude","medrev",0.996065573770492,0.0666666666666667
+"codex","medrev",0.995991983967936,0.0666666666666667
+"claude","naive",0,17.4666666666667
+"codex","naive",0,17.4888888888889
