@@ -3,15 +3,8 @@ protocol.md
 .Rhistory
 .RData
 .Rproj.user/
-manuscript/*.aux
-manuscript/*.bbl
-manuscript/*.bcf
-manuscript/*.blg
-manuscript/*.fdb_latexmk
-manuscript/*.fls
-manuscript/*.out
-manuscript/*.run.xml
 results/archive/
 results/runs/
 results/smoke/
 results/*.log
+manuscript/
