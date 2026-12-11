@@ -1,0 +1,5 @@
+"tool","arm","correct"
+"claude","medrev",0.00349909254054321
+"codex","medrev",0.0060606060606061
+"claude","naive",0.00349909254054315
+"codex","naive",0.00925772867667846
