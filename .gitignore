@@ -8,3 +8,4 @@ results/runs/
 results/smoke/
 results/*.log
 manuscript/
+example/output/
