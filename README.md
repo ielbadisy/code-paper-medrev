@@ -4,7 +4,7 @@ Code and data for the paper *A quote-and-verify contract for data extraction wit
 models: a paired evaluation on randomised trial abstracts*.
 
 The study extracts 11 fields from 30 randomised trial abstracts with two models (Claude Sonnet 5.5,
-GPT-6 Astra), with and without the [medrev](https://github.com/ielbadisy/medrev) extraction
+GPT-6 Astra), with and without the [medrev](https://CRAN.R-project.org/package=medrev) extraction
 contract, three runs each (360 extractions), and scores every value against a hand-built reference
 standard.
 
