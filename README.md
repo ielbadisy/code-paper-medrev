@@ -26,10 +26,21 @@ Rscript R/05-score.R && Rscript R/06-analyse.R && Rscript R/07-validate.R && Rsc
 | 5 | `05-score.R` | `results/calls.csv`, `results/extractions.csv`, `data/` | `results/values.csv`, `results/responses.csv`, `results/issues.csv` |
 | 6 | `06-analyse.R` | step 5 output | `results/tab-*.csv` |
 | 7 | `07-validate.R` | `data/`, `results/extractions.csv`, `results/issues.csv` | `results/tab-escalc.csv`, `results/tab-seeded.csv`, `results/seeded-errors.csv` |
-| 8 | `08-report.R` | `results/` | `manuscript/figures/*.pdf`, `manuscript/tables/*.tex`, `results/session-info.txt` |
+| 8 | `08-report.R` | `results/` | figures, tables, `results/session-info.txt` |
+| 9 | `09-prompts.R` | `data/`, `R/form.R` | `results/prompt-medrev.txt`, `results/prompt-plain.txt` |
 
-Shared code: `R/form.R` (the extraction form of both conditions), `R/llm.R` (model calls through the
-vendor CLIs, used by step 3 only).
+Shared code: `R/form.R` (the extraction form of both conditions and the plain prompt), `R/llm.R`
+(model calls through the vendor CLIs, used by step 3 only).
+
+## Worked example
+
+`example/medrev-end-to-end.R` runs medrev on a new question, from search to a pooled estimate:
+does dexmedetomidine, compared with placebo, reduce postoperative delirium? It searches Europe PMC, deduplicates, screens,
+reports PRISMA counts, downloads the open-access PDFs, extracts outcome data with a language model
+(abstracts first, full texts where counts are missing), runs `verify()`, computes log odds ratios
+with `metafor::escalc()`, fits a random-effects model and draws a forest plot. Run it from this
+folder with `Rscript example/medrev-end-to-end.R`; it needs network access and a language model
+(see the `llm` function at step 5).
 
 ## Data
 
