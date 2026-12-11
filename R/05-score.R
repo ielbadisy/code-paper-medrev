@@ -1,5 +1,5 @@
-# 04-score.R: score every extracted value against the reference standard.
-# Input:  results/runs/*.rds, data/gold.csv, data/candidates.csv
+# 05-score.R: score every extracted value against the reference standard.
+# Input:  results/calls.csv, results/extractions.csv (04-export.R), data/gold.csv, data/candidates.csv
 # Output: results/values.csv    one row per tool x arm x run x trial x field
 #         results/responses.csv one row per model call (verbosity, cost, time)
 #         results/issues.csv    verify() issues of the medrev arm (re-run with installed medrev)
@@ -10,7 +10,7 @@ mr <- function(n) getFromNamespace(n, "medrev")
 parse_form <- mr("mr_parse_form"); json_block <- mr("mr_json_block")
 norm_text <- mr("mr_norm_text"); number_in <- mr("mr_number_in")
 
-f <- readRDS("results/form.rds")
+source("R/form.R")
 gold <- read.csv("data/gold.csv", colClasses = c(registration = "character"))
 cand <- read.csv("data/candidates.csv", colClasses = c(pmid = "character"))
 abstract <- setNames(cand$abstract, cand$order)
@@ -46,36 +46,26 @@ in_source <- function(v, txt) !is.na(v) && number_in(v, txt)
 eqn <- function(a, b) !is.na(a) && !is.na(b) && abs(a - b) <= 1e-6 * max(1, abs(b))
 
 # ---- collect values ---------------------------------------------------------
-files <- list.files("results/runs", pattern = "\\.rds$", full.names = TRUE)
+calls <- read.csv("results/calls.csv")
+ext <- read.csv("results/extractions.csv")
+new_ins <- mr("new_medrev_insights")
 vals <- list(); resp <- list(); iss <- list()
-for (fl in files) {
-  x <- readRDS(fl); m <- x$meta
-  calls <- x$calls
-  key <- x$key
-  for (k in seq_len(nrow(calls))) {
-    rid <- calls$record_id[[k]]
-    ord <- key$order[key$record_id == rid]
-    txt <- calls$response[[k]]
-    p <- parse_form(txt, f)
-    blk <- json_block(txt)
-    resp[[length(resp) + 1]] <- data.frame(
-      tool = m$tool, arm = m$arm, rep = m$rep, order = ord, parsed = !is.null(p),
-      chars = nchar(txt), outside_json = nchar(txt) - if (is.null(blk)) 0 else nchar(blk),
-      prompt_tokens = calls$prompt_tokens[[k]], output_tokens = calls$output_tokens[[k]],
-      seconds = calls$seconds[[k]])
-    o <- if (is.null(p)) NULL else p[[1]]
-    vals[[length(vals) + 1]] <- data.frame(
-      tool = m$tool, arm = m$arm, rep = m$rep, order = ord, field = f$field,
-      value = vapply(f$field, function(fd) if (is.null(o)) NA_character_ else as.character(o[[fd]]$value), ""),
-      quote = vapply(f$field, function(fd) if (is.null(o)) NA_character_ else as.character(o[[fd]]$quote), ""),
-      parsed = !is.null(o), row.names = NULL)
-  }
-  if (m$arm == "medrev") x$issues <- suppressMessages(verify(x$insights, ch))
-  if (m$arm == "medrev" && nrow(x$issues)) {
-    i <- as.data.frame(x$issues)
-    i$order <- key$order[match(i$record_id, key$record_id)]
-    iss[[length(iss) + 1]] <- cbind(tool = m$tool, rep = m$rep, i[, c("order", "field", "check", "severity", "value")])
-  }
+for (k in seq_len(nrow(calls))) {
+  cl <- calls[k, ]; txt <- if (is.na(cl$response)) "" else cl$response
+  p <- parse_form(txt, f); blk <- json_block(txt)
+  resp[[k]] <- data.frame(cl[c("tool", "arm", "rep", "order")], parsed = !is.null(p), chars = nchar(txt),
+                          outside_json = nchar(txt) - if (is.null(blk)) 0 else nchar(blk),
+                          cl[c("prompt_tokens", "output_tokens", "seconds")])
+  o <- if (is.null(p)) NULL else p[[1]]
+  pick <- function(el) vapply(f$field, function(fd) if (is.null(o)) NA_character_ else as.character(o[[fd]][[el]]), "")
+  vals[[k]] <- data.frame(cl[c("tool", "arm", "rep", "order")], field = f$field, value = pick("value"),
+                          quote = pick("quote"), parsed = !is.null(o), row.names = NULL)
+}
+for (g in split(ext, ext[c("tool", "rep")], drop = TRUE)) {
+  i <- as.data.frame(suppressMessages(verify(new_ins(transform(g[-(1:2)], text = NA_character_)), ch)))
+  if (!nrow(i)) next
+  i$order <- s$order[match(i$record_id, paste0("pmid:", s$pmid))]
+  iss[[length(iss) + 1]] <- cbind(tool = g$tool[1], rep = g$rep[1], i[, c("order", "field", "check", "severity", "value")])
 }
 v <- do.call(rbind, vals); r <- do.call(rbind, resp)
 issues <- if (length(iss)) do.call(rbind, iss) else data.frame()
