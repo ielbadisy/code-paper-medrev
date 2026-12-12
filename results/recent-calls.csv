@@ -1,0 +1,1979 @@
+"tool","arm","rep","model","cli","run_at","order","record_id","prompt_tokens","output_tokens","seconds","response"
+"claude","medrev",1,"claude-sonnet-5-5","2.1.346 (Claude Code)","2026-12-12 13:51:18 +00",2,"pmid:42832237",2838,907,5.89,"{""design"":{""value"":""RCT"",""quote"":""This was a prospective randomized clinical trial conducted at a single memory clinic in Spain""},""registration"":{""value"":""NCT06246019"",""quote"":""ClinicalTrials.gov Identifier: NCT06246019.""},""country"":{""value"":""Spain"",""quote"":""conducted at a single memory clinic in Spain between February and October 2024""},""n_total"":{""value"":220,""quote"":""220 were randomized to earlier disclosure of blood-based biomarkers at the 3-month visit or delayed disclosure at the 9-month visit""},""intervention"":{""value"":""Earlier disclosure (at 3 months) of blood-based biomarkers for AD pathology (p-tau217) and neurodegeneration (NfL) to the treating neurologist and participant, alongside standard clinical evaluation"",""quote"":""Disclosure of blood-based biomarkers for AD pathology (p-tau217) and neurodegeneration (NfL) to the treating neurologist and participant, alongside standard clinical evaluation.""},""comparator"":{""value"":""Delayed disclosure of biomarkers at the 9-month visit"",""quote"":""delayed disclosure at the 9-month visit""},""follow_up"":{""value"":""9 months"",""quote"":""with 9 months of follow-up""},""primary_outcome"":{""value"":""Proportion of participants achieving a very high-confidence etiologic diagnosis (≥90%)"",""quote"":""The primary outcome was the proportion of participants achieving a very high-confidence etiologic diagnosis (≥90%).""},""group_e"":{""value"":""Earlier-disclosure arm"",""quote"":""56 of 112 participants in the earlier-disclosure arm (50.0%)""},""group_c"":{""value"":""Delayed-disclosure arm"",""quote"":""5 of 108 in the delayed-disclosure arm (4.6%)""},""events_e"":{""value"":56,""quote"":""56 of 112 participants in the earlier-disclosure arm (50.0%)""},""n_e"":{""value"":112,""quote"":""56 of 112 participants in the earlier-disclosure arm (50.0%)""},""events_c"":{""value"":5,""quote"":""5 of 108 in the delayed-disclosure arm (4.6%)""},""n_c"":{""value"":108,""quote"":""5 of 108 in the delayed-disclosure arm (4.6%)""},""measure"":{""value"":null,""quote"":null},""estimate"":{""value"":null,""quote"":null},""ci_low"":{""value"":null,""quote"":null},""ci_high"":{""value"":null,""quote"":null},""p_value"":{""value"":0.001,""quote"":""(P < .001)""}}"
+"claude","medrev",1,"claude-sonnet-5-5","2.1.346 (Claude Code)","2026-12-12 13:51:18 +00",3,"pmid:43009171",2372,843,6.4,"{""design"":{""value"":""RCT"",""quote"":""We performed a randomized controlled trial""},""registration"":{""value"":""NCT04274530"",""quote"":""Trial registration: ClinicalTrials.gov, NCT04274530.""},""country"":{""value"":""United States and Canada"",""quote"":""adults from 11 American and Canadian hospitals""},""n_total"":{""value"":1009,""quote"":""We randomized 1009 participants""},""intervention"":{""value"":""App-based cognitive behavioural therapy (CBT) program"",""quote"":""We allocated participants 1:1 to an app-based CBT program or usual care""},""comparator"":{""value"":""Usual care"",""quote"":""We allocated participants 1:1 to an app-based CBT program or usual care""},""follow_up"":{""value"":""12 months post-fracture (assessments at 3, 6, 9, and 12 months)"",""quote"":""followed them at 3, 6, 9, and 12 months post-fracture""},""primary_outcome"":{""value"":""Moderate-to-severe persistent post-surgical pain"",""quote"":""Our primary outcome was moderate-to-severe persistent post-surgical pain.""},""group_e"":{""value"":""App-based CBT"",""quote"":""app-based CBT ( n = 506)""},""group_c"":{""value"":""Usual care"",""quote"":""usual care ( n = 503)""},""events_e"":{""value"":null,""quote"":null},""n_e"":{""value"":null,""quote"":null},""events_c"":{""value"":null,""quote"":null},""n_c"":{""value"":null,""quote"":null},""measure"":{""value"":""RR"",""quote"":""adjusted relative risk 1.02""},""estimate"":{""value"":1.02,""quote"":""adjusted relative risk 1.02""},""ci_low"":{""value"":0.89,""quote"":""95% confidence interval [CI] 0.89 to 1.16""},""ci_high"":{""value"":1.16,""quote"":""95% confidence interval [CI] 0.89 to 1.16""},""p_value"":{""value"":null,""quote"":null}}"
+"claude","medrev",1,"claude-sonnet-5-5","2.1.346 (Claude Code)","2026-12-12 13:51:18 +00",5,"pmid:42984730",2544,1137,7.74,"{""design"": {""value"": ""RCT"", ""quote"": ""In this prospective, randomized, double-blind, placebo-controlled trial""}, ""registration"": {""value"": ""ChiCTR2500095363"", ""quote"": ""The trial was prospectively registered (ChiCTR2500095363; January 6, 2025).""}, ""country"": {""value"": null, ""quote"": null}, ""n_total"": {""value"": 96, ""quote"": ""96 children aged 6-18 years undergoing elective lower-limb osteotomy correction surgery were randomized 1:1""}, ""intervention"": {""value"": ""intravenous acetaminophen 15 mg/kg administered 30 minutes before skin incision"", ""quote"": ""randomized 1:1 to intravenous acetaminophen 15 mg/kg or volume-matched 0.9% sodium chloride administered 30 minutes before skin incision""}, ""comparator"": {""value"": ""volume-matched 0.9% sodium chloride (placebo)"", ""quote"": ""volume-matched 0.9% sodium chloride""}, ""follow_up"": {""value"": ""72 hours after surgery"", ""quote"": ""within 72 hours after surgery""}, ""primary_outcome"": {""value"": ""incidence of moderate-to-severe pain within 72 hours after surgery, defined as a FLACC score ≥4 at any scheduled assessment"", ""quote"": ""The primary outcome was the incidence of moderate-to-severe pain within 72 hours after surgery, defined as a Face, Legs, Activity, Cry, Consolability (FLACC) score ≥4 at any scheduled assessment.""}, ""group_e"": {""value"": ""acetaminophen"", ""quote"": ""48 acetaminophen, 47 placebo""}, ""group_c"": {""value"": ""placebo"", ""quote"": ""48 acetaminophen, 47 placebo""}, ""events_e"": {""value"": 8, ""quote"": ""Moderate-to-severe pain occurred in 8/48 (16.7%) versus 21/47 (44.7%) children""}, ""n_e"": {""value"": 48, ""quote"": ""Moderate-to-severe pain occurred in 8/48 (16.7%)""}, ""events_c"": {""value"": 21, ""quote"": ""versus 21/47 (44.7%) children""}, ""n_c"": {""value"": 47, ""quote"": ""versus 21/47 (44.7%) children""}, ""measure"": {""value"": ""RR"", ""quote"": ""RR, 0.37; 95% CI, 0.2-0.8""}, ""estimate"": {""value"": 0.37, ""quote"": ""RR, 0.37""}, ""ci_low"": {""value"": 0.2, ""quote"": ""95% CI, 0.2-0.8""}, ""ci_high"": {""value"": 0.8, ""quote"": ""95% CI, 0.2-0.8""}, ""p_value"": {""value"": 0.004, ""quote"": ""RR, 0.37; 95% CI, 0.2-0.8; P =0.004""}}"
+"claude","medrev",1,"claude-sonnet-5-5","2.1.346 (Claude Code)","2026-12-12 13:51:18 +00",6,"pmid:42928869",2531,978,7.26,"{
+  ""design"": {""value"": ""RCT"", ""quote"": ""This single-center, double-blind, randomized, placebo-controlled trial""},
+  ""registration"": {""value"": ""ChiCTR2500114505"", ""quote"": ""Chinese Clinical Trial Registry, ChiCTR2500114505""},
+  ""country"": {""value"": null, ""quote"": null},
+  ""n_total"": {""value"": 356, ""quote"": ""enrolled 356 adult men (ASA I-II) scheduled for elective ureteroscopic surgery""},
+  ""intervention"": {""value"": ""intravenous esketamine 0.3 mg/kg before anesthetic induction"", ""quote"": ""receive intravenous esketamine 0.3 mg/kg or saline before anesthetic induction""},
+  ""comparator"": {""value"": ""saline (placebo)"", ""quote"": ""receive intravenous esketamine 0.3 mg/kg or saline before anesthetic induction""},
+  ""follow_up"": {""value"": null, ""quote"": null},
+  ""primary_outcome"": {""value"": ""incidence of IPE (Porst grade ≥1), assessed at nine predefined intraoperative time points (T0-T8)"", ""quote"": ""The primary outcome was the incidence of IPE (Porst grade ≥1), assessed at nine predefined intraoperative time points (T0-T8)""},
+  ""group_e"": {""value"": ""esketamine"", ""quote"": ""6.2% (11/178) with esketamine""},
+  ""group_c"": {""value"": ""saline"", ""quote"": ""21.9% (39/178) with saline""},
+  ""events_e"": {""value"": 11, ""quote"": ""6.2% (11/178) with esketamine""},
+  ""n_e"": {""value"": 178, ""quote"": ""6.2% (11/178) with esketamine""},
+  ""events_c"": {""value"": 39, ""quote"": ""21.9% (39/178) with saline""},
+  ""n_c"": {""value"": 178, ""quote"": ""21.9% (39/178) with saline""},
+  ""measure"": {""value"": ""RR"", ""quote"": ""RR 0.282, 95% CI 0.149-0.533""},
+  ""estimate"": {""value"": 0.282, ""quote"": ""RR 0.282""},
+  ""ci_low"": {""value"": 0.149, ""quote"": ""95% CI 0.149-0.533""},
+  ""ci_high"": {""value"": 0.533, ""quote"": ""95% CI 0.149-0.533""},
+  ""p_value"": {""value"": 0.001, ""quote"": ""P < 0.001""}
+}"
+"claude","medrev",1,"claude-sonnet-5-5","2.1.346 (Claude Code)","2026-12-12 13:51:18 +00",8,"pmid:43023767",2549,803,5.93,"{""design"":{""value"":""RCT"",""quote"":""We conducted a double-blind, randomized controlled study with 90 participating firefighterparamedics in a simulated patient encounter.""},""registration"":{""value"":null,""quote"":null},""country"":{""value"":null,""quote"":null},""n_total"":{""value"":90,""quote"":""We analyzed 90 study participants (48 experimental, 42 control)""},""intervention"":{""value"":""Cloud-based facial-recognition application providing access to patient information"",""quote"":""The 48 experimental participants had access to this patient information""},""comparator"":{""value"":""Standard practice (no access to the patient information, even if they scanned the face)"",""quote"":""while the 42 controls did not, even if they scanned the face.""},""follow_up"":{""value"":null,""quote"":null},""primary_outcome"":{""value"":""Patient identification"",""quote"":""Our primary outcome was patient identification.""},""group_e"":{""value"":""experimental"",""quote"":""40/48 (83.3%) experimental group identified the SP""},""group_c"":{""value"":""control"",""quote"":""compared with 9/42 (21.4%) control group""},""events_e"":{""value"":40,""quote"":""40/48 (83.3%) experimental group identified the SP""},""n_e"":{""value"":48,""quote"":""40/48 (83.3%) experimental group identified the SP""},""events_c"":{""value"":9,""quote"":""9/42 (21.4%) control group""},""n_c"":{""value"":42,""quote"":""9/42 (21.4%) control group""},""measure"":{""value"":""OR"",""quote"":""OR [odds ratio], 13.87""},""estimate"":{""value"":13.87,""quote"":""OR [odds ratio], 13.87""},""ci_low"":{""value"":5.03,""quote"":""95% CI, 5.03-38.25""},""ci_high"":{""value"":38.25,""quote"":""95% CI, 5.03-38.25""},""p_value"":{""value"":0.001,""quote"":""P < .001""}}"
+"claude","medrev",1,"claude-sonnet-5-5","2.1.346 (Claude Code)","2026-12-12 13:51:18 +00",9,"pmid:42995180",2181,853,6.42,"{""design"":{""value"":""RCT"",""quote"":""This phase 2, prospective, randomised, open-label, blinded-endpoint, multicentre study""},""registration"":{""value"":""NCT05657470"",""quote"":""ClinicalTrials.gov registration: NCT05657470""},""country"":{""value"":null,""quote"":null},""n_total"":{""value"":80,""quote"":""A total of 80 patients were randomized""},""intervention"":{""value"":""intra-arterial tenecteplase"",""quote"":""randomly (1:1) assigned to receive intra-arterial tenecteplase or standard care""},""comparator"":{""value"":""standard care"",""quote"":""randomly (1:1) assigned to receive intra-arterial tenecteplase or standard care""},""follow_up"":{""value"":null,""quote"":null},""primary_outcome"":{""value"":""successful reperfusion of medium vessel occlusion"",""quote"":""The primary outcome was successful reperfusion of medium vessel occlusion.""},""group_e"":{""value"":""tenecteplase group"",""quote"":""either the tenecteplase group (n = 41) or control group (n = 39)""},""group_c"":{""value"":""control group"",""quote"":""either the tenecteplase group (n = 41) or control group (n = 39)""},""events_e"":{""value"":25,""quote"":""Successful reperfusion reached 61.0% (25/41) in the tenecteplase group""},""n_e"":{""value"":41,""quote"":""Successful reperfusion reached 61.0% (25/41) in the tenecteplase group""},""events_c"":{""value"":11,""quote"":""versus 28.2% (11/39) in the control group""},""n_c"":{""value"":39,""quote"":""versus 28.2% (11/39) in the control group""},""measure"":{""value"":""OR"",""quote"":""unadjusted odds ratio 3.98""},""estimate"":{""value"":3.98,""quote"":""unadjusted odds ratio 3.98""},""ci_low"":{""value"":1.56,""quote"":""95% CI 1.56-10.16""},""ci_high"":{""value"":10.16,""quote"":""95% CI 1.56-10.16""},""p_value"":{""value"":0.004,""quote"":""P = 0.004""}}"
+"claude","medrev",1,"claude-sonnet-5-5","2.1.346 (Claude Code)","2026-12-12 13:51:18 +00",10,"pmid:43054885",2657,992,6.95,"{""design"": {""value"": ""RCT"", ""quote"": ""prospective, randomized, double-blind, multicenter, active-controlled Phase III study""}, ""registration"": {""value"": ""CTRI/2021/07/034531"", ""quote"": ""Trial registration: CTRI/2021/07/034531.""}, ""country"": {""value"": ""India"", ""quote"": ""in Indian patients with active RA""}, ""n_total"": {""value"": 201, ""quote"": ""201 patients with active RA were randomized (2:1)""}, ""intervention"": {""value"": ""Test adalimumab (Oriadali ®), a proposed adalimumab biosimilar"", ""quote"": ""test adalimumab (Oriadali ® ) a proposed adalimumab biosimilar""}, ""comparator"": {""value"": ""Reference adalimumab (Humira ®)"", ""quote"": ""with reference adalimumab (Humira ® )""}, ""follow_up"": {""value"": ""Week 24"", ""quote"": ""response at Week 24""}, ""primary_outcome"": {""value"": ""Proportion of patients achieving an American College of Rheumatology 20 (ACR20) response at Week 24"", ""quote"": ""The primary endpoint was the proportion of patients achieving an American College of Rheumatology 20 (ACR20) response at Week 24""}, ""group_e"": {""value"": ""test adalimumab"", ""quote"": ""receive test adalimumab (n=134)""}, ""group_c"": {""value"": ""reference adalimumab"", ""quote"": ""reference adalimumab (n=67)""}, ""events_e"": {""value"": 120, ""quote"": ""120/121 (99.2%) patients receiving test adalimumab""}, ""n_e"": {""value"": 121, ""quote"": ""120/121 (99.2%) patients receiving test adalimumab""}, ""events_c"": {""value"": 63, ""quote"": ""63/63 (100.0%) patients receiving reference adalimumab""}, ""n_c"": {""value"": 63, ""quote"": ""63/63 (100.0%) patients receiving reference adalimumab""}, ""measure"": {""value"": ""RD"", ""quote"": ""difference of -0.01 95% CI: -0.03 to 0.02""}, ""estimate"": {""value"": -0.01, ""quote"": ""difference of -0.01""}, ""ci_low"": {""value"": -0.03, ""quote"": ""95% CI: -0.03 to 0.02""}, ""ci_high"": {""value"": 0.02, ""quote"": ""95% CI: -0.03 to 0.02""}, ""p_value"": {""value"": 0.4693, ""quote"": ""p=0.4693""}}"
+"claude","medrev",1,"claude-sonnet-5-5","2.1.346 (Claude Code)","2026-12-12 13:51:18 +00",11,"pmid:43056610",2384,987,7.1,"{""design"": {""value"": ""RCT"", ""quote"": ""In this open-label randomized controlled trial with blinded endpoint assessment""}, ""registration"": {""value"": ""CTRI/2023/09/058018"", ""quote"": ""(CTRI/2023/09/058018)""}, ""country"": {""value"": null, ""quote"": null}, ""n_total"": {""value"": 134, ""quote"": ""One hundred thirty-four patients (mean age 43.4±9.5 y; Child-Pugh B/C:115/19) were randomized""}, ""intervention"": {""value"": ""apixaban (2.5 mg twice daily) along with standard medical therapy (SMT)"", ""quote"": ""receive apixaban (2.5 mg twice daily) along with standard medical therapy (SMT)""}, ""comparator"": {""value"": ""SMT alone"", ""quote"": ""or SMT alone for 12 months""}, ""follow_up"": {""value"": ""12 months"", ""quote"": ""or SMT alone for 12 months""}, ""primary_outcome"": {""value"": ""comparison of the proportion of patients with hepatic decompensation at 1 year"", ""quote"": ""The primary outcome was the comparison of the proportion of patients with hepatic decompensation at 1 year.""}, ""group_e"": {""value"": ""Apixaban+SMT"", ""quote"": ""67 Apixaban+SMT and 67 SMT""}, ""group_c"": {""value"": ""SMT"", ""quote"": ""67 Apixaban+SMT and 67 SMT""}, ""events_e"": {""value"": null, ""quote"": null}, ""n_e"": {""value"": null, ""quote"": null}, ""events_c"": {""value"": null, ""quote"": null}, ""n_c"": {""value"": null, ""quote"": null}, ""measure"": {""value"": ""RD"", ""quote"": ""absolute risk reduction 21.2% [95% CI: 4.5%-38.2%]""}, ""estimate"": {""value"": 21.2, ""quote"": ""absolute risk reduction 21.2%""}, ""ci_low"": {""value"": 4.5, ""quote"": ""95% CI: 4.5%-38.2%""}, ""ci_high"": {""value"": 38.2, ""quote"": ""95% CI: 4.5%-38.2%""}, ""p_value"": {""value"": 0.013, ""quote"": ""p=0.013""}}"
+"claude","medrev",1,"claude-sonnet-5-5","2.1.346 (Claude Code)","2026-12-12 13:51:18 +00",12,"pmid:43047323",2667,1037,7.32,"{""design"": {""value"": ""RCT"", ""quote"": ""single-center, prospective, open-label, endpoint-blinded exploratory randomized controlled trial""}, ""registration"": {""value"": ""NCT06629116"", ""quote"": ""Unique Identifier: NCT06629116""}, ""country"": {""value"": null, ""quote"": null}, ""n_total"": {""value"": 60, ""quote"": ""randomized controlled trial in 60 adults""}, ""intervention"": {""value"": ""100 mL of 20% human serum albumin (HSA) intravenously after successful reperfusion"", ""quote"": ""the albumin group received 100 mL of 20% HSA intravenously""}, ""comparator"": {""value"": ""100 mL of normal saline with matched timing"", ""quote"": ""the control group received 100 mL of normal saline with matched timing""}, ""follow_up"": {""value"": ""90 days"", ""quote"": ""The primary outcome was 90-day functional independence""}, ""primary_outcome"": {""value"": ""90-day functional independence (modified Rankin Scale score 0-2)"", ""quote"": ""The primary outcome was 90-day functional independence (modified Rankin Scale score 0-2)""}, ""group_e"": {""value"": ""albumin group"", ""quote"": ""the albumin group received 100 mL of 20% HSA""}, ""group_c"": {""value"": ""control group"", ""quote"": ""the control group received 100 mL of normal saline""}, ""events_e"": {""value"": 11, ""quote"": ""Functional independence occurred in 11/30 participants (36.7%) in each group""}, ""n_e"": {""value"": 30, ""quote"": ""Functional independence occurred in 11/30 participants (36.7%) in each group""}, ""events_c"": {""value"": 11, ""quote"": ""Functional independence occurred in 11/30 participants (36.7%) in each group""}, ""n_c"": {""value"": 30, ""quote"": ""Functional independence occurred in 11/30 participants (36.7%) in each group""}, ""measure"": {""value"": ""RR"", ""quote"": ""risk ratio, 1.00 [95% CI, 0.51-1.94]""}, ""estimate"": {""value"": 1.00, ""quote"": ""risk ratio, 1.00 [95% CI, 0.51-1.94]""}, ""ci_low"": {""value"": 0.51, ""quote"": ""risk ratio, 1.00 [95% CI, 0.51-1.94]""}, ""ci_high"": {""value"": 1.94, ""quote"": ""risk ratio, 1.00 [95% CI, 0.51-1.94]""}, ""p_value"": {""value"": 1.000, ""quote"": ""Fisher exact p  = 1.000""}}"
+"claude","medrev",2,"claude-sonnet-5-5","2.1.346 (Claude Code)","2026-12-12 13:54:17 +00",2,"pmid:42832237",2838,1102,7.75,"{""design"":{""value"":""RCT"",""quote"":""This was a prospective randomized clinical trial conducted at a single memory clinic in Spain""},""registration"":{""value"":""NCT06246019"",""quote"":""ClinicalTrials.gov Identifier: NCT06246019.""},""country"":{""value"":""Spain"",""quote"":""conducted at a single memory clinic in Spain""},""n_total"":{""value"":220,""quote"":""Of 265 eligible participants, 220 were randomized""},""intervention"":{""value"":""Earlier disclosure (at the 3-month visit) of blood-based biomarkers for AD pathology (p-tau217) and neurodegeneration (NfL) to the treating neurologist and participant, alongside standard clinical evaluation"",""quote"":""Disclosure of blood-based biomarkers for AD pathology (p-tau217) and neurodegeneration (NfL) to the treating neurologist and participant, alongside standard clinical evaluation.""},""comparator"":{""value"":""Delayed disclosure of blood-based biomarkers at the 9-month visit"",""quote"":""or delayed disclosure at the 9-month visit.""},""follow_up"":{""value"":""9 months"",""quote"":""with 9 months of follow-up""},""primary_outcome"":{""value"":""Proportion of participants achieving a very high-confidence etiologic diagnosis (≥90%)"",""quote"":""The primary outcome was the proportion of participants achieving a very high-confidence etiologic diagnosis (≥90%).""},""group_e"":{""value"":""earlier-disclosure arm"",""quote"":""56 of 112 participants in the earlier-disclosure arm""},""group_c"":{""value"":""delayed-disclosure arm"",""quote"":""5 of 108 in the delayed-disclosure arm""},""events_e"":{""value"":56,""quote"":""56 of 112 participants in the earlier-disclosure arm (50.0%)""},""n_e"":{""value"":112,""quote"":""56 of 112 participants in the earlier-disclosure arm (50.0%)""},""events_c"":{""value"":5,""quote"":""5 of 108 in the delayed-disclosure arm (4.6%)""},""n_c"":{""value"":108,""quote"":""5 of 108 in the delayed-disclosure arm (4.6%)""},""measure"":{""value"":null,""quote"":null},""estimate"":{""value"":null,""quote"":null},""ci_low"":{""value"":null,""quote"":null},""ci_high"":{""value"":null,""quote"":null},""p_value"":{""value"":0.001,""quote"":""compared with 5 of 108 in the delayed-disclosure arm (4.6%) (P < .001)""}}"
+"claude","medrev",2,"claude-sonnet-5-5","2.1.346 (Claude Code)","2026-12-12 13:54:17 +00",3,"pmid:43009171",2372,824,5.92,"{""design"": {""value"": ""RCT"", ""quote"": ""We performed a randomized controlled trial""}, ""registration"": {""value"": ""NCT04274530"", ""quote"": ""Trial registration: ClinicalTrials.gov, NCT04274530.""}, ""country"": {""value"": ""United States and Canada"", ""quote"": ""adults from 11 American and Canadian hospitals""}, ""n_total"": {""value"": 1009, ""quote"": ""We randomized 1009 participants""}, ""intervention"": {""value"": ""App-based cognitive behavioural therapy (CBT)"", ""quote"": ""app-based cognitive behavioural therapy (CBT)""}, ""comparator"": {""value"": ""Usual care"", ""quote"": ""to an app-based CBT program or usual care""}, ""follow_up"": {""value"": ""12 months post-fracture"", ""quote"": ""followed them at 3, 6, 9, and 12 months post-fracture""}, ""primary_outcome"": {""value"": ""Moderate-to-severe persistent post-surgical pain"", ""quote"": ""Our primary outcome was moderate-to-severe persistent post-surgical pain.""}, ""group_e"": {""value"": ""App-based CBT"", ""quote"": ""app-based CBT ( n = 506)""}, ""group_c"": {""value"": ""Usual care"", ""quote"": ""usual care ( n = 503)""}, ""events_e"": {""value"": null, ""quote"": null}, ""n_e"": {""value"": null, ""quote"": null}, ""events_c"": {""value"": null, ""quote"": null}, ""n_c"": {""value"": null, ""quote"": null}, ""measure"": {""value"": ""RR"", ""quote"": ""adjusted relative risk 1.02""}, ""estimate"": {""value"": 1.02, ""quote"": ""adjusted relative risk 1.02""}, ""ci_low"": {""value"": 0.89, ""quote"": ""95% confidence interval [CI] 0.89 to 1.16""}, ""ci_high"": {""value"": 1.16, ""quote"": ""95% confidence interval [CI] 0.89 to 1.16""}, ""p_value"": {""value"": null, ""quote"": null}}"
+"claude","medrev",2,"claude-sonnet-5-5","2.1.346 (Claude Code)","2026-12-12 13:54:17 +00",5,"pmid:42984730",2544,1097,7.62,"{""design"": {""value"": ""RCT"", ""quote"": ""In this prospective, randomized, double-blind, placebo-controlled trial""}, ""registration"": {""value"": ""ChiCTR2500095363"", ""quote"": ""The trial was prospectively registered (ChiCTR2500095363; January 6, 2025).""}, ""country"": {""value"": null, ""quote"": null}, ""n_total"": {""value"": 96, ""quote"": ""96 children aged 6-18 years undergoing elective lower-limb osteotomy correction surgery were randomized 1:1""}, ""intervention"": {""value"": ""Single preincision dose of intravenous acetaminophen 15 mg/kg, 30 minutes before skin incision, added to a standardized multimodal analgesic regimen"", ""quote"": ""intravenous acetaminophen 15 mg/kg or volume-matched 0.9% sodium chloride administered 30 minutes before skin incision""}, ""comparator"": {""value"": ""Placebo: volume-matched 0.9% sodium chloride"", ""quote"": ""volume-matched 0.9% sodium chloride""}, ""follow_up"": {""value"": ""72 hours after surgery"", ""quote"": ""within 72 hours after surgery""}, ""primary_outcome"": {""value"": ""Incidence of moderate-to-severe pain within 72 hours after surgery, defined as a FLACC score ≥4 at any scheduled assessment"", ""quote"": ""The primary outcome was the incidence of moderate-to-severe pain within 72 hours after surgery, defined as a Face, Legs, Activity, Cry, Consolability (FLACC) score ≥4 at any scheduled assessment.""}, ""group_e"": {""value"": ""acetaminophen"", ""quote"": ""48 acetaminophen, 47 placebo""}, ""group_c"": {""value"": ""placebo"", ""quote"": ""48 acetaminophen, 47 placebo""}, ""events_e"": {""value"": 8, ""quote"": ""Moderate-to-severe pain occurred in 8/48 (16.7%) versus 21/47 (44.7%) children""}, ""n_e"": {""value"": 48, ""quote"": ""8/48 (16.7%)""}, ""events_c"": {""value"": 21, ""quote"": ""versus 21/47 (44.7%) children""}, ""n_c"": {""value"": 47, ""quote"": ""21/47 (44.7%)""}, ""measure"": {""value"": ""RR"", ""quote"": ""RR, 0.37; 95% CI, 0.2-0.8""}, ""estimate"": {""value"": 0.37, ""quote"": ""RR, 0.37""}, ""ci_low"": {""value"": 0.2, ""quote"": ""95% CI, 0.2-0.8""}, ""ci_high"": {""value"": 0.8, ""quote"": ""95% CI, 0.2-0.8""}, ""p_value"": {""value"": 0.004, ""quote"": ""RR, 0.37; 95% CI, 0.2-0.8; P =0.004""}}"
+"claude","medrev",2,"claude-sonnet-5-5","2.1.346 (Claude Code)","2026-12-12 13:54:17 +00",6,"pmid:42928869",2531,998,7.22,"{""design"": {""value"": ""RCT"", ""quote"": ""This single-center, double-blind, randomized, placebo-controlled trial""}, ""registration"": {""value"": ""ChiCTR2500114505"", ""quote"": ""Chinese Clinical Trial Registry, ChiCTR2500114505""}, ""country"": {""value"": null, ""quote"": null}, ""n_total"": {""value"": 356, ""quote"": ""enrolled 356 adult men (ASA I-II) scheduled for elective ureteroscopic surgery""}, ""intervention"": {""value"": ""intravenous esketamine 0.3 mg/kg before anesthetic induction"", ""quote"": ""receive intravenous esketamine 0.3 mg/kg or saline before anesthetic induction""}, ""comparator"": {""value"": ""saline (placebo)"", ""quote"": ""receive intravenous esketamine 0.3 mg/kg or saline before anesthetic induction""}, ""follow_up"": {""value"": null, ""quote"": null}, ""primary_outcome"": {""value"": ""incidence of IPE (Porst grade ≥1), assessed at nine predefined intraoperative time points (T0-T8)"", ""quote"": ""The primary outcome was the incidence of IPE (Porst grade ≥1), assessed at nine predefined intraoperative time points (T0-T8)""}, ""group_e"": {""value"": ""esketamine"", ""quote"": ""6.2% (11/178) with esketamine""}, ""group_c"": {""value"": ""saline"", ""quote"": ""21.9% (39/178) with saline""}, ""events_e"": {""value"": 11, ""quote"": ""6.2% (11/178) with esketamine""}, ""n_e"": {""value"": 178, ""quote"": ""6.2% (11/178) with esketamine""}, ""events_c"": {""value"": 39, ""quote"": ""21.9% (39/178) with saline""}, ""n_c"": {""value"": 178, ""quote"": ""21.9% (39/178) with saline""}, ""measure"": {""value"": ""RR"", ""quote"": ""RR 0.282, 95% CI 0.149-0.533""}, ""estimate"": {""value"": 0.282, ""quote"": ""RR 0.282""}, ""ci_low"": {""value"": 0.149, ""quote"": ""95% CI 0.149-0.533""}, ""ci_high"": {""value"": 0.533, ""quote"": ""95% CI 0.149-0.533""}, ""p_value"": {""value"": 0.001, ""quote"": ""RR 0.282, 95% CI 0.149-0.533; ARR 15.7%; NNT 6.4; P < 0.001""}}"
+"claude","medrev",2,"claude-sonnet-5-5","2.1.346 (Claude Code)","2026-12-12 13:54:17 +00",8,"pmid:43023767",2549,821,6.25,"{""design"": {""value"": ""RCT"", ""quote"": ""We conducted a double-blind, randomized controlled study""}, ""registration"": {""value"": null, ""quote"": null}, ""country"": {""value"": null, ""quote"": null}, ""n_total"": {""value"": 90, ""quote"": ""We analyzed 90 study participants (48 experimental, 42 control)""}, ""intervention"": {""value"": ""cloud-based facial-recognition application"", ""quote"": ""using a cloud-based facial-recognition application vs standard practice""}, ""comparator"": {""value"": ""standard practice (no access to patient information, even if they scanned the face)"", ""quote"": ""while the 42 controls did not, even if they scanned the face""}, ""follow_up"": {""value"": null, ""quote"": null}, ""primary_outcome"": {""value"": ""patient identification"", ""quote"": ""Our primary outcome was patient identification.""}, ""group_e"": {""value"": ""experimental"", ""quote"": ""The 48 experimental participants had access to this patient information""}, ""group_c"": {""value"": ""control"", ""quote"": ""9/42 (21.4%) control group""}, ""events_e"": {""value"": 40, ""quote"": ""40/48 (83.3%) experimental group identified the SP""}, ""n_e"": {""value"": 48, ""quote"": ""40/48 (83.3%) experimental group identified the SP""}, ""events_c"": {""value"": 9, ""quote"": ""9/42 (21.4%) control group""}, ""n_c"": {""value"": 42, ""quote"": ""9/42 (21.4%) control group""}, ""measure"": {""value"": ""OR"", ""quote"": ""(OR [odds ratio], 13.87; 95% CI, 5.03-38.25; P < .001)""}, ""estimate"": {""value"": 13.87, ""quote"": ""OR [odds ratio], 13.87""}, ""ci_low"": {""value"": 5.03, ""quote"": ""95% CI, 5.03-38.25""}, ""ci_high"": {""value"": 38.25, ""quote"": ""95% CI, 5.03-38.25""}, ""p_value"": {""value"": 0.001, ""quote"": ""P < .001""}}"
+"claude","medrev",2,"claude-sonnet-5-5","2.1.346 (Claude Code)","2026-12-12 13:54:17 +00",9,"pmid:42995180",2181,810,6.29,"{""design"":{""value"":""RCT"",""quote"":""This phase 2, prospective, randomised, open-label, blinded-endpoint, multicentre study""},""registration"":{""value"":""NCT05657470"",""quote"":""ClinicalTrials.gov registration: NCT05657470""},""country"":{""value"":null,""quote"":null},""n_total"":{""value"":80,""quote"":""A total of 80 patients were randomized""},""intervention"":{""value"":""intra-arterial tenecteplase"",""quote"":""Patients with MeVO were randomly (1:1) assigned to receive intra-arterial tenecteplase or standard care.""},""comparator"":{""value"":""standard care"",""quote"":""assigned to receive intra-arterial tenecteplase or standard care""},""follow_up"":{""value"":null,""quote"":null},""primary_outcome"":{""value"":""successful reperfusion of medium vessel occlusion"",""quote"":""The primary outcome was successful reperfusion of medium vessel occlusion.""},""group_e"":{""value"":""tenecteplase group"",""quote"":""either the tenecteplase group (n = 41)""},""group_c"":{""value"":""control group"",""quote"":""or control group (n = 39)""},""events_e"":{""value"":25,""quote"":""Successful reperfusion reached 61.0% (25/41) in the tenecteplase group""},""n_e"":{""value"":41,""quote"":""61.0% (25/41) in the tenecteplase group""},""events_c"":{""value"":11,""quote"":""versus 28.2% (11/39) in the control group""},""n_c"":{""value"":39,""quote"":""28.2% (11/39) in the control group""},""measure"":{""value"":""OR"",""quote"":""unadjusted odds ratio 3.98""},""estimate"":{""value"":3.98,""quote"":""unadjusted odds ratio 3.98""},""ci_low"":{""value"":1.56,""quote"":""95% CI 1.56-10.16""},""ci_high"":{""value"":10.16,""quote"":""95% CI 1.56-10.16""},""p_value"":{""value"":0.004,""quote"":""P = 0.004""}}"
+"claude","medrev",2,"claude-sonnet-5-5","2.1.346 (Claude Code)","2026-12-12 13:54:17 +00",10,"pmid:43054885",2657,988,7,"{""design"":{""value"":""RCT"",""quote"":""In this prospective, randomized, double-blind, multicenter, active-controlled Phase III study""},""registration"":{""value"":""CTRI/2021/07/034531"",""quote"":""Trial registration: CTRI/2021/07/034531.""},""country"":{""value"":""India"",""quote"":""in Indian patients with active RA inadequately controlled by methotrexate (MTX)""},""n_total"":{""value"":201,""quote"":""201 patients with active RA were randomized (2:1)""},""intervention"":{""value"":""Test adalimumab (Oriadali ®), a proposed adalimumab biosimilar"",""quote"":""test adalimumab (Oriadali ® ) a proposed adalimumab biosimilar""},""comparator"":{""value"":""Reference adalimumab (Humira ®)"",""quote"":""reference adalimumab (Humira ® )""},""follow_up"":{""value"":""Week 24"",""quote"":""American College of Rheumatology 20 (ACR20) response at Week 24""},""primary_outcome"":{""value"":""Proportion of patients achieving an American College of Rheumatology 20 (ACR20) response at Week 24"",""quote"":""The primary endpoint was the proportion of patients achieving an American College of Rheumatology 20 (ACR20) response at Week 24""},""group_e"":{""value"":""test adalimumab"",""quote"":""receive test adalimumab (n=134)""},""group_c"":{""value"":""reference adalimumab"",""quote"":""reference adalimumab (n=67)""},""events_e"":{""value"":120,""quote"":""120/121 (99.2%) patients receiving test adalimumab""},""n_e"":{""value"":121,""quote"":""120/121 (99.2%) patients receiving test adalimumab""},""events_c"":{""value"":63,""quote"":""63/63 (100.0%) patients receiving reference adalimumab""},""n_c"":{""value"":63,""quote"":""63/63 (100.0%) patients receiving reference adalimumab""},""measure"":{""value"":""RD"",""quote"":""difference of -0.01 95% CI: -0.03 to 0.02""},""estimate"":{""value"":-0.01,""quote"":""difference of -0.01""},""ci_low"":{""value"":-0.03,""quote"":""95% CI: -0.03 to 0.02""},""ci_high"":{""value"":0.02,""quote"":""95% CI: -0.03 to 0.02""},""p_value"":{""value"":0.4693,""quote"":""p=0.4693""}}"
+"claude","medrev",2,"claude-sonnet-5-5","2.1.346 (Claude Code)","2026-12-12 13:54:17 +00",11,"pmid:43056610",2384,1015,7.5,"{""design"":{""value"":""RCT"",""quote"":""In this open-label randomized controlled trial with blinded endpoint assessment""},""registration"":{""value"":""CTRI/2023/09/058018"",""quote"":""(CTRI/2023/09/058018)""},""country"":{""value"":null,""quote"":null},""n_total"":{""value"":134,""quote"":""One hundred thirty-four patients (mean age 43.4±9.5 y; Child-Pugh B/C:115/19) were randomized""},""intervention"":{""value"":""Apixaban (2.5 mg twice daily) along with standard medical therapy (SMT)"",""quote"":""receive apixaban (2.5 mg twice daily) along with standard medical therapy (SMT)""},""comparator"":{""value"":""Standard medical therapy (SMT) alone"",""quote"":""or SMT alone for 12 months""},""follow_up"":{""value"":""12 months"",""quote"":""or SMT alone for 12 months""},""primary_outcome"":{""value"":""Comparison of the proportion of patients with hepatic decompensation at 1 year"",""quote"":""The primary outcome was the comparison of the proportion of patients with hepatic decompensation at 1 year.""},""group_e"":{""value"":""Apixaban+SMT"",""quote"":""67 Apixaban+SMT and 67 SMT""},""group_c"":{""value"":""SMT"",""quote"":""67 Apixaban+SMT and 67 SMT""},""events_e"":{""value"":null,""quote"":null},""n_e"":{""value"":null,""quote"":null},""events_c"":{""value"":null,""quote"":null},""n_c"":{""value"":null,""quote"":null},""measure"":{""value"":""RD"",""quote"":""absolute risk reduction 21.2%""},""estimate"":{""value"":21.2,""quote"":""absolute risk reduction 21.2%""},""ci_low"":{""value"":4.5,""quote"":""[95% CI: 4.5%-38.2%]""},""ci_high"":{""value"":38.2,""quote"":""[95% CI: 4.5%-38.2%]""},""p_value"":{""value"":0.013,""quote"":""p=0.013""}}"
+"claude","medrev",2,"claude-sonnet-5-5","2.1.346 (Claude Code)","2026-12-12 13:54:17 +00",12,"pmid:43047323",2667,1069,7.47,"{""design"": {""value"": ""RCT"", ""quote"": ""single-center, prospective, open-label, endpoint-blinded exploratory randomized controlled trial""}, ""registration"": {""value"": ""NCT06629116"", ""quote"": ""Unique Identifier: NCT06629116.""}, ""country"": {""value"": null, ""quote"": null}, ""n_total"": {""value"": 60, ""quote"": ""exploratory randomized controlled trial in 60 adults""}, ""intervention"": {""value"": ""100 mL of 20% human serum albumin (HSA) intravenously after angiographic confirmation of successful reperfusion (eTICI 2b-3)"", ""quote"": ""the albumin group received 100 mL of 20% HSA intravenously""}, ""comparator"": {""value"": ""100 mL of normal saline with matched timing"", ""quote"": ""the control group received 100 mL of normal saline with matched timing""}, ""follow_up"": {""value"": ""90 days"", ""quote"": ""The primary outcome was 90-day functional independence""}, ""primary_outcome"": {""value"": ""90-day functional independence (modified Rankin Scale score 0-2)"", ""quote"": ""The primary outcome was 90-day functional independence (modified Rankin Scale score 0-2).""}, ""group_e"": {""value"": ""albumin group"", ""quote"": ""the albumin group received 100 mL of 20% HSA intravenously""}, ""group_c"": {""value"": ""control group"", ""quote"": ""the control group received 100 mL of normal saline""}, ""events_e"": {""value"": 11, ""quote"": ""Functional independence occurred in 11/30 participants (36.7%) in each group""}, ""n_e"": {""value"": 30, ""quote"": ""Functional independence occurred in 11/30 participants (36.7%) in each group""}, ""events_c"": {""value"": 11, ""quote"": ""Functional independence occurred in 11/30 participants (36.7%) in each group""}, ""n_c"": {""value"": 30, ""quote"": ""Functional independence occurred in 11/30 participants (36.7%) in each group""}, ""measure"": {""value"": ""RR"", ""quote"": ""risk ratio, 1.00 [95% CI, 0.51-1.94]""}, ""estimate"": {""value"": 1.00, ""quote"": ""risk ratio, 1.00 [95% CI, 0.51-1.94]""}, ""ci_low"": {""value"": 0.51, ""quote"": ""risk ratio, 1.00 [95% CI, 0.51-1.94]""}, ""ci_high"": {""value"": 1.94, ""quote"": ""risk ratio, 1.00 [95% CI, 0.51-1.94]""}, ""p_value"": {""value"": 1.000, ""quote"": ""Fisher exact p  = 1.000""}}"
+"claude","medrev",3,"claude-sonnet-5-5","2.1.346 (Claude Code)","2026-12-12 13:55:21 +00",2,"pmid:42832237",2838,1081,7.85,"{""design"":{""value"":""RCT"",""quote"":""This was a prospective randomized clinical trial conducted at a single memory clinic in Spain""},""registration"":{""value"":""NCT06246019"",""quote"":""ClinicalTrials.gov Identifier: NCT06246019.""},""country"":{""value"":""Spain"",""quote"":""conducted at a single memory clinic in Spain""},""n_total"":{""value"":220,""quote"":""Of 265 eligible participants, 220 were randomized""},""intervention"":{""value"":""Disclosure of blood-based biomarkers for AD pathology (p-tau217) and neurodegeneration (NfL) to the treating neurologist and participant, alongside standard clinical evaluation (earlier disclosure at the 3-month visit)"",""quote"":""Disclosure of blood-based biomarkers for AD pathology (p-tau217) and neurodegeneration (NfL) to the treating neurologist and participant, alongside standard clinical evaluation.""},""comparator"":{""value"":""Delayed disclosure at the 9-month visit"",""quote"":""or delayed disclosure at the 9-month visit.""},""follow_up"":{""value"":""9 months"",""quote"":""with 9 months of follow-up""},""primary_outcome"":{""value"":""Proportion of participants achieving a very high-confidence etiologic diagnosis (≥90%)"",""quote"":""The primary outcome was the proportion of participants achieving a very high-confidence etiologic diagnosis (≥90%).""},""group_e"":{""value"":""earlier-disclosure arm"",""quote"":""56 of 112 participants in the earlier-disclosure arm""},""group_c"":{""value"":""delayed-disclosure arm"",""quote"":""5 of 108 in the delayed-disclosure arm""},""events_e"":{""value"":56,""quote"":""56 of 112 participants in the earlier-disclosure arm (50.0%)""},""n_e"":{""value"":112,""quote"":""56 of 112 participants in the earlier-disclosure arm (50.0%)""},""events_c"":{""value"":5,""quote"":""5 of 108 in the delayed-disclosure arm (4.6%)""},""n_c"":{""value"":108,""quote"":""5 of 108 in the delayed-disclosure arm (4.6%)""},""measure"":{""value"":null,""quote"":null},""estimate"":{""value"":null,""quote"":null},""ci_low"":{""value"":null,""quote"":null},""ci_high"":{""value"":null,""quote"":null},""p_value"":{""value"":0.001,""quote"":""compared with 5 of 108 in the delayed-disclosure arm (4.6%) (P < .001)""}}"
+"claude","medrev",3,"claude-sonnet-5-5","2.1.346 (Claude Code)","2026-12-12 13:55:21 +00",3,"pmid:43009171",2372,852,6.36,"{""design"":{""value"":""RCT"",""quote"":""We performed a randomized controlled trial of adults""},""registration"":{""value"":""NCT04274530"",""quote"":""Trial registration: ClinicalTrials.gov, NCT04274530.""},""country"":{""value"":""United States and Canada"",""quote"":""adults from 11 American and Canadian hospitals""},""n_total"":{""value"":1009,""quote"":""We randomized 1009 participants""},""intervention"":{""value"":""App-based cognitive behavioural therapy (CBT) program"",""quote"":""We allocated participants 1:1 to an app-based CBT program or usual care""},""comparator"":{""value"":""Usual care"",""quote"":""to an app-based CBT program or usual care""},""follow_up"":{""value"":""3, 6, 9, and 12 months post-fracture"",""quote"":""followed them at 3, 6, 9, and 12 months post-fracture""},""primary_outcome"":{""value"":""Moderate-to-severe persistent post-surgical pain"",""quote"":""Our primary outcome was moderate-to-severe persistent post-surgical pain.""},""group_e"":{""value"":""app-based CBT"",""quote"":""We randomized 1009 participants to app-based CBT ( n = 506)""},""group_c"":{""value"":""usual care"",""quote"":""or usual care ( n = 503)""},""events_e"":{""value"":null,""quote"":null},""n_e"":{""value"":null,""quote"":null},""events_c"":{""value"":null,""quote"":null},""n_c"":{""value"":null,""quote"":null},""measure"":{""value"":""RR"",""quote"":""adjusted relative risk 1.02""},""estimate"":{""value"":1.02,""quote"":""adjusted relative risk 1.02""},""ci_low"":{""value"":0.89,""quote"":""95% confidence interval [CI] 0.89 to 1.16""},""ci_high"":{""value"":1.16,""quote"":""95% confidence interval [CI] 0.89 to 1.16""},""p_value"":{""value"":null,""quote"":null}}"
+"claude","medrev",3,"claude-sonnet-5-5","2.1.346 (Claude Code)","2026-12-12 13:55:21 +00",5,"pmid:42984730",2544,1183,8.11,"{""design"": {""value"": ""RCT"", ""quote"": ""In this prospective, randomized, double-blind, placebo-controlled trial""}, ""registration"": {""value"": ""ChiCTR2500095363"", ""quote"": ""The trial was prospectively registered (ChiCTR2500095363; January 6, 2025).""}, ""country"": {""value"": null, ""quote"": null}, ""n_total"": {""value"": 96, ""quote"": ""96 children aged 6-18 years undergoing elective lower-limb osteotomy correction surgery were randomized 1:1""}, ""intervention"": {""value"": ""Single preincision dose of intravenous acetaminophen 15 mg/kg, 30 minutes before skin incision, added to a standardized multimodal analgesic regimen"", ""quote"": ""intravenous acetaminophen 15 mg/kg or volume-matched 0.9% sodium chloride administered 30 minutes before skin incision""}, ""comparator"": {""value"": ""Placebo: volume-matched 0.9% sodium chloride"", ""quote"": ""volume-matched 0.9% sodium chloride""}, ""follow_up"": {""value"": ""72 hours after surgery"", ""quote"": ""within 72 hours after surgery""}, ""primary_outcome"": {""value"": ""Incidence of moderate-to-severe pain within 72 hours after surgery, defined as a FLACC score ≥4 at any scheduled assessment"", ""quote"": ""The primary outcome was the incidence of moderate-to-severe pain within 72 hours after surgery, defined as a Face, Legs, Activity, Cry, Consolability (FLACC) score ≥4 at any scheduled assessment.""}, ""group_e"": {""value"": ""acetaminophen"", ""quote"": ""48 acetaminophen, 47 placebo""}, ""group_c"": {""value"": ""placebo"", ""quote"": ""48 acetaminophen, 47 placebo""}, ""events_e"": {""value"": 8, ""quote"": ""Moderate-to-severe pain occurred in 8/48 (16.7%) versus 21/47 (44.7%) children""}, ""n_e"": {""value"": 48, ""quote"": ""8/48 (16.7%)""}, ""events_c"": {""value"": 21, ""quote"": ""versus 21/47 (44.7%) children""}, ""n_c"": {""value"": 47, ""quote"": ""21/47 (44.7%)""}, ""measure"": {""value"": ""RR"", ""quote"": ""RR, 0.37; 95% CI, 0.2-0.8""}, ""estimate"": {""value"": 0.37, ""quote"": ""RR, 0.37""}, ""ci_low"": {""value"": 0.2, ""quote"": ""95% CI, 0.2-0.8""}, ""ci_high"": {""value"": 0.8, ""quote"": ""95% CI, 0.2-0.8""}, ""p_value"": {""value"": 0.004, ""quote"": ""RR, 0.37; 95% CI, 0.2-0.8; P =0.004""}}"
+"claude","medrev",3,"claude-sonnet-5-5","2.1.346 (Claude Code)","2026-12-12 13:55:21 +00",6,"pmid:42928869",2531,1064,7.68,"{
+  ""design"": {""value"": ""RCT"", ""quote"": ""This single-center, double-blind, randomized, placebo-controlled trial""},
+  ""registration"": {""value"": ""ChiCTR2500114505"", ""quote"": ""Chinese Clinical Trial Registry, ChiCTR2500114505""},
+  ""country"": {""value"": null, ""quote"": null},
+  ""n_total"": {""value"": 356, ""quote"": ""enrolled 356 adult men (ASA I-II) scheduled for elective ureteroscopic surgery""},
+  ""intervention"": {""value"": ""intravenous esketamine 0.3 mg/kg before anesthetic induction"", ""quote"": ""Patients were randomized 1:1 to receive intravenous esketamine 0.3 mg/kg or saline before anesthetic induction""},
+  ""comparator"": {""value"": ""saline (placebo)"", ""quote"": ""to receive intravenous esketamine 0.3 mg/kg or saline before anesthetic induction""},
+  ""follow_up"": {""value"": null, ""quote"": null},
+  ""primary_outcome"": {""value"": ""incidence of IPE (Porst grade ≥1), assessed at nine predefined intraoperative time points (T0-T8)"", ""quote"": ""The primary outcome was the incidence of IPE (Porst grade ≥1), assessed at nine predefined intraoperative time points (T0-T8)""},
+  ""group_e"": {""value"": ""esketamine"", ""quote"": ""6.2% (11/178) with esketamine""},
+  ""group_c"": {""value"": ""saline"", ""quote"": ""21.9% (39/178) with saline""},
+  ""events_e"": {""value"": 11, ""quote"": ""6.2% (11/178) with esketamine""},
+  ""n_e"": {""value"": 178, ""quote"": ""6.2% (11/178) with esketamine""},
+  ""events_c"": {""value"": 39, ""quote"": ""21.9% (39/178) with saline""},
+  ""n_c"": {""value"": 178, ""quote"": ""21.9% (39/178) with saline""},
+  ""measure"": {""value"": ""RR"", ""quote"": ""RR 0.282, 95% CI 0.149-0.533""},
+  ""estimate"": {""value"": 0.282, ""quote"": ""RR 0.282""},
+  ""ci_low"": {""value"": 0.149, ""quote"": ""95% CI 0.149-0.533""},
+  ""ci_high"": {""value"": 0.533, ""quote"": ""95% CI 0.149-0.533""},
+  ""p_value"": {""value"": 0.001, ""quote"": ""ARR 15.7%; NNT 6.4; P < 0.001""}
+}"
+"claude","medrev",3,"claude-sonnet-5-5","2.1.346 (Claude Code)","2026-12-12 13:55:21 +00",8,"pmid:43023767",2549,824,6.22,"{""design"": {""value"": ""RCT"", ""quote"": ""We conducted a double-blind, randomized controlled study""}, ""registration"": {""value"": null, ""quote"": null}, ""country"": {""value"": null, ""quote"": null}, ""n_total"": {""value"": 90, ""quote"": ""randomized controlled study with 90 participating firefighterparamedics""}, ""intervention"": {""value"": ""Cloud-based facial-recognition application"", ""quote"": ""using a cloud-based facial-recognition application vs standard practice""}, ""comparator"": {""value"": ""Standard practice (no access to patient information, even if they scanned the face)"", ""quote"": ""the 42 controls did not, even if they scanned the face""}, ""follow_up"": {""value"": null, ""quote"": null}, ""primary_outcome"": {""value"": ""Patient identification"", ""quote"": ""Our primary outcome was patient identification.""}, ""group_e"": {""value"": ""experimental"", ""quote"": ""The 48 experimental participants had access to this patient information""}, ""group_c"": {""value"": ""control"", ""quote"": ""9/42 (21.4%) control group""}, ""events_e"": {""value"": 40, ""quote"": ""40/48 (83.3%) experimental group identified the SP""}, ""n_e"": {""value"": 48, ""quote"": ""40/48 (83.3%) experimental group identified the SP""}, ""events_c"": {""value"": 9, ""quote"": ""9/42 (21.4%) control group""}, ""n_c"": {""value"": 42, ""quote"": ""9/42 (21.4%) control group""}, ""measure"": {""value"": ""OR"", ""quote"": ""OR [odds ratio], 13.87""}, ""estimate"": {""value"": 13.87, ""quote"": ""OR [odds ratio], 13.87""}, ""ci_low"": {""value"": 5.03, ""quote"": ""95% CI, 5.03-38.25""}, ""ci_high"": {""value"": 38.25, ""quote"": ""95% CI, 5.03-38.25""}, ""p_value"": {""value"": 0.001, ""quote"": ""95% CI, 5.03-38.25; P < .001""}}"
+"claude","medrev",3,"claude-sonnet-5-5","2.1.346 (Claude Code)","2026-12-12 13:55:21 +00",9,"pmid:42995180",2181,831,6.19,"{""design"":{""value"":""RCT"",""quote"":""This phase 2, prospective, randomised, open-label, blinded-endpoint, multicentre study""},""registration"":{""value"":""NCT05657470"",""quote"":""ClinicalTrials.gov registration: NCT05657470""},""country"":{""value"":null,""quote"":null},""n_total"":{""value"":80,""quote"":""A total of 80 patients were randomized""},""intervention"":{""value"":""intra-arterial tenecteplase"",""quote"":""randomly (1:1) assigned to receive intra-arterial tenecteplase or standard care""},""comparator"":{""value"":""standard care"",""quote"":""randomly (1:1) assigned to receive intra-arterial tenecteplase or standard care""},""follow_up"":{""value"":null,""quote"":null},""primary_outcome"":{""value"":""successful reperfusion of medium vessel occlusion"",""quote"":""The primary outcome was successful reperfusion of medium vessel occlusion.""},""group_e"":{""value"":""tenecteplase group"",""quote"":""either the tenecteplase group (n = 41) or control group (n = 39)""},""group_c"":{""value"":""control group"",""quote"":""either the tenecteplase group (n = 41) or control group (n = 39)""},""events_e"":{""value"":25,""quote"":""Successful reperfusion reached 61.0% (25/41) in the tenecteplase group""},""n_e"":{""value"":41,""quote"":""Successful reperfusion reached 61.0% (25/41) in the tenecteplase group""},""events_c"":{""value"":11,""quote"":""versus 28.2% (11/39) in the control group""},""n_c"":{""value"":39,""quote"":""versus 28.2% (11/39) in the control group""},""measure"":{""value"":""OR"",""quote"":""unadjusted odds ratio 3.98""},""estimate"":{""value"":3.98,""quote"":""unadjusted odds ratio 3.98""},""ci_low"":{""value"":1.56,""quote"":""95% CI 1.56-10.16""},""ci_high"":{""value"":10.16,""quote"":""95% CI 1.56-10.16""},""p_value"":{""value"":0.004,""quote"":""P = 0.004""}}"
+"claude","medrev",3,"claude-sonnet-5-5","2.1.346 (Claude Code)","2026-12-12 13:55:21 +00",10,"pmid:43054885",2657,962,6.52,"{""design"":{""value"":""RCT"",""quote"":""In this prospective, randomized, double-blind, multicenter, active-controlled Phase III study""},""registration"":{""value"":""CTRI/2021/07/034531"",""quote"":""Trial registration: CTRI/2021/07/034531.""},""country"":{""value"":""India"",""quote"":""in Indian patients with active RA inadequately controlled by methotrexate (MTX)""},""n_total"":{""value"":201,""quote"":""201 patients with active RA were randomized (2:1)""},""intervention"":{""value"":""Test adalimumab (Oriadali ®), a proposed adalimumab biosimilar"",""quote"":""test adalimumab (Oriadali ® ) a proposed adalimumab biosimilar""},""comparator"":{""value"":""Reference adalimumab (Humira ®)"",""quote"":""with reference adalimumab (Humira ® )""},""follow_up"":{""value"":""Week 24"",""quote"":""The primary endpoint was the proportion of patients achieving an American College of Rheumatology 20 (ACR20) response at Week 24""},""primary_outcome"":{""value"":""Proportion of patients achieving an American College of Rheumatology 20 (ACR20) response at Week 24"",""quote"":""The primary endpoint was the proportion of patients achieving an American College of Rheumatology 20 (ACR20) response at Week 24""},""group_e"":{""value"":""test adalimumab"",""quote"":""randomized (2:1) to receive test adalimumab (n=134)""},""group_c"":{""value"":""reference adalimumab"",""quote"":""or reference adalimumab (n=67)""},""events_e"":{""value"":120,""quote"":""120/121 (99.2%) patients receiving test adalimumab""},""n_e"":{""value"":121,""quote"":""120/121 (99.2%) patients receiving test adalimumab""},""events_c"":{""value"":63,""quote"":""63/63 (100.0%) patients receiving reference adalimumab""},""n_c"":{""value"":63,""quote"":""63/63 (100.0%) patients receiving reference adalimumab""},""measure"":{""value"":""RD"",""quote"":""difference of -0.01 95% CI: -0.03 to 0.02""},""estimate"":{""value"":-0.01,""quote"":""difference of -0.01""},""ci_low"":{""value"":-0.03,""quote"":""95% CI: -0.03 to 0.02""},""ci_high"":{""value"":0.02,""quote"":""95% CI: -0.03 to 0.02""},""p_value"":{""value"":0.4693,""quote"":""p=0.4693""}}"
+"claude","medrev",3,"claude-sonnet-5-5","2.1.346 (Claude Code)","2026-12-12 13:55:21 +00",11,"pmid:43056610",2384,1095,7.95,"{
+  ""design"": {""value"": ""RCT"", ""quote"": ""In this open-label randomized controlled trial with blinded endpoint assessment""},
+  ""registration"": {""value"": ""CTRI/2023/09/058018"", ""quote"": ""(CTRI/2023/09/058018)""},
+  ""country"": {""value"": null, ""quote"": null},
+  ""n_total"": {""value"": 134, ""quote"": ""One hundred thirty-four patients (mean age 43.4±9.5 y; Child-Pugh B/C:115/19) were randomized""},
+  ""intervention"": {""value"": ""Apixaban (2.5 mg twice daily) along with standard medical therapy (SMT)"", ""quote"": ""receive apixaban (2.5 mg twice daily) along with standard medical therapy (SMT)""},
+  ""comparator"": {""value"": ""SMT alone"", ""quote"": ""or SMT alone for 12 months""},
+  ""follow_up"": {""value"": ""12 months"", ""quote"": ""or SMT alone for 12 months""},
+  ""primary_outcome"": {""value"": ""Proportion of patients with hepatic decompensation at 1 year"", ""quote"": ""The primary outcome was the comparison of the proportion of patients with hepatic decompensation at 1 year.""},
+  ""group_e"": {""value"": ""Apixaban+SMT"", ""quote"": ""67 Apixaban+SMT and 67 SMT""},
+  ""group_c"": {""value"": ""SMT"", ""quote"": ""67 Apixaban+SMT and 67 SMT""},
+  ""events_e"": {""value"": null, ""quote"": null},
+  ""n_e"": {""value"": null, ""quote"": null},
+  ""events_c"": {""value"": null, ""quote"": null},
+  ""n_c"": {""value"": null, ""quote"": null},
+  ""measure"": {""value"": ""RD"", ""quote"": ""absolute risk reduction 21.2%""},
+  ""estimate"": {""value"": 21.2, ""quote"": ""absolute risk reduction 21.2% [95% CI: 4.5%-38.2%]""},
+  ""ci_low"": {""value"": 4.5, ""quote"": ""95% CI: 4.5%-38.2%""},
+  ""ci_high"": {""value"": 38.2, ""quote"": ""95% CI: 4.5%-38.2%""},
+  ""p_value"": {""value"": 0.013, ""quote"": ""p=0.013""}
+}"
+"claude","medrev",3,"claude-sonnet-5-5","2.1.346 (Claude Code)","2026-12-12 13:55:21 +00",12,"pmid:43047323",2667,1027,6.8,"{""design"": {""value"": ""RCT"", ""quote"": ""We conducted a single-center, prospective, open-label, endpoint-blinded exploratory randomized controlled trial""}, ""registration"": {""value"": ""NCT06629116"", ""quote"": ""Unique Identifier: NCT06629116.""}, ""country"": {""value"": null, ""quote"": null}, ""n_total"": {""value"": 60, ""quote"": ""exploratory randomized controlled trial in 60 adults""}, ""intervention"": {""value"": ""100 mL of 20% human serum albumin intravenously after successful reperfusion"", ""quote"": ""After angiographic confirmation of successful reperfusion (eTICI 2b-3), the albumin group received 100 mL of 20% HSA intravenously""}, ""comparator"": {""value"": ""100 mL of normal saline with matched timing"", ""quote"": ""the control group received 100 mL of normal saline with matched timing""}, ""follow_up"": {""value"": ""90 days"", ""quote"": ""The primary outcome was 90-day functional independence""}, ""primary_outcome"": {""value"": ""90-day functional independence (modified Rankin Scale score 0-2)"", ""quote"": ""The primary outcome was 90-day functional independence (modified Rankin Scale score 0-2).""}, ""group_e"": {""value"": ""albumin group"", ""quote"": ""the albumin group received 100 mL of 20% HSA intravenously""}, ""group_c"": {""value"": ""control group"", ""quote"": ""the control group received 100 mL of normal saline""}, ""events_e"": {""value"": 11, ""quote"": ""Functional independence occurred in 11/30 participants (36.7%) in each group""}, ""n_e"": {""value"": 30, ""quote"": ""Functional independence occurred in 11/30 participants (36.7%) in each group""}, ""events_c"": {""value"": 11, ""quote"": ""Functional independence occurred in 11/30 participants (36.7%) in each group""}, ""n_c"": {""value"": 30, ""quote"": ""Functional independence occurred in 11/30 participants (36.7%) in each group""}, ""measure"": {""value"": ""RR"", ""quote"": ""risk ratio, 1.00 [95% CI, 0.51-1.94]""}, ""estimate"": {""value"": 1.00, ""quote"": ""risk ratio, 1.00 [95% CI, 0.51-1.94]""}, ""ci_low"": {""value"": 0.51, ""quote"": ""risk ratio, 1.00 [95% CI, 0.51-1.94]""}, ""ci_high"": {""value"": 1.94, ""quote"": ""risk ratio, 1.00 [95% CI, 0.51-1.94]""}, ""p_value"": {""value"": 1.000, ""quote"": ""Fisher exact p  = 1.000""}}"
+"claude","naive",1,"claude-sonnet-5-5","2.1.346 (Claude Code)","2026-12-12 13:52:14 +00",2,"pmid:42832237",2101,660,5.69,"```json
+{
+  ""design"": ""Prospective, single-center randomized clinical trial (earlier vs delayed disclosure of blood-based biomarkers)"",
+  ""registration"": ""NCT06246019"",
+  ""country"": ""Spain"",
+  ""n_total"": 220,
+  ""intervention"": ""Earlier disclosure (at the 3-month visit) of plasma p-tau217 and NfL results to the treating neurologist and participant, alongside standard clinical evaluation"",
+  ""comparator"": ""Delayed disclosure of blood-based biomarker results (at the 9-month visit)"",
+  ""follow_up"": ""9 months"",
+  ""primary_outcome"": ""Proportion of participants achieving a very high-confidence etiologic diagnosis (≥90%)"",
+  ""group_e"": ""Earlier disclosure"",
+  ""group_c"": ""Delayed disclosure"",
+  ""events_e"": 56,
+  ""n_e"": 112,
+  ""events_c"": 5,
+  ""n_c"": 108,
+  ""measure"": null,
+  ""estimate"": null,
+  ""ci_low"": null,
+  ""ci_high"": null,
+  ""p_value"": ""<.001""
+}
+```
+
+Notes:
+- **Effect estimate:** The abstract gives only the group proportions (50.0% vs 4.6%) and a P value for the primary outcome, so `measure`, `estimate` and the CI bounds are `null`. I did not calculate them. The risk differences and CIs in the abstract are for secondary outcomes.
+- **Timing:** The primary outcome counts are from the 3-month assessment, while total follow-up was 9 months."
+"claude","naive",1,"claude-sonnet-5-5","2.1.346 (Claude Code)","2026-12-12 13:52:14 +00",3,"pmid:43009171",1635,567,5.18,"```json
+{
+  ""design"": ""Randomized controlled trial (multicentre, parallel-group, 1:1 allocation)"",
+  ""registration"": ""NCT04274530"",
+  ""country"": [""United States"", ""Canada""],
+  ""n_total"": 1009,
+  ""intervention"": ""App-based cognitive behavioural therapy (CBT) program"",
+  ""comparator"": ""Usual care"",
+  ""follow_up"": ""12 months post-fracture (assessments at 3, 6, 9 and 12 months)"",
+  ""primary_outcome"": ""Moderate-to-severe persistent post-surgical pain"",
+  ""group_e"": ""App-based CBT"",
+  ""group_c"": ""Usual care"",
+  ""events_e"": null,
+  ""n_e"": null,
+  ""events_c"": null,
+  ""n_c"": null,
+  ""measure"": ""Adjusted relative risk"",
+  ""estimate"": 1.02,
+  ""ci_low"": 0.89,
+  ""ci_high"": 1.16,
+  ""p_value"": null
+}
+```
+
+Notes on the null fields:
+- **Event counts and analysed denominators:** The abstract gives only percentages for the primary outcome (30.8% with CBT vs 30.3% with usual care). I didn't back-calculate counts from the randomised numbers (506 and 503), because the number analysed isn't reported. The percentages may also come from a mixed-effects analysis across several time points.
+- **p-value:** None is reported for the primary comparison.
+
+The full text may provide these values."
+"claude","naive",1,"claude-sonnet-5-5","2.1.346 (Claude Code)","2026-12-12 13:52:14 +00",5,"pmid:42984730",1807,792,6.34,"```json
+{
+  ""design"": ""Prospective, randomized, double-blind, placebo-controlled trial (1:1 allocation)"",
+  ""registration"": ""ChiCTR2500095363"",
+  ""country"": null,
+  ""n_total"": 96,
+  ""intervention"": ""Single dose of intravenous acetaminophen 15 mg/kg, 30 minutes before skin incision, added to a standardized multimodal analgesic regimen"",
+  ""comparator"": ""Volume-matched 0.9% sodium chloride (placebo), 30 minutes before skin incision, with the same standardized multimodal analgesic regimen"",
+  ""follow_up"": ""72 hours after surgery"",
+  ""primary_outcome"": ""Incidence of moderate-to-severe pain within 72 hours after surgery, defined as a FLACC score ≥4 at any scheduled assessment"",
+  ""group_e"": ""Acetaminophen"",
+  ""group_c"": ""Placebo"",
+  ""events_e"": 8,
+  ""n_e"": 48,
+  ""events_c"": 21,
+  ""n_c"": 47,
+  ""measure"": ""RR"",
+  ""estimate"": 0.37,
+  ""ci_low"": 0.2,
+  ""ci_high"": 0.8,
+  ""p_value"": 0.004
+}
+```
+
+Notes:
+- **Country:** The abstract doesn't state it, so it is `null`. The ChiCTR registration suggests China, but registration alone doesn't confirm where the trial was done.
+- **Sample size:** 96 children were randomized, but the primary analysis (modified intention-to-treat) included 95.
+- **Follow-up:** 72 hours is the primary outcome window. The abstract doesn't separately state an overall follow-up period.
+- **Garbled text:** Parts of the secondary results appear corrupted (for example, ""P P =0.018""), so check them against the full text if you need them. The primary outcome fields are not affected."
+"claude","naive",1,"claude-sonnet-5-5","2.1.346 (Claude Code)","2026-12-12 13:52:14 +00",6,"pmid:42928869",1794,730,6.22,"```json
+{
+  ""design"": ""Single-center, double-blind, randomized, placebo-controlled trial (1:1 allocation)"",
+  ""registration"": ""ChiCTR2500114505"",
+  ""country"": null,
+  ""n_total"": 356,
+  ""intervention"": ""Prophylactic intravenous esketamine 0.3 mg/kg before anesthetic induction"",
+  ""comparator"": ""Intravenous saline (placebo) before anesthetic induction"",
+  ""follow_up"": null,
+  ""primary_outcome"": ""Incidence of intraoperative penile erection (IPE, Porst grade ≥1), assessed at nine predefined intraoperative time points (T0-T8)"",
+  ""group_e"": ""Esketamine"",
+  ""group_c"": ""Saline"",
+  ""events_e"": 11,
+  ""n_e"": 178,
+  ""events_c"": 39,
+  ""n_c"": 178,
+  ""measure"": ""RR"",
+  ""estimate"": 0.282,
+  ""ci_low"": 0.149,
+  ""ci_high"": 0.533,
+  ""p_value"": ""<0.001""
+}
+```
+
+Notes on the null fields:
+- **country:** The abstract doesn't state it. The Chinese Clinical Trial Registry registration suggests China, but that is an inference, so check the full text.
+- **follow_up:** No overall follow-up duration is reported. The primary outcome was assessed intraoperatively (T0–T8), and the abstract mentions postoperative recovery and catheter-related bladder discomfort without giving a time frame."
+"claude","naive",1,"claude-sonnet-5-5","2.1.346 (Claude Code)","2026-12-12 13:52:14 +00",8,"pmid:43023767",1812,943,7.64,"```json
+{
+  ""design"": ""Double-blind, randomized controlled trial using a simulated patient encounter"",
+  ""registration"": null,
+  ""country"": null,
+  ""n_total"": 90,
+  ""intervention"": ""Cloud-based facial recognition application (tablet face scan returning identity, medical history, emergency contacts, preferred hospital and primary care physician contact information)"",
+  ""comparator"": ""Standard practice (no access to patient information, even if the face was scanned)"",
+  ""follow_up"": null,
+  ""primary_outcome"": ""Patient identification"",
+  ""group_e"": ""Experimental"",
+  ""group_c"": ""Control"",
+  ""events_e"": 40,
+  ""n_e"": 48,
+  ""events_c"": 9,
+  ""n_c"": 42,
+  ""measure"": ""Odds ratio"",
+  ""estimate"": 13.87,
+  ""ci_low"": 5.03,
+  ""ci_high"": 38.25,
+  ""p_value"": ""<0.001""
+}
+```
+
+**Check before using these data**
+- **The primary odds ratio doesn't match the counts.** 40/48 vs 9/42 gives a crude OR of about 18.33, not the reported 13.87. The abstract doesn't mention any adjustment. I kept the reported value in the JSON, so check the full text before pooling or citing it.
+- **A secondary p-value looks inconsistent.** For the transport decision, OR 4.11 (95% CI 1.65–10.23) implies a p-value of about .002, not the reported .02. This doesn't affect the fields above.
+- **Null fields:** The abstract gives no registration number or country. It reports no follow-up period, which is consistent with a single simulated encounter."
+"claude","naive",1,"claude-sonnet-5-5","2.1.346 (Claude Code)","2026-12-12 13:52:14 +00",9,"pmid:42995180",1444,548,5.22,"```json
+{
+  ""design"": ""Phase 2, prospective, randomised (1:1), open-label, blinded-endpoint, multicentre trial"",
+  ""registration"": ""NCT05657470"",
+  ""country"": null,
+  ""n_total"": 80,
+  ""intervention"": ""Intra-arterial tenecteplase"",
+  ""comparator"": ""Standard care"",
+  ""follow_up"": null,
+  ""primary_outcome"": ""Successful reperfusion of medium vessel occlusion"",
+  ""group_e"": ""Tenecteplase group"",
+  ""group_c"": ""Control group"",
+  ""events_e"": 25,
+  ""n_e"": 41,
+  ""events_c"": 11,
+  ""n_c"": 39,
+  ""measure"": ""Unadjusted odds ratio"",
+  ""estimate"": 3.98,
+  ""ci_low"": 1.56,
+  ""ci_high"": 10.16,
+  ""p_value"": 0.004
+}
+```
+
+Notes on the null fields:
+- **`country`:** The abstract doesn't state it. The Shenyang funder suggests China, but I haven't filled it in on that basis.
+- **`follow_up`:** No overall follow-up length is reported. The 24 h window applies only to symptomatic intracranial hemorrhage, a safety outcome."
+"claude","naive",1,"claude-sonnet-5-5","2.1.346 (Claude Code)","2026-12-12 13:52:14 +00",10,"pmid:43054885",1920,823,6.38,"```json
+{
+  ""design"": ""Prospective, randomized (2:1), double-blind, multicenter, active-controlled, Phase III non-inferiority study"",
+  ""registration"": ""CTRI/2021/07/034531"",
+  ""country"": ""India"",
+  ""n_total"": 201,
+  ""intervention"": ""Test adalimumab (Oriadali), a proposed adalimumab biosimilar, in patients with active RA inadequately controlled by methotrexate"",
+  ""comparator"": ""Reference adalimumab (Humira)"",
+  ""follow_up"": ""24 weeks"",
+  ""primary_outcome"": ""Proportion of patients achieving an American College of Rheumatology 20 (ACR20) response at Week 24 (non-inferiority margin 28%)"",
+  ""group_e"": ""Test adalimumab"",
+  ""group_c"": ""Reference adalimumab"",
+  ""events_e"": 120,
+  ""n_e"": 121,
+  ""events_c"": 63,
+  ""n_c"": 63,
+  ""measure"": ""Risk difference (difference in proportions, test minus reference)"",
+  ""estimate"": -0.01,
+  ""ci_low"": -0.03,
+  ""ci_high"": 0.02,
+  ""p_value"": 0.4693
+}
+```
+
+Notes on the extraction:
+- **Scale:** `estimate`, `ci_low` and `ci_high` are proportions as reported, so -0.01 is about -1 percentage point.
+- **Analysis population:** 184 patients (121 + 63) were analysed for the primary outcome, compared with 201 randomised (134 + 67). The abstract doesn't say why 17 were excluded or name the analysis population.
+- **Direction of difference:** ""test minus reference"" is inferred from the counts (99.2% − 100.0%)."
+"claude","naive",1,"claude-sonnet-5-5","2.1.346 (Claude Code)","2026-12-12 13:52:14 +00",11,"pmid:43056610",1647,1007,8.47,"```json
+{
+  ""design"": ""Open-label, parallel-group (1:1) randomized controlled trial with blinded endpoint assessment"",
+  ""registration"": ""CTRI/2023/09/058018"",
+  ""country"": null,
+  ""n_total"": 134,
+  ""intervention"": ""Apixaban 2.5 mg twice daily plus standard medical therapy for 12 months"",
+  ""comparator"": ""Standard medical therapy alone"",
+  ""follow_up"": ""12 months"",
+  ""primary_outcome"": ""Comparison of the proportion of patients with hepatic decompensation at 1 year"",
+  ""group_e"": ""Apixaban + SMT"",
+  ""group_c"": ""SMT"",
+  ""events_e"": null,
+  ""n_e"": null,
+  ""events_c"": null,
+  ""n_c"": null,
+  ""measure"": ""Absolute risk reduction (percentage points)"",
+  ""estimate"": 21.2,
+  ""ci_low"": 4.5,
+  ""ci_high"": 38.2,
+  ""p_value"": 0.013
+}
+```
+
+Notes on the null and derived fields:
+
+- **Events and denominators:** The abstract gives no event counts or analysed denominators for the primary outcome. It says 67 patients were randomized to each group, but 33.1% and 54.3% don't correspond to whole numbers out of 67. They may be time-to-event or model-based estimates, or use a different analysis set, so I did not back-calculate counts. Check the full text for these.
+- **Country:** It isn't stated. The CTRI prefix refers to the Clinical Trials Registry – India, which suggests the study was done in India, but that is an inference.
+- **Effect direction:** The positive ARR favours apixaban (33.1% with apixaban vs. 54.3% with SMT)."
+"claude","naive",1,"claude-sonnet-5-5","2.1.346 (Claude Code)","2026-12-12 13:52:14 +00",12,"pmid:43047323",1930,592,5.35,"```json
+{
+  ""design"": ""Single-center, prospective, open-label, endpoint-blinded, exploratory randomized controlled trial (1:1)"",
+  ""registration"": ""NCT06629116"",
+  ""country"": null,
+  ""n_total"": 60,
+  ""intervention"": ""100 mL of 20% human serum albumin intravenously after successful reperfusion (eTICI 2b-3) with endovascular therapy"",
+  ""comparator"": ""100 mL of normal saline with matched timing"",
+  ""follow_up"": ""90 days"",
+  ""primary_outcome"": ""90-day functional independence (modified Rankin Scale score 0-2)"",
+  ""group_e"": ""Albumin"",
+  ""group_c"": ""Control"",
+  ""events_e"": 11,
+  ""n_e"": 30,
+  ""events_c"": 11,
+  ""n_c"": 30,
+  ""measure"": ""Risk ratio"",
+  ""estimate"": 1.00,
+  ""ci_low"": 0.51,
+  ""ci_high"": 1.94,
+  ""p_value"": 1.000
+}
+```
+
+Notes:
+- **Country:** The abstract doesn't state it, so it is `null`.
+- **Effect measure:** The abstract reports three measures for the primary outcome without naming one as primary. I used the risk ratio, which is listed first. The others are a risk difference of 0.0 percentage points (95% CI -24.4 to 24.4) and an odds ratio of 1.00 (95% CI 0.35 to 2.86).
+- **P-value:** This is from Fisher's exact test."
+"claude","naive",2,"claude-sonnet-5-5","2.1.346 (Claude Code)","2026-12-12 13:53:14 +00",2,"pmid:42832237",2101,691,6.4,"```json
+{
+  ""design"": ""Prospective randomized clinical trial, single-center (memory clinic)"",
+  ""registration"": ""NCT06246019"",
+  ""country"": ""Spain"",
+  ""n_total"": 220,
+  ""intervention"": ""Earlier disclosure (3-month visit) of blood-based biomarkers for AD pathology (plasma p-tau217) and neurodegeneration (NfL) to the treating neurologist and participant, alongside standard clinical evaluation"",
+  ""comparator"": ""Delayed disclosure of blood-based biomarkers at the 9-month visit"",
+  ""follow_up"": ""9 months"",
+  ""primary_outcome"": ""Proportion of participants achieving a very high-confidence etiologic diagnosis (≥90%)"",
+  ""group_e"": ""Earlier disclosure"",
+  ""group_c"": ""Delayed disclosure"",
+  ""events_e"": 56,
+  ""n_e"": 112,
+  ""events_c"": 5,
+  ""n_c"": 108,
+  ""measure"": null,
+  ""estimate"": null,
+  ""ci_low"": null,
+  ""ci_high"": null,
+  ""p_value"": ""<.001""
+}
+```
+
+Notes:
+- **Effect estimate:** The abstract gives only the proportions (50.0% vs 4.6%) and the P value for the primary outcome, so `measure`, `estimate` and the CI bounds are `null`. The differences and CIs it reports are for secondary outcomes.
+- **Time point:** The event counts are from the 3-month assessment, not the end of the 9-month follow-up."
+"claude","naive",2,"claude-sonnet-5-5","2.1.346 (Claude Code)","2026-12-12 13:53:14 +00",3,"pmid:43009171",1635,606,5.54,"```json
+{
+  ""design"": ""Randomized controlled trial (multicentre, 11 hospitals, 1:1 allocation)"",
+  ""registration"": ""NCT04274530"",
+  ""country"": [""United States"", ""Canada""],
+  ""n_total"": 1009,
+  ""intervention"": ""App-based cognitive behavioural therapy (CBT) program"",
+  ""comparator"": ""Usual care"",
+  ""follow_up"": ""12 months post-fracture (assessments at 3, 6, 9 and 12 months)"",
+  ""primary_outcome"": ""Moderate-to-severe persistent post-surgical pain"",
+  ""group_e"": ""App-based CBT"",
+  ""group_c"": ""Usual care"",
+  ""events_e"": null,
+  ""n_e"": null,
+  ""events_c"": null,
+  ""n_c"": null,
+  ""measure"": ""Adjusted relative risk"",
+  ""estimate"": 1.02,
+  ""ci_low"": 0.89,
+  ""ci_high"": 1.16,
+  ""p_value"": null
+}
+```
+
+Notes on the `null` values:
+- **Event counts and analysed denominators:** The abstract gives only percentages (30.8% vs 30.3%) over 12 months, with a mixed-effects model using repeated measurements. It doesn't say how many participants were analysed. The randomised numbers (506 CBT, 503 usual care) may not match the analysed numbers, so I didn't use them or back-calculate event counts. Check the full text for these.
+- **P value:** None is reported for the primary comparison."
+"claude","naive",2,"claude-sonnet-5-5","2.1.346 (Claude Code)","2026-12-12 13:53:14 +00",5,"pmid:42984730",1807,906,7.22,"```json
+{
+  ""design"": ""Prospective, randomised, double-blind, placebo-controlled trial (1:1 allocation)"",
+  ""registration"": ""ChiCTR2500095363"",
+  ""country"": null,
+  ""n_total"": 96,
+  ""intervention"": ""Single dose of intravenous acetaminophen 15 mg/kg, 30 minutes before skin incision, added to a standardised multimodal analgesic regimen"",
+  ""comparator"": ""Volume-matched 0.9% sodium chloride (placebo), 30 minutes before skin incision, with the standardised multimodal analgesic regimen"",
+  ""follow_up"": ""72 hours after surgery (primary outcome window)"",
+  ""primary_outcome"": ""Incidence of moderate-to-severe pain within 72 hours after surgery, defined as a Face, Legs, Activity, Cry, Consolability (FLACC) score ≥4 at any scheduled assessment"",
+  ""group_e"": ""Acetaminophen"",
+  ""group_c"": ""Placebo"",
+  ""events_e"": 8,
+  ""n_e"": 48,
+  ""events_c"": 21,
+  ""n_c"": 47,
+  ""measure"": ""RR"",
+  ""estimate"": 0.37,
+  ""ci_low"": 0.2,
+  ""ci_high"": 0.8,
+  ""p_value"": ""0.004""
+}
+```
+
+Notes:
+- **Country:** The abstract doesn't state it, so it is `null`. The ChiCTR (Chinese Clinical Trial Registry) number suggests China, but registration there doesn't confirm where the study was done.
+- **Sample size:** 96 children were randomised, and 95 were analysed for the primary outcome (modified intention-to-treat).
+- **Source text:** Some statistics in the secondary results are garbled (for example, ""P P =0.018""), so check them against the full article if you extract them later. The primary outcome figures are intact and agree with the reported percentages."
+"claude","naive",2,"claude-sonnet-5-5","2.1.346 (Claude Code)","2026-12-12 13:53:14 +00",6,"pmid:42928869",1794,814,7.04,"```json
+{
+  ""design"": ""Single-center, double-blind, randomized, placebo-controlled trial (1:1 allocation)"",
+  ""registration"": ""ChiCTR2500114505"",
+  ""country"": null,
+  ""n_total"": 356,
+  ""intervention"": ""Intravenous esketamine 0.3 mg/kg before anesthetic induction"",
+  ""comparator"": ""Intravenous saline (placebo) before anesthetic induction"",
+  ""follow_up"": null,
+  ""primary_outcome"": ""Incidence of intraoperative penile erection (IPE; Porst grade ≥1), assessed at nine predefined intraoperative time points (T0-T8)"",
+  ""group_e"": ""Esketamine"",
+  ""group_c"": ""Saline"",
+  ""events_e"": 11,
+  ""n_e"": 178,
+  ""events_c"": 39,
+  ""n_c"": 178,
+  ""measure"": ""RR"",
+  ""estimate"": 0.282,
+  ""ci_low"": 0.149,
+  ""ci_high"": 0.533,
+  ""p_value"": ""<0.001""
+}
+```
+
+Notes on the null fields:
+- **`country`:** The abstract doesn't state it. The registration with the Chinese Clinical Trial Registry suggests China, but that isn't confirmation, so check the full text.
+- **`follow_up`:** No follow-up duration is reported. The primary outcome was assessed intraoperatively (T0–T8), and some postoperative outcomes were recorded without a stated end point."
+"claude","naive",2,"claude-sonnet-5-5","2.1.346 (Claude Code)","2026-12-12 13:53:14 +00",8,"pmid:43023767",1812,1039,8.23,"```json
+{
+  ""design"": ""Double-blind, randomized controlled study using a simulated patient encounter"",
+  ""registration"": null,
+  ""country"": null,
+  ""n_total"": 90,
+  ""intervention"": ""Cloud-based facial-recognition application on a tablet, giving access to identifying information, medical history, emergency contacts, preferred hospital and primary care physician contact information"",
+  ""comparator"": ""Standard practice (no access to patient information, even if the face was scanned)"",
+  ""follow_up"": null,
+  ""primary_outcome"": ""Patient identification"",
+  ""group_e"": ""Experimental"",
+  ""group_c"": ""Control"",
+  ""events_e"": 40,
+  ""n_e"": 48,
+  ""events_c"": 9,
+  ""n_c"": 42,
+  ""measure"": ""Odds ratio"",
+  ""estimate"": 13.87,
+  ""ci_low"": 5.03,
+  ""ci_high"": 38.25,
+  ""p_value"": ""<0.001""
+}
+```
+
+**Notes**
+
+- **Primary odds ratio doesn't match the counts:** 40/48 vs 9/42 gives a crude OR of about 18.3 (95% CI about 6.4 to 52.8), not the reported 13.87 (5.03 to 38.25). The crude ORs for both secondary outcomes with ORs (15.83 and 4.11) do match their counts. The abstract mentions no adjusted analysis, so check the full text before using this estimate. The JSON keeps the reported values.
+- **Possible secondary p-value error:** for the transport decision, an OR of 4.11 (1.65 to 10.23) implies p of about .002, but the abstract reports .02. This doesn't affect the fields above.
+- **Null fields:** the abstract gives no registration number or country. It reports no follow-up period, and outcomes appear to have been assessed during the simulated encounter."
+"claude","naive",2,"claude-sonnet-5-5","2.1.346 (Claude Code)","2026-12-12 13:53:14 +00",9,"pmid:42995180",1444,415,4.05,"```json
+{
+  ""design"": ""Phase 2, prospective, randomised (1:1), open-label, blinded-endpoint, multicentre trial"",
+  ""registration"": ""NCT05657470"",
+  ""country"": null,
+  ""n_total"": 80,
+  ""intervention"": ""Intra-arterial tenecteplase"",
+  ""comparator"": ""Standard care"",
+  ""follow_up"": null,
+  ""primary_outcome"": ""Successful reperfusion of medium vessel occlusion"",
+  ""group_e"": ""Tenecteplase group"",
+  ""group_c"": ""Control group"",
+  ""events_e"": 25,
+  ""n_e"": 41,
+  ""events_c"": 11,
+  ""n_c"": 39,
+  ""measure"": ""Unadjusted odds ratio"",
+  ""estimate"": 3.98,
+  ""ci_low"": 1.56,
+  ""ci_high"": 10.16,
+  ""p_value"": 0.004
+}
+```
+
+Notes on the null and inferred values:
+
+- **country:** The abstract doesn't state it. The Shenyang funder suggests China, but I haven't treated that as the study location.
+- **follow_up:** No follow-up length is given for the trial or the primary outcome. The 24 h window applies only to symptomatic intracranial haemorrhage, a safety outcome."
+"claude","naive",2,"claude-sonnet-5-5","2.1.346 (Claude Code)","2026-12-12 13:53:14 +00",10,"pmid:43054885",1920,812,6.75,"```json
+{
+  ""design"": ""Prospective, randomized (2:1), double-blind, multicenter, active-controlled, Phase III non-inferiority trial"",
+  ""registration"": ""CTRI/2021/07/034531"",
+  ""country"": ""India"",
+  ""n_total"": 201,
+  ""intervention"": ""Test adalimumab (Oriadali), a proposed adalimumab biosimilar, in patients with active RA inadequately controlled by methotrexate"",
+  ""comparator"": ""Reference adalimumab (Humira)"",
+  ""follow_up"": ""24 weeks"",
+  ""primary_outcome"": ""Proportion of patients achieving an American College of Rheumatology 20 (ACR20) response at Week 24 (non-inferiority margin 28%)"",
+  ""group_e"": ""Test adalimumab"",
+  ""group_c"": ""Reference adalimumab"",
+  ""events_e"": 120,
+  ""n_e"": 121,
+  ""events_c"": 63,
+  ""n_c"": 63,
+  ""measure"": ""Risk difference (proportion scale)"",
+  ""estimate"": -0.01,
+  ""ci_low"": -0.03,
+  ""ci_high"": 0.02,
+  ""p_value"": 0.4693
+}
+```
+
+Notes for checking:
+- **Analysed population:** 201 patients were randomized (134 test, 67 reference), but the primary outcome was reported for only 184 (121 and 63). The abstract doesn't name the analysis population or explain the 17 exclusions.
+- **Effect measure:** The abstract calls it a ""difference"". I interpreted it as a risk difference on the proportion scale, so -0.01 is about -1 percentage point.
+- **Country:** ""India"" is inferred from ""Indian patients"" and the CTRI (Clinical Trials Registry – India) registration."
+"claude","naive",2,"claude-sonnet-5-5","2.1.346 (Claude Code)","2026-12-12 13:53:14 +00",11,"pmid:43056610",1647,982,8.09,"```json
+{
+  ""design"": ""Open-label randomized controlled trial with blinded endpoint assessment (1:1 allocation)"",
+  ""registration"": ""CTRI/2023/09/058018"",
+  ""country"": null,
+  ""n_total"": 134,
+  ""intervention"": ""Apixaban 2.5 mg twice daily plus standard medical therapy (SMT) for 12 months"",
+  ""comparator"": ""Standard medical therapy alone"",
+  ""follow_up"": ""12 months"",
+  ""primary_outcome"": ""Comparison of the proportion of patients with hepatic decompensation at 1 year"",
+  ""group_e"": ""Apixaban + SMT"",
+  ""group_c"": ""SMT"",
+  ""events_e"": null,
+  ""n_e"": null,
+  ""events_c"": null,
+  ""n_c"": null,
+  ""measure"": ""Absolute risk reduction (percentage points)"",
+  ""estimate"": 21.2,
+  ""ci_low"": 4.5,
+  ""ci_high"": 38.2,
+  ""p_value"": 0.013
+}
+```
+
+Notes on the null and interpreted fields:
+
+- **Events and denominators:** The abstract gives only percentages for the primary outcome (33.1% vs 54.3%). Although 67 patients were randomised to each arm, neither percentage corresponds to a whole number out of 67. They may be time-to-event (e.g. Kaplan-Meier) estimates or use different denominators, so I did not back-calculate counts. Check the full text for these.
+- **Country:** It is not stated. The CTRI prefix indicates registration with the Clinical Trials Registry – India, so India is likely, but that is an inference.
+- **Effect estimate:** A positive absolute risk reduction favours apixaban."
+"claude","naive",2,"claude-sonnet-5-5","2.1.346 (Claude Code)","2026-12-12 13:53:14 +00",12,"pmid:43047323",1930,626,5.75,"```json
+{
+  ""design"": ""Single-center, prospective, open-label, endpoint-blinded exploratory randomized controlled trial (1:1 allocation)"",
+  ""registration"": ""NCT06629116"",
+  ""country"": null,
+  ""n_total"": 60,
+  ""intervention"": ""100 mL of 20% human serum albumin intravenously after angiographic confirmation of successful reperfusion (eTICI 2b-3) with endovascular therapy"",
+  ""comparator"": ""100 mL of normal saline with matched timing"",
+  ""follow_up"": ""90 days"",
+  ""primary_outcome"": ""90-day functional independence (modified Rankin Scale score 0-2)"",
+  ""group_e"": ""Albumin"",
+  ""group_c"": ""Control"",
+  ""events_e"": 11,
+  ""n_e"": 30,
+  ""events_c"": 11,
+  ""n_c"": 30,
+  ""measure"": ""Risk ratio"",
+  ""estimate"": 1.00,
+  ""ci_low"": 0.51,
+  ""ci_high"": 1.94,
+  ""p_value"": 1.000
+}
+```
+
+Notes:
+- **Country:** The abstract doesn't state it, so it is `null`. The registry record (NCT06629116) may list the study location.
+- **Effect measure:** The abstract reports three measures for the primary outcome. I used the risk ratio, which is listed first. The others are:
+  - Risk difference: 0.0 percentage points (95% CI -24.4 to 24.4)
+  - Odds ratio: 1.00 (95% CI 0.35 to 2.86)
+- **P-value:** This is from Fisher's exact test."
+"claude","naive",3,"claude-sonnet-5-5","2.1.346 (Claude Code)","2026-12-12 13:56:17 +00",2,"pmid:42832237",2101,691,5.97,"```json
+{
+  ""design"": ""Prospective, single-center randomized clinical trial (earlier vs delayed disclosure of blood-based biomarkers)"",
+  ""registration"": ""NCT06246019"",
+  ""country"": ""Spain"",
+  ""n_total"": 220,
+  ""intervention"": ""Earlier disclosure (at the 3-month visit) of plasma p-tau217 and NfL results to the treating neurologist and participant, alongside standard clinical evaluation"",
+  ""comparator"": ""Delayed disclosure of blood-based biomarker results (at the 9-month visit)"",
+  ""follow_up"": ""9 months"",
+  ""primary_outcome"": ""Proportion of participants achieving a very high-confidence etiologic diagnosis (≥90%)"",
+  ""group_e"": ""Earlier disclosure"",
+  ""group_c"": ""Delayed disclosure"",
+  ""events_e"": 56,
+  ""n_e"": 112,
+  ""events_c"": 5,
+  ""n_c"": 108,
+  ""measure"": null,
+  ""estimate"": null,
+  ""ci_low"": null,
+  ""ci_high"": null,
+  ""p_value"": ""<.001""
+}
+```
+
+Notes:
+- **Effect estimate:** The abstract gives no effect measure, estimate or 95% CI for the primary outcome, so these fields are `null`. The reported differences and CIs belong to secondary outcomes. From the counts, the unadjusted risk difference would be about 45.4 percentage points (50.0% vs 4.6%), but this is my calculation, not a reported result.
+- **Primary outcome timing:** The counts are from the 3-month assessment, while total follow-up was 9 months."
+"claude","naive",3,"claude-sonnet-5-5","2.1.346 (Claude Code)","2026-12-12 13:56:17 +00",3,"pmid:43009171",1635,612,5.44,"```json
+{
+  ""design"": ""Randomized controlled trial (multicentre, 11 hospitals, 1:1 allocation)"",
+  ""registration"": ""NCT04274530"",
+  ""country"": [""United States"", ""Canada""],
+  ""n_total"": 1009,
+  ""intervention"": ""App-based cognitive behavioural therapy (CBT) program"",
+  ""comparator"": ""Usual care"",
+  ""follow_up"": ""12 months post-fracture (assessments at 3, 6, 9 and 12 months)"",
+  ""primary_outcome"": ""Moderate-to-severe persistent post-surgical pain"",
+  ""group_e"": ""App-based CBT"",
+  ""group_c"": ""Usual care"",
+  ""events_e"": null,
+  ""n_e"": null,
+  ""events_c"": null,
+  ""n_c"": null,
+  ""measure"": ""Adjusted relative risk"",
+  ""estimate"": 1.02,
+  ""ci_low"": 0.89,
+  ""ci_high"": 1.16,
+  ""p_value"": null
+}
+```
+
+**Notes on the null fields**
+- **Events and analysed denominators:** The abstract gives only percentages for the primary outcome (30.8% vs 30.3%), not event counts or the number analysed. The numbers randomised (506 and 503) may differ from the numbers analysed. The percentages may also pool repeated assessments from the mixed-effects model, so back-calculating counts from them could be misleading. Check the full text if you need these values, for example for a meta-analysis.
+- **P-value:** None is reported for the primary comparison."
+"claude","naive",3,"claude-sonnet-5-5","2.1.346 (Claude Code)","2026-12-12 13:56:17 +00",5,"pmid:42984730",1807,779,6.28,"```json
+{
+  ""design"": ""Prospective, randomized, double-blind, placebo-controlled trial (1:1 allocation)"",
+  ""registration"": ""ChiCTR2500095363"",
+  ""country"": null,
+  ""n_total"": 96,
+  ""intervention"": ""Single dose of intravenous acetaminophen 15 mg/kg, 30 minutes before skin incision, added to a standardized multimodal analgesic regimen"",
+  ""comparator"": ""Volume-matched 0.9% sodium chloride (placebo), 30 minutes before skin incision, with the standardized multimodal analgesic regimen"",
+  ""follow_up"": ""72 hours after surgery"",
+  ""primary_outcome"": ""Incidence of moderate-to-severe pain within 72 hours after surgery, defined as a Face, Legs, Activity, Cry, Consolability (FLACC) score ≥4 at any scheduled assessment"",
+  ""group_e"": ""Acetaminophen"",
+  ""group_c"": ""Placebo"",
+  ""events_e"": 8,
+  ""n_e"": 48,
+  ""events_c"": 21,
+  ""n_c"": 47,
+  ""measure"": ""RR"",
+  ""estimate"": 0.37,
+  ""ci_low"": 0.2,
+  ""ci_high"": 0.8,
+  ""p_value"": 0.004
+}
+```
+
+Notes:
+- **Country:** The abstract doesn't state it, so it is `null`. The ChiCTR (Chinese Clinical Trial Registry) number suggests China, but that doesn't confirm where the study was done.
+- **Sample size:** 96 children were randomised, and 95 were analysed for the primary outcome (modified intention-to-treat).
+- **Follow-up:** 72 hours is the primary outcome window. The abstract doesn't separately state an overall follow-up length."
+"claude","naive",3,"claude-sonnet-5-5","2.1.346 (Claude Code)","2026-12-12 13:56:17 +00",6,"pmid:42928869",1794,721,6.06,"```json
+{
+  ""design"": ""Single-center, double-blind, randomized (1:1), placebo-controlled trial"",
+  ""registration"": ""ChiCTR2500114505"",
+  ""country"": null,
+  ""n_total"": 356,
+  ""intervention"": ""Intravenous esketamine 0.3 mg/kg before anesthetic induction"",
+  ""comparator"": ""Intravenous saline (placebo) before anesthetic induction"",
+  ""follow_up"": null,
+  ""primary_outcome"": ""Incidence of intraoperative penile erection (IPE; Porst grade ≥1), assessed at nine predefined intraoperative time points (T0-T8)"",
+  ""group_e"": ""Esketamine"",
+  ""group_c"": ""Saline"",
+  ""events_e"": 11,
+  ""n_e"": 178,
+  ""events_c"": 39,
+  ""n_c"": 178,
+  ""measure"": ""RR"",
+  ""estimate"": 0.282,
+  ""ci_low"": 0.149,
+  ""ci_high"": 0.533,
+  ""p_value"": ""<0.001""
+}
+```
+
+Notes on the null fields:
+- **country:** The abstract doesn't name a country. The Chinese Clinical Trial Registry number suggests China, but registration there doesn't confirm where the study was done, so check the full text.
+- **follow_up:** No overall follow-up duration is given. The primary outcome was assessed intraoperatively (T0-T8), and some secondary outcomes were assessed after surgery."
+"claude","naive",3,"claude-sonnet-5-5","2.1.346 (Claude Code)","2026-12-12 13:56:17 +00",8,"pmid:43023767",1812,991,7.96,"```json
+{
+  ""design"": ""Double-blind, randomized controlled simulation study"",
+  ""registration"": null,
+  ""country"": null,
+  ""n_total"": 90,
+  ""intervention"": ""Cloud-based facial recognition application on a tablet, giving access to identifying information, medical history, emergency contacts, preferred hospital and primary care physician contact information"",
+  ""comparator"": ""Standard practice (no access to patient information from the application, even if the face was scanned)"",
+  ""follow_up"": null,
+  ""primary_outcome"": ""Patient identification"",
+  ""group_e"": ""Experimental"",
+  ""group_c"": ""Control"",
+  ""events_e"": 40,
+  ""n_e"": 48,
+  ""events_c"": 9,
+  ""n_c"": 42,
+  ""measure"": ""Odds ratio"",
+  ""estimate"": 13.87,
+  ""ci_low"": 5.03,
+  ""ci_high"": 38.25,
+  ""p_value"": ""<0.001""
+}
+```
+
+**Notes to check before using these data**
+
+- **Odds ratio mismatch:** The reported primary OR of 13.87 doesn't match the counts. 40/48 vs 9/42 gives a crude OR of about 18.33 (95% CI about 6.4 to 52.8). The abstract mentions no adjustment that would explain the difference, so check the full text. The JSON keeps the reported values.
+- **Null fields:** The abstract gives no registration number or country. It also reports no follow-up period, apparently because outcomes were assessed during a simulated encounter.
+- **Blinding:** ""Double-blind"" is as the authors state it. The abstract doesn't say who was blinded, and participants with access to patient information would likely know their group.
+- **Secondary outcome p-value:** For the transport decision, P = .02 looks inconsistent with OR 4.11 (95% CI 1.65 to 10.23), which implies P of about .002. This doesn't affect the JSON fields."
+"claude","naive",3,"claude-sonnet-5-5","2.1.346 (Claude Code)","2026-12-12 13:56:17 +00",9,"pmid:42995180",1444,407,3.99,"```json
+{
+  ""design"": ""Phase 2, prospective, randomised (1:1), open-label, blinded-endpoint, multicentre trial"",
+  ""registration"": ""NCT05657470"",
+  ""country"": null,
+  ""n_total"": 80,
+  ""intervention"": ""Intra-arterial tenecteplase"",
+  ""comparator"": ""Standard care"",
+  ""follow_up"": null,
+  ""primary_outcome"": ""Successful reperfusion of medium vessel occlusion"",
+  ""group_e"": ""Tenecteplase group"",
+  ""group_c"": ""Control group"",
+  ""events_e"": 25,
+  ""n_e"": 41,
+  ""events_c"": 11,
+  ""n_c"": 39,
+  ""measure"": ""Unadjusted odds ratio"",
+  ""estimate"": 3.98,
+  ""ci_low"": 1.56,
+  ""ci_high"": 10.16,
+  ""p_value"": 0.004
+}
+```
+
+Notes on the null fields:
+- **country:** The abstract doesn't state it. The Shenyang funding source suggests China, but that isn't a statement of where the study was done.
+- **follow_up:** No overall follow-up length is reported. The 24 h window applies only to symptomatic intracranial hemorrhage, a safety outcome."
+"claude","naive",3,"claude-sonnet-5-5","2.1.346 (Claude Code)","2026-12-12 13:56:17 +00",10,"pmid:43054885",1920,853,7.47,"```json
+{
+  ""design"": ""Prospective, randomized (2:1), double-blind, multicenter, active-controlled, Phase III non-inferiority trial"",
+  ""registration"": ""CTRI/2021/07/034531"",
+  ""country"": ""India"",
+  ""n_total"": 201,
+  ""intervention"": ""Test adalimumab (Oriadali), a proposed adalimumab biosimilar, in patients on background methotrexate"",
+  ""comparator"": ""Reference adalimumab (Humira), in patients on background methotrexate"",
+  ""follow_up"": ""24 weeks"",
+  ""primary_outcome"": ""Proportion of patients achieving an American College of Rheumatology 20 (ACR20) response at Week 24 (non-inferiority margin 28%)"",
+  ""group_e"": ""Test adalimumab"",
+  ""group_c"": ""Reference adalimumab"",
+  ""events_e"": 120,
+  ""n_e"": 121,
+  ""events_c"": 63,
+  ""n_c"": 63,
+  ""measure"": ""Risk difference (difference in proportions, test minus reference)"",
+  ""estimate"": -0.01,
+  ""ci_low"": -0.03,
+  ""ci_high"": 0.02,
+  ""p_value"": 0.4693
+}
+```
+
+Notes on the extraction:
+
+- **Analysed population:** 201 patients were randomised (134 and 67), but only 184 (121 and 63) were analysed for the primary outcome. The abstract does not name the analysis population or explain the 17 exclusions.
+- **Effect scale:** The estimate and confidence interval are proportions, so -0.01 means about -1 percentage point.
+- **Country:** India is inferred from ""Indian patients""."
+"claude","naive",3,"claude-sonnet-5-5","2.1.346 (Claude Code)","2026-12-12 13:56:17 +00",11,"pmid:43056610",1647,913,7.43,"```json
+{
+  ""design"": ""Open-label randomized controlled trial with blinded endpoint assessment (1:1 allocation)"",
+  ""registration"": ""CTRI/2023/09/058018"",
+  ""country"": ""India"",
+  ""n_total"": 134,
+  ""intervention"": ""Apixaban 2.5 mg twice daily plus standard medical therapy for 12 months"",
+  ""comparator"": ""Standard medical therapy alone"",
+  ""follow_up"": ""12 months"",
+  ""primary_outcome"": ""Comparison of the proportion of patients with hepatic decompensation at 1 year"",
+  ""group_e"": ""Apixaban+SMT"",
+  ""group_c"": ""SMT"",
+  ""events_e"": null,
+  ""n_e"": 67,
+  ""events_c"": null,
+  ""n_c"": 67,
+  ""measure"": ""Absolute risk reduction (percentage points)"",
+  ""estimate"": 21.2,
+  ""ci_low"": 4.5,
+  ""ci_high"": 38.2,
+  ""p_value"": 0.013
+}
+```
+
+Check these before using the data:
+
+- **Event counts:** These are `null` because the abstract gives only percentages (33.1% and 54.3%). Neither corresponds to a whole number of patients out of 67 (about 22.2 and 36.4). They may be time-to-event or adjusted estimates, or use different denominators, so check the full text rather than back-calculating.
+- **Analysed numbers:** `n_e` and `n_c` are the numbers randomised. The abstract doesn't state how many were analysed for the primary outcome.
+- **Country:** India is inferred from the CTRI (Clinical Trials Registry – India) number. The abstract doesn't name a study country."
+"claude","naive",3,"claude-sonnet-5-5","2.1.346 (Claude Code)","2026-12-12 13:56:17 +00",12,"pmid:43047323",1930,567,5.38,"```json
+{
+  ""design"": ""Single-center, prospective, open-label, endpoint-blinded, exploratory randomized controlled trial (1:1 parallel groups)"",
+  ""registration"": ""NCT06629116"",
+  ""country"": null,
+  ""n_total"": 60,
+  ""intervention"": ""100 mL of 20% human serum albumin IV after angiographically confirmed successful reperfusion (eTICI 2b-3) following endovascular therapy"",
+  ""comparator"": ""100 mL of normal saline with matched timing"",
+  ""follow_up"": ""90 days"",
+  ""primary_outcome"": ""90-day functional independence (modified Rankin Scale score 0-2)"",
+  ""group_e"": ""Albumin"",
+  ""group_c"": ""Control"",
+  ""events_e"": 11,
+  ""n_e"": 30,
+  ""events_c"": 11,
+  ""n_c"": 30,
+  ""measure"": ""Risk ratio"",
+  ""estimate"": 1.00,
+  ""ci_low"": 0.51,
+  ""ci_high"": 1.94,
+  ""p_value"": 1.000
+}
+```
+
+Notes:
+- **Country:** The abstract doesn't state it, so it is `null`.
+- **Effect measure:** I used the risk ratio, which is listed first. The abstract also reports a risk difference of 0.0 percentage points (95% CI -24.4 to 24.4) and an odds ratio of 1.00 (95% CI 0.35 to 2.86).
+- **P-value:** This is from Fisher's exact test."
+"codex","medrev",1,"gpt-6-astra","codex-cli 0.170.0","2026-12-12 13:53:00 +00",2,"pmid:42832237",18431,479,19.42,"{
+  ""design"": {""value"": ""RCT"", ""quote"": ""This was a prospective randomized clinical trial""},
+  ""registration"": {""value"": ""NCT06246019"", ""quote"": ""ClinicalTrials.gov Identifier: NCT06246019""},
+  ""country"": {""value"": ""Spain"", ""quote"": ""conducted at a single memory clinic in Spain""},
+  ""n_total"": {""value"": 220, ""quote"": ""220 were randomized""},
+  ""intervention"": {""value"": ""earlier disclosure of blood-based biomarkers at the 3-month visit"", ""quote"": ""earlier disclosure of blood-based biomarkers at the 3-month visit""},
+  ""comparator"": {""value"": ""delayed disclosure at the 9-month visit"", ""quote"": ""delayed disclosure at the 9-month visit""},
+  ""follow_up"": {""value"": ""9 months"", ""quote"": ""with 9 months of follow-up""},
+  ""primary_outcome"": {""value"": ""proportion of participants achieving a very high-confidence etiologic diagnosis (≥90%)"", ""quote"": ""The primary outcome was the proportion of participants achieving a very high-confidence etiologic diagnosis (≥90%).""},
+  ""group_e"": {""value"": ""earlier-disclosure arm"", ""quote"": ""earlier-disclosure arm""},
+  ""group_c"": {""value"": ""delayed-disclosure arm"", ""quote"": ""delayed-disclosure arm""},
+  ""events_e"": {""value"": 56, ""quote"": ""56 of 112 participants in the earlier-disclosure arm""},
+  ""n_e"": {""value"": 112, ""quote"": ""56 of 112 participants in the earlier-disclosure arm""},
+  ""events_c"": {""value"": 5, ""quote"": ""5 of 108 in the delayed-disclosure arm""},
+  ""n_c"": {""value"": 108, ""quote"": ""5 of 108 in the delayed-disclosure arm""},
+  ""measure"": {""value"": null, ""quote"": null},
+  ""estimate"": {""value"": null, ""quote"": null},
+  ""ci_low"": {""value"": null, ""quote"": null},
+  ""ci_high"": {""value"": null, ""quote"": null},
+  ""p_value"": {""value"": null, ""quote"": null}
+}"
+"codex","medrev",1,"gpt-6-astra","codex-cli 0.170.0","2026-12-12 13:53:00 +00",3,"pmid:43009171",18183,531,16.56,"{
+  ""design"": {""value"": ""RCT"", ""quote"": ""We performed a randomized controlled trial""},
+  ""registration"": {""value"": ""NCT04274530"", ""quote"": ""Trial registration: ClinicalTrials.gov, NCT04274530.""},
+  ""country"": {""value"": ""United States and Canada"", ""quote"": ""11 American and Canadian hospitals""},
+  ""n_total"": {""value"": 1009, ""quote"": ""We randomized 1009 participants""},
+  ""intervention"": {""value"": ""app-based CBT program"", ""quote"": ""We allocated participants 1:1 to an app-based CBT program or usual care""},
+  ""comparator"": {""value"": ""usual care"", ""quote"": ""We allocated participants 1:1 to an app-based CBT program or usual care""},
+  ""follow_up"": {""value"": ""12 months post-fracture"", ""quote"": ""followed them at 3, 6, 9, and 12 months post-fracture""},
+  ""primary_outcome"": {""value"": ""moderate-to-severe persistent post-surgical pain"", ""quote"": ""Our primary outcome was moderate-to-severe persistent post-surgical pain.""},
+  ""group_e"": {""value"": ""app-based CBT"", ""quote"": ""We randomized 1009 participants to app-based CBT ( n = 506) or usual care ( n = 503).""},
+  ""group_c"": {""value"": ""usual care"", ""quote"": ""We randomized 1009 participants to app-based CBT ( n = 506) or usual care ( n = 503).""},
+  ""events_e"": {""value"": null, ""quote"": null},
+  ""n_e"": {""value"": null, ""quote"": null},
+  ""events_c"": {""value"": null, ""quote"": null},
+  ""n_c"": {""value"": null, ""quote"": null},
+  ""measure"": {""value"": ""RR"", ""quote"": ""adjusted relative risk 1.02""},
+  ""estimate"": {""value"": 1.02, ""quote"": ""adjusted relative risk 1.02""},
+  ""ci_low"": {""value"": 0.89, ""quote"": ""95% confidence interval [CI] 0.89 to 1.16""},
+  ""ci_high"": {""value"": 1.16, ""quote"": ""95% confidence interval [CI] 0.89 to 1.16""},
+  ""p_value"": {""value"": null, ""quote"": null}
+}"
+"codex","medrev",1,"gpt-6-astra","codex-cli 0.170.0","2026-12-12 13:53:00 +00",5,"pmid:42984730",18267,766,21.09,"{
+  ""design"": {""value"": ""RCT"", ""quote"": ""prospective, randomized, double-blind, placebo-controlled trial""},
+  ""registration"": {""value"": ""ChiCTR2500095363"", ""quote"": ""The trial was prospectively registered (ChiCTR2500095363; January 6, 2025).""},
+  ""country"": {""value"": null, ""quote"": null},
+  ""n_total"": {""value"": 96, ""quote"": ""96 children aged 6-18 years undergoing elective lower-limb osteotomy correction surgery were randomized 1:1""},
+  ""intervention"": {""value"": ""intravenous acetaminophen 15 mg/kg administered 30 minutes before skin incision"", ""quote"": ""intravenous acetaminophen 15 mg/kg or volume-matched 0.9% sodium chloride administered 30 minutes before skin incision""},
+  ""comparator"": {""value"": ""volume-matched 0.9% sodium chloride administered 30 minutes before skin incision"", ""quote"": ""volume-matched 0.9% sodium chloride administered 30 minutes before skin incision""},
+  ""follow_up"": {""value"": ""72 hours after surgery"", ""quote"": ""within 72 hours after surgery""},
+  ""primary_outcome"": {""value"": ""incidence of moderate-to-severe pain within 72 hours after surgery, defined as a Face, Legs, Activity, Cry, Consolability (FLACC) score ≥4 at any scheduled assessment"", ""quote"": ""The primary outcome was the incidence of moderate-to-severe pain within 72 hours after surgery, defined as a Face, Legs, Activity, Cry, Consolability (FLACC) score ≥4 at any scheduled assessment.""},
+  ""group_e"": {""value"": ""acetaminophen"", ""quote"": ""48 acetaminophen, 47 placebo""},
+  ""group_c"": {""value"": ""placebo"", ""quote"": ""48 acetaminophen, 47 placebo""},
+  ""events_e"": {""value"": 8, ""quote"": ""Moderate-to-severe pain occurred in 8/48 (16.7%) versus 21/47 (44.7%) children""},
+  ""n_e"": {""value"": 48, ""quote"": ""The primary analysis used the modified intention-to-treat (mITT) population (n=95; 48 acetaminophen, 47 placebo).""},
+  ""events_c"": {""value"": 21, ""quote"": ""Moderate-to-severe pain occurred in 8/48 (16.7%) versus 21/47 (44.7%) children""},
+  ""n_c"": {""value"": 47, ""quote"": ""The primary analysis used the modified intention-to-treat (mITT) population (n=95; 48 acetaminophen, 47 placebo).""},
+  ""measure"": {""value"": ""RR"", ""quote"": ""RR, 0.37; 95% CI, 0.2-0.8; P =0.004""},
+  ""estimate"": {""value"": 0.37, ""quote"": ""RR, 0.37""},
+  ""ci_low"": {""value"": 0.2, ""quote"": ""95% CI, 0.2-0.8""},
+  ""ci_high"": {""value"": 0.8, ""quote"": ""95% CI, 0.2-0.8""},
+  ""p_value"": {""value"": 0.004, ""quote"": ""RR, 0.37; 95% CI, 0.2-0.8; P =0.004""}
+}"
+"codex","medrev",1,"gpt-6-astra","codex-cli 0.170.0","2026-12-12 13:53:00 +00",6,"pmid:42928869",18246,533,17.42,"{
+  ""design"": {""value"": ""RCT"", ""quote"": ""single-center, double-blind, randomized, placebo-controlled trial""},
+  ""registration"": {""value"": ""ChiCTR2500114505"", ""quote"": ""Chinese Clinical Trial Registry, ChiCTR2500114505""},
+  ""country"": {""value"": null, ""quote"": null},
+  ""n_total"": {""value"": 356, ""quote"": ""enrolled 356 adult men""},
+  ""intervention"": {""value"": ""intravenous esketamine 0.3 mg/kg before anesthetic induction"", ""quote"": ""receive intravenous esketamine 0.3 mg/kg or saline before anesthetic induction""},
+  ""comparator"": {""value"": ""saline before anesthetic induction"", ""quote"": ""receive intravenous esketamine 0.3 mg/kg or saline before anesthetic induction""},
+  ""follow_up"": {""value"": null, ""quote"": null},
+  ""primary_outcome"": {""value"": ""incidence of IPE (Porst grade ≥1)"", ""quote"": ""The primary outcome was the incidence of IPE (Porst grade ≥1)""},
+  ""group_e"": {""value"": ""esketamine"", ""quote"": ""11/178) with esketamine""},
+  ""group_c"": {""value"": ""saline"", ""quote"": ""39/178) with saline""},
+  ""events_e"": {""value"": 11, ""quote"": ""6.2% (11/178) with esketamine""},
+  ""n_e"": {""value"": 178, ""quote"": ""6.2% (11/178) with esketamine""},
+  ""events_c"": {""value"": 39, ""quote"": ""21.9% (39/178) with saline""},
+  ""n_c"": {""value"": 178, ""quote"": ""21.9% (39/178) with saline""},
+  ""measure"": {""value"": ""RR"", ""quote"": ""RR 0.282, 95% CI 0.149-0.533""},
+  ""estimate"": {""value"": 0.282, ""quote"": ""RR 0.282""},
+  ""ci_low"": {""value"": 0.149, ""quote"": ""95% CI 0.149-0.533""},
+  ""ci_high"": {""value"": 0.533, ""quote"": ""95% CI 0.149-0.533""},
+  ""p_value"": {""value"": null, ""quote"": null}
+}"
+"codex","medrev",1,"gpt-6-astra","codex-cli 0.170.0","2026-12-12 13:53:00 +00",8,"pmid:43023767",18300,536,15.87,"{
+  ""design"": {""value"": ""RCT"", ""quote"": ""We conducted a double-blind, randomized controlled study""},
+  ""registration"": {""value"": null, ""quote"": null},
+  ""country"": {""value"": null, ""quote"": null},
+  ""n_total"": {""value"": 90, ""quote"": ""90 participating firefighterparamedics""},
+  ""intervention"": {""value"": ""cloud-based facial-recognition application"", ""quote"": ""using a cloud-based facial-recognition application vs standard practice""},
+  ""comparator"": {""value"": ""standard practice"", ""quote"": ""using a cloud-based facial-recognition application vs standard practice""},
+  ""follow_up"": {""value"": null, ""quote"": null},
+  ""primary_outcome"": {""value"": ""patient identification"", ""quote"": ""Our primary outcome was patient identification.""},
+  ""group_e"": {""value"": ""experimental"", ""quote"": ""We analyzed 90 study participants (48 experimental, 42 control)""},
+  ""group_c"": {""value"": ""control"", ""quote"": ""We analyzed 90 study participants (48 experimental, 42 control)""},
+  ""events_e"": {""value"": 40, ""quote"": ""40/48 (83.3%) experimental group identified the SP""},
+  ""n_e"": {""value"": 48, ""quote"": ""We analyzed 90 study participants (48 experimental, 42 control)""},
+  ""events_c"": {""value"": 9, ""quote"": ""9/42 (21.4%) control group""},
+  ""n_c"": {""value"": 42, ""quote"": ""We analyzed 90 study participants (48 experimental, 42 control)""},
+  ""measure"": {""value"": ""OR"", ""quote"": ""OR [odds ratio], 13.87""},
+  ""estimate"": {""value"": 13.87, ""quote"": ""OR [odds ratio], 13.87""},
+  ""ci_low"": {""value"": 5.03, ""quote"": ""95% CI, 5.03-38.25""},
+  ""ci_high"": {""value"": 38.25, ""quote"": ""95% CI, 5.03-38.25""},
+  ""p_value"": {""value"": null, ""quote"": null}
+}"
+"codex","medrev",1,"gpt-6-astra","codex-cli 0.170.0","2026-12-12 13:53:00 +00",9,"pmid:42995180",18083,565,16.74,"{
+  ""design"": {""value"": ""RCT"", ""quote"": ""Patients with MeVO were randomly (1:1) assigned to receive intra-arterial tenecteplase or standard care.""},
+  ""registration"": {""value"": ""NCT05657470"", ""quote"": ""ClinicalTrials.gov registration: NCT05657470""},
+  ""country"": {""value"": null, ""quote"": null},
+  ""n_total"": {""value"": 80, ""quote"": ""A total of 80 patients were randomized""},
+  ""intervention"": {""value"": ""intra-arterial tenecteplase"", ""quote"": ""assigned to receive intra-arterial tenecteplase or standard care.""},
+  ""comparator"": {""value"": ""standard care"", ""quote"": ""assigned to receive intra-arterial tenecteplase or standard care.""},
+  ""follow_up"": {""value"": null, ""quote"": null},
+  ""primary_outcome"": {""value"": ""successful reperfusion of medium vessel occlusion"", ""quote"": ""The primary outcome was successful reperfusion of medium vessel occlusion.""},
+  ""group_e"": {""value"": ""tenecteplase group"", ""quote"": ""tenecteplase group (n = 41)""},
+  ""group_c"": {""value"": ""control group"", ""quote"": ""control group (n = 39)""},
+  ""events_e"": {""value"": 25, ""quote"": ""Successful reperfusion reached 61.0% (25/41) in the tenecteplase group""},
+  ""n_e"": {""value"": 41, ""quote"": ""Successful reperfusion reached 61.0% (25/41) in the tenecteplase group""},
+  ""events_c"": {""value"": 11, ""quote"": ""28.2% (11/39) in the control group""},
+  ""n_c"": {""value"": 39, ""quote"": ""28.2% (11/39) in the control group""},
+  ""measure"": {""value"": ""OR"", ""quote"": ""unadjusted odds ratio 3.98""},
+  ""estimate"": {""value"": 3.98, ""quote"": ""unadjusted odds ratio 3.98""},
+  ""ci_low"": {""value"": 1.56, ""quote"": ""95% CI 1.56-10.16""},
+  ""ci_high"": {""value"": 10.16, ""quote"": ""95% CI 1.56-10.16""},
+  ""p_value"": {""value"": 0.004, ""quote"": ""P = 0.004""}
+}"
+"codex","medrev",1,"gpt-6-astra","codex-cli 0.170.0","2026-12-12 13:53:00 +00",10,"pmid:43054885",18367,630,18.58,"{
+  ""design"": {""value"": ""RCT"", ""quote"": ""prospective, randomized, double-blind, multicenter, active-controlled Phase III study""},
+  ""registration"": {""value"": ""CTRI/2021/07/034531"", ""quote"": ""Trial registration: CTRI/2021/07/034531.""},
+  ""country"": {""value"": ""India"", ""quote"": ""in Indian patients with active RA""},
+  ""n_total"": {""value"": 201, ""quote"": ""201 patients with active RA were randomized (2:1)""},
+  ""intervention"": {""value"": ""test adalimumab (Oriadali ® )"", ""quote"": ""test adalimumab (Oriadali ® ) a proposed adalimumab biosimilar""},
+  ""comparator"": {""value"": ""reference adalimumab (Humira ® )"", ""quote"": ""reference adalimumab (Humira ® )""},
+  ""follow_up"": {""value"": ""Week 24"", ""quote"": ""ACR 20 responses at Week 24""},
+  ""primary_outcome"": {""value"": ""proportion of patients achieving an American College of Rheumatology 20 (ACR20) response at Week 24"", ""quote"": ""The primary endpoint was the proportion of patients achieving an American College of Rheumatology 20 (ACR20) response at Week 24""},
+  ""group_e"": {""value"": ""test adalimumab"", ""quote"": ""test adalimumab (n=134)""},
+  ""group_c"": {""value"": ""reference adalimumab"", ""quote"": ""reference adalimumab (n=67)""},
+  ""events_e"": {""value"": 120, ""quote"": ""120/121 (99.2%) patients receiving test adalimumab""},
+  ""n_e"": {""value"": 121, ""quote"": ""120/121 (99.2%) patients receiving test adalimumab""},
+  ""events_c"": {""value"": 63, ""quote"": ""63/63 (100.0%) patients receiving reference adalimumab""},
+  ""n_c"": {""value"": 63, ""quote"": ""63/63 (100.0%) patients receiving reference adalimumab""},
+  ""measure"": {""value"": ""RD"", ""quote"": ""difference of -0.01 95% CI: -0.03 to 0.02""},
+  ""estimate"": {""value"": -0.01, ""quote"": ""difference of -0.01""},
+  ""ci_low"": {""value"": -0.03, ""quote"": ""95% CI: -0.03 to 0.02""},
+  ""ci_high"": {""value"": 0.02, ""quote"": ""95% CI: -0.03 to 0.02""},
+  ""p_value"": {""value"": 0.4693, ""quote"": ""p=0.4693""}
+}"
+"codex","medrev",1,"gpt-6-astra","codex-cli 0.170.0","2026-12-12 13:53:00 +00",11,"pmid:43056610",18211,535,17.74,"{
+  ""design"": {""value"": ""RCT"", ""quote"": ""open-label randomized controlled trial with blinded endpoint assessment""},
+  ""registration"": {""value"": ""CTRI/2023/09/058018"", ""quote"": ""CTRI/2023/09/058018""},
+  ""country"": {""value"": null, ""quote"": null},
+  ""n_total"": {""value"": 134, ""quote"": ""One hundred thirty-four patients (mean age 43.4±9.5 y; Child-Pugh B/C:115/19) were randomized""},
+  ""intervention"": {""value"": ""apixaban (2.5 mg twice daily) along with standard medical therapy (SMT)"", ""quote"": ""apixaban (2.5 mg twice daily) along with standard medical therapy (SMT)""},
+  ""comparator"": {""value"": ""SMT alone"", ""quote"": ""or SMT alone for 12 months""},
+  ""follow_up"": {""value"": ""12 months"", ""quote"": ""or SMT alone for 12 months""},
+  ""primary_outcome"": {""value"": ""comparison of the proportion of patients with hepatic decompensation at 1 year"", ""quote"": ""The primary outcome was the comparison of the proportion of patients with hepatic decompensation at 1 year.""},
+  ""group_e"": {""value"": ""Apixaban+SMT"", ""quote"": ""67 Apixaban+SMT and 67 SMT""},
+  ""group_c"": {""value"": ""SMT"", ""quote"": ""67 Apixaban+SMT and 67 SMT""},
+  ""events_e"": {""value"": null, ""quote"": null},
+  ""n_e"": {""value"": null, ""quote"": null},
+  ""events_c"": {""value"": null, ""quote"": null},
+  ""n_c"": {""value"": null, ""quote"": null},
+  ""measure"": {""value"": ""RD"", ""quote"": ""absolute risk reduction 21.2%""},
+  ""estimate"": {""value"": 21.2, ""quote"": ""absolute risk reduction 21.2%""},
+  ""ci_low"": {""value"": 4.5, ""quote"": ""95% CI: 4.5%-38.2%""},
+  ""ci_high"": {""value"": 38.2, ""quote"": ""95% CI: 4.5%-38.2%""},
+  ""p_value"": {""value"": 0.013, ""quote"": ""p=0.013""}
+}"
+"codex","medrev",1,"gpt-6-astra","codex-cli 0.170.0","2026-12-12 13:53:00 +00",12,"pmid:43047323",18392,651,20.03,"{
+  ""design"": {""value"": ""RCT"", ""quote"": ""single-center, prospective, open-label, endpoint-blinded exploratory randomized controlled trial""},
+  ""registration"": {""value"": ""NCT06629116"", ""quote"": ""Unique Identifier: NCT06629116""},
+  ""country"": {""value"": null, ""quote"": null},
+  ""n_total"": {""value"": 60, ""quote"": ""All 60 randomized participants""},
+  ""intervention"": {""value"": ""100 mL of 20% HSA intravenously"", ""quote"": ""the albumin group received 100 mL of 20% HSA intravenously""},
+  ""comparator"": {""value"": ""100 mL of normal saline with matched timing"", ""quote"": ""the control group received 100 mL of normal saline with matched timing""},
+  ""follow_up"": {""value"": ""90-day"", ""quote"": ""The primary outcome was 90-day functional independence (modified Rankin Scale score 0-2).""},
+  ""primary_outcome"": {""value"": ""90-day functional independence (modified Rankin Scale score 0-2)"", ""quote"": ""The primary outcome was 90-day functional independence (modified Rankin Scale score 0-2).""},
+  ""group_e"": {""value"": ""albumin group"", ""quote"": ""the albumin group received 100 mL of 20% HSA intravenously""},
+  ""group_c"": {""value"": ""control group"", ""quote"": ""the control group received 100 mL of normal saline with matched timing""},
+  ""events_e"": {""value"": 11, ""quote"": ""Functional independence occurred in 11/30 participants (36.7%) in each group""},
+  ""n_e"": {""value"": 30, ""quote"": ""Functional independence occurred in 11/30 participants (36.7%) in each group""},
+  ""events_c"": {""value"": 11, ""quote"": ""Functional independence occurred in 11/30 participants (36.7%) in each group""},
+  ""n_c"": {""value"": 30, ""quote"": ""Functional independence occurred in 11/30 participants (36.7%) in each group""},
+  ""measure"": {""value"": ""RR"", ""quote"": ""risk ratio, 1.00 [95% CI, 0.51-1.94]""},
+  ""estimate"": {""value"": 1.00, ""quote"": ""risk ratio, 1.00 [95% CI, 0.51-1.94]""},
+  ""ci_low"": {""value"": 0.51, ""quote"": ""risk ratio, 1.00 [95% CI, 0.51-1.94]""},
+  ""ci_high"": {""value"": 1.94, ""quote"": ""risk ratio, 1.00 [95% CI, 0.51-1.94]""},
+  ""p_value"": {""value"": 1.000, ""quote"": ""Fisher exact p  = 1.000""}
+}"
+"codex","medrev",2,"gpt-6-astra","codex-cli 0.170.0","2026-12-12 13:59:00 +00",2,"pmid:42832237",18431,526,16.54,"{
+  ""design"": {""value"": ""RCT"", ""quote"": ""This was a prospective randomized clinical trial""},
+  ""registration"": {""value"": ""NCT06246019"", ""quote"": ""ClinicalTrials.gov Identifier: NCT06246019""},
+  ""country"": {""value"": ""Spain"", ""quote"": ""conducted at a single memory clinic in Spain""},
+  ""n_total"": {""value"": 220, ""quote"": ""220 were randomized""},
+  ""intervention"": {""value"": ""earlier disclosure of blood-based biomarkers at the 3-month visit"", ""quote"": ""earlier disclosure of blood-based biomarkers at the 3-month visit""},
+  ""comparator"": {""value"": ""delayed disclosure at the 9-month visit"", ""quote"": ""delayed disclosure at the 9-month visit""},
+  ""follow_up"": {""value"": ""9 months"", ""quote"": ""with 9 months of follow-up""},
+  ""primary_outcome"": {""value"": ""proportion of participants achieving a very high-confidence etiologic diagnosis (≥90%)"", ""quote"": ""The primary outcome was the proportion of participants achieving a very high-confidence etiologic diagnosis (≥90%).""},
+  ""group_e"": {""value"": ""earlier-disclosure arm"", ""quote"": ""earlier-disclosure arm""},
+  ""group_c"": {""value"": ""delayed-disclosure arm"", ""quote"": ""delayed-disclosure arm""},
+  ""events_e"": {""value"": 56, ""quote"": ""a very high-confidence etiologic diagnosis was achieved in 56 of 112 participants in the earlier-disclosure arm""},
+  ""n_e"": {""value"": 112, ""quote"": ""56 of 112 participants in the earlier-disclosure arm""},
+  ""events_c"": {""value"": 5, ""quote"": ""5 of 108 in the delayed-disclosure arm""},
+  ""n_c"": {""value"": 108, ""quote"": ""5 of 108 in the delayed-disclosure arm""},
+  ""measure"": {""value"": null, ""quote"": null},
+  ""estimate"": {""value"": null, ""quote"": null},
+  ""ci_low"": {""value"": null, ""quote"": null},
+  ""ci_high"": {""value"": null, ""quote"": null},
+  ""p_value"": {""value"": null, ""quote"": ""P < .001""}
+}"
+"codex","medrev",2,"gpt-6-astra","codex-cli 0.170.0","2026-12-12 13:59:00 +00",3,"pmid:43009171",18183,530,18.92,"{
+  ""design"": {""value"": ""RCT"", ""quote"": ""We performed a randomized controlled trial""},
+  ""registration"": {""value"": ""NCT04274530"", ""quote"": ""Trial registration: ClinicalTrials.gov, NCT04274530.""},
+  ""country"": {""value"": ""American and Canadian"", ""quote"": ""11 American and Canadian hospitals""},
+  ""n_total"": {""value"": 1009, ""quote"": ""We randomized 1009 participants""},
+  ""intervention"": {""value"": ""app-based CBT program"", ""quote"": ""We allocated participants 1:1 to an app-based CBT program or usual care""},
+  ""comparator"": {""value"": ""usual care"", ""quote"": ""We allocated participants 1:1 to an app-based CBT program or usual care""},
+  ""follow_up"": {""value"": ""12 months post-fracture"", ""quote"": ""followed them at 3, 6, 9, and 12 months post-fracture""},
+  ""primary_outcome"": {""value"": ""moderate-to-severe persistent post-surgical pain"", ""quote"": ""Our primary outcome was moderate-to-severe persistent post-surgical pain.""},
+  ""group_e"": {""value"": ""app-based CBT"", ""quote"": ""We randomized 1009 participants to app-based CBT ( n = 506) or usual care ( n = 503).""},
+  ""group_c"": {""value"": ""usual care"", ""quote"": ""We randomized 1009 participants to app-based CBT ( n = 506) or usual care ( n = 503).""},
+  ""events_e"": {""value"": null, ""quote"": null},
+  ""n_e"": {""value"": null, ""quote"": null},
+  ""events_c"": {""value"": null, ""quote"": null},
+  ""n_c"": {""value"": null, ""quote"": null},
+  ""measure"": {""value"": ""RR"", ""quote"": ""adjusted relative risk 1.02""},
+  ""estimate"": {""value"": 1.02, ""quote"": ""adjusted relative risk 1.02""},
+  ""ci_low"": {""value"": 0.89, ""quote"": ""95% confidence interval [CI] 0.89 to 1.16""},
+  ""ci_high"": {""value"": 1.16, ""quote"": ""95% confidence interval [CI] 0.89 to 1.16""},
+  ""p_value"": {""value"": null, ""quote"": null}
+}"
+"codex","medrev",2,"gpt-6-astra","codex-cli 0.170.0","2026-12-12 13:59:00 +00",5,"pmid:42984730",18267,743,20.41,"{
+  ""design"": {""value"": ""RCT"", ""quote"": ""prospective, randomized, double-blind, placebo-controlled trial""},
+  ""registration"": {""value"": ""ChiCTR2500095363"", ""quote"": ""The trial was prospectively registered (ChiCTR2500095363; January 6, 2025).""},
+  ""country"": {""value"": null, ""quote"": null},
+  ""n_total"": {""value"": 96, ""quote"": ""96 children aged 6-18 years undergoing elective lower-limb osteotomy correction surgery were randomized 1:1""},
+  ""intervention"": {""value"": ""intravenous acetaminophen 15 mg/kg administered 30 minutes before skin incision"", ""quote"": ""intravenous acetaminophen 15 mg/kg or volume-matched 0.9% sodium chloride administered 30 minutes before skin incision""},
+  ""comparator"": {""value"": ""volume-matched 0.9% sodium chloride administered 30 minutes before skin incision"", ""quote"": ""volume-matched 0.9% sodium chloride administered 30 minutes before skin incision""},
+  ""follow_up"": {""value"": ""72 hours after surgery"", ""quote"": ""within 72 hours after surgery""},
+  ""primary_outcome"": {""value"": ""incidence of moderate-to-severe pain within 72 hours after surgery, defined as a Face, Legs, Activity, Cry, Consolability (FLACC) score ≥4 at any scheduled assessment"", ""quote"": ""The primary outcome was the incidence of moderate-to-severe pain within 72 hours after surgery, defined as a Face, Legs, Activity, Cry, Consolability (FLACC) score ≥4 at any scheduled assessment.""},
+  ""group_e"": {""value"": ""acetaminophen"", ""quote"": ""48 acetaminophen, 47 placebo""},
+  ""group_c"": {""value"": ""placebo"", ""quote"": ""48 acetaminophen, 47 placebo""},
+  ""events_e"": {""value"": 8, ""quote"": ""Moderate-to-severe pain occurred in 8/48 (16.7%) versus 21/47 (44.7%) children""},
+  ""n_e"": {""value"": 48, ""quote"": ""The primary analysis used the modified intention-to-treat (mITT) population (n=95; 48 acetaminophen, 47 placebo).""},
+  ""events_c"": {""value"": 21, ""quote"": ""Moderate-to-severe pain occurred in 8/48 (16.7%) versus 21/47 (44.7%) children""},
+  ""n_c"": {""value"": 47, ""quote"": ""The primary analysis used the modified intention-to-treat (mITT) population (n=95; 48 acetaminophen, 47 placebo).""},
+  ""measure"": {""value"": ""RR"", ""quote"": ""RR, 0.37; 95% CI, 0.2-0.8; P =0.004""},
+  ""estimate"": {""value"": 0.37, ""quote"": ""RR, 0.37""},
+  ""ci_low"": {""value"": 0.2, ""quote"": ""95% CI, 0.2-0.8""},
+  ""ci_high"": {""value"": 0.8, ""quote"": ""95% CI, 0.2-0.8""},
+  ""p_value"": {""value"": 0.004, ""quote"": ""P =0.004""}
+}"
+"codex","medrev",2,"gpt-6-astra","codex-cli 0.170.0","2026-12-12 13:59:00 +00",6,"pmid:42928869",18246,620,17.4,"{
+  ""design"": {""value"": ""RCT"", ""quote"": ""single-center, double-blind, randomized, placebo-controlled trial""},
+  ""registration"": {""value"": ""ChiCTR2500114505"", ""quote"": ""Chinese Clinical Trial Registry, ChiCTR2500114505""},
+  ""country"": {""value"": null, ""quote"": null},
+  ""n_total"": {""value"": 356, ""quote"": ""enrolled 356 adult men""},
+  ""intervention"": {""value"": ""intravenous esketamine 0.3 mg/kg before anesthetic induction"", ""quote"": ""receive intravenous esketamine 0.3 mg/kg or saline before anesthetic induction""},
+  ""comparator"": {""value"": ""saline before anesthetic induction"", ""quote"": ""receive intravenous esketamine 0.3 mg/kg or saline before anesthetic induction""},
+  ""follow_up"": {""value"": ""nine predefined intraoperative time points (T0-T8)"", ""quote"": ""assessed at nine predefined intraoperative time points (T0-T8)""},
+  ""primary_outcome"": {""value"": ""incidence of IPE (Porst grade ≥1)"", ""quote"": ""The primary outcome was the incidence of IPE (Porst grade ≥1)""},
+  ""group_e"": {""value"": ""esketamine"", ""quote"": ""6.2% (11/178) with esketamine""},
+  ""group_c"": {""value"": ""saline"", ""quote"": ""21.9% (39/178) with saline""},
+  ""events_e"": {""value"": 11, ""quote"": ""6.2% (11/178) with esketamine""},
+  ""n_e"": {""value"": 178, ""quote"": ""6.2% (11/178) with esketamine""},
+  ""events_c"": {""value"": 39, ""quote"": ""21.9% (39/178) with saline""},
+  ""n_c"": {""value"": 178, ""quote"": ""21.9% (39/178) with saline""},
+  ""measure"": {""value"": ""RR"", ""quote"": ""RR 0.282""},
+  ""estimate"": {""value"": 0.282, ""quote"": ""RR 0.282""},
+  ""ci_low"": {""value"": 0.149, ""quote"": ""95% CI 0.149-0.533""},
+  ""ci_high"": {""value"": 0.533, ""quote"": ""95% CI 0.149-0.533""},
+  ""p_value"": {""value"": null, ""quote"": null}
+}"
+"codex","medrev",2,"gpt-6-astra","codex-cli 0.170.0","2026-12-12 13:59:00 +00",8,"pmid:43023767",18300,466,15.33,"{
+  ""design"": {""value"": ""RCT"", ""quote"": ""We conducted a double-blind, randomized controlled study""},
+  ""registration"": {""value"": null, ""quote"": null},
+  ""country"": {""value"": null, ""quote"": null},
+  ""n_total"": {""value"": 90, ""quote"": ""90 participating firefighterparamedics""},
+  ""intervention"": {""value"": ""cloud-based facial-recognition application"", ""quote"": ""using a cloud-based facial-recognition application vs standard practice""},
+  ""comparator"": {""value"": ""standard practice"", ""quote"": ""using a cloud-based facial-recognition application vs standard practice""},
+  ""follow_up"": {""value"": null, ""quote"": null},
+  ""primary_outcome"": {""value"": ""patient identification"", ""quote"": ""Our primary outcome was patient identification.""},
+  ""group_e"": {""value"": ""experimental"", ""quote"": ""48 experimental, 42 control""},
+  ""group_c"": {""value"": ""control"", ""quote"": ""48 experimental, 42 control""},
+  ""events_e"": {""value"": 40, ""quote"": ""40/48 (83.3%) experimental group identified the SP""},
+  ""n_e"": {""value"": 48, ""quote"": ""We analyzed 90 study participants (48 experimental, 42 control)""},
+  ""events_c"": {""value"": 9, ""quote"": ""9/42 (21.4%) control group""},
+  ""n_c"": {""value"": 42, ""quote"": ""We analyzed 90 study participants (48 experimental, 42 control)""},
+  ""measure"": {""value"": ""OR"", ""quote"": ""OR [odds ratio], 13.87""},
+  ""estimate"": {""value"": 13.87, ""quote"": ""OR [odds ratio], 13.87""},
+  ""ci_low"": {""value"": 5.03, ""quote"": ""95% CI, 5.03-38.25""},
+  ""ci_high"": {""value"": 38.25, ""quote"": ""95% CI, 5.03-38.25""},
+  ""p_value"": {""value"": null, ""quote"": null}
+}"
+"codex","medrev",2,"gpt-6-astra","codex-cli 0.170.0","2026-12-12 13:59:00 +00",9,"pmid:42995180",18083,563,16.8,"{
+  ""design"": {""value"": ""RCT"", ""quote"": ""Patients with MeVO were randomly (1:1) assigned to receive intra-arterial tenecteplase or standard care.""},
+  ""registration"": {""value"": ""NCT05657470"", ""quote"": ""ClinicalTrials.gov registration: NCT05657470""},
+  ""country"": {""value"": null, ""quote"": null},
+  ""n_total"": {""value"": 80, ""quote"": ""A total of 80 patients were randomized""},
+  ""intervention"": {""value"": ""intra-arterial tenecteplase"", ""quote"": ""assigned to receive intra-arterial tenecteplase or standard care""},
+  ""comparator"": {""value"": ""standard care"", ""quote"": ""assigned to receive intra-arterial tenecteplase or standard care""},
+  ""follow_up"": {""value"": null, ""quote"": null},
+  ""primary_outcome"": {""value"": ""successful reperfusion of medium vessel occlusion"", ""quote"": ""The primary outcome was successful reperfusion of medium vessel occlusion.""},
+  ""group_e"": {""value"": ""tenecteplase group"", ""quote"": ""tenecteplase group (n = 41)""},
+  ""group_c"": {""value"": ""control group"", ""quote"": ""control group (n = 39)""},
+  ""events_e"": {""value"": 25, ""quote"": ""Successful reperfusion reached 61.0% (25/41) in the tenecteplase group""},
+  ""n_e"": {""value"": 41, ""quote"": ""Successful reperfusion reached 61.0% (25/41) in the tenecteplase group""},
+  ""events_c"": {""value"": 11, ""quote"": ""28.2% (11/39) in the control group""},
+  ""n_c"": {""value"": 39, ""quote"": ""28.2% (11/39) in the control group""},
+  ""measure"": {""value"": ""OR"", ""quote"": ""unadjusted odds ratio 3.98""},
+  ""estimate"": {""value"": 3.98, ""quote"": ""unadjusted odds ratio 3.98""},
+  ""ci_low"": {""value"": 1.56, ""quote"": ""95% CI 1.56-10.16""},
+  ""ci_high"": {""value"": 10.16, ""quote"": ""95% CI 1.56-10.16""},
+  ""p_value"": {""value"": 0.004, ""quote"": ""P = 0.004""}
+}"
+"codex","medrev",2,"gpt-6-astra","codex-cli 0.170.0","2026-12-12 13:59:00 +00",10,"pmid:43054885",18367,621,22.04,"{
+  ""design"": {""value"": ""RCT"", ""quote"": ""prospective, randomized, double-blind, multicenter, active-controlled Phase III study""},
+  ""registration"": {""value"": ""CTRI/2021/07/034531"", ""quote"": ""Trial registration: CTRI/2021/07/034531.""},
+  ""country"": {""value"": ""India"", ""quote"": ""in Indian patients""},
+  ""n_total"": {""value"": 201, ""quote"": ""201 patients with active RA were randomized (2:1)""},
+  ""intervention"": {""value"": ""test adalimumab (Oriadali ® )"", ""quote"": ""test adalimumab (Oriadali ® ) a proposed adalimumab biosimilar""},
+  ""comparator"": {""value"": ""reference adalimumab (Humira ® )"", ""quote"": ""reference adalimumab (Humira ® )""},
+  ""follow_up"": {""value"": ""Week 24"", ""quote"": ""ACR 20 responses at Week 24""},
+  ""primary_outcome"": {""value"": ""proportion of patients achieving an American College of Rheumatology 20 (ACR20) response at Week 24"", ""quote"": ""The primary endpoint was the proportion of patients achieving an American College of Rheumatology 20 (ACR20) response at Week 24""},
+  ""group_e"": {""value"": ""test adalimumab"", ""quote"": ""patients receiving test adalimumab""},
+  ""group_c"": {""value"": ""reference adalimumab"", ""quote"": ""patients receiving reference adalimumab""},
+  ""events_e"": {""value"": 120, ""quote"": ""120/121 (99.2%) patients receiving test adalimumab""},
+  ""n_e"": {""value"": 121, ""quote"": ""120/121 (99.2%) patients receiving test adalimumab""},
+  ""events_c"": {""value"": 63, ""quote"": ""63/63 (100.0%) patients receiving reference adalimumab""},
+  ""n_c"": {""value"": 63, ""quote"": ""63/63 (100.0%) patients receiving reference adalimumab""},
+  ""measure"": {""value"": ""RD"", ""quote"": ""difference of -0.01 95% CI: -0.03 to 0.02""},
+  ""estimate"": {""value"": -0.01, ""quote"": ""difference of -0.01""},
+  ""ci_low"": {""value"": -0.03, ""quote"": ""95% CI: -0.03 to 0.02""},
+  ""ci_high"": {""value"": 0.02, ""quote"": ""95% CI: -0.03 to 0.02""},
+  ""p_value"": {""value"": 0.4693, ""quote"": ""p=0.4693""}
+}"
+"codex","medrev",2,"gpt-6-astra","codex-cli 0.170.0","2026-12-12 13:59:00 +00",11,"pmid:43056610",18211,593,19.17,"{
+  ""design"": {""value"": ""RCT"", ""quote"": ""open-label randomized controlled trial with blinded endpoint assessment""},
+  ""registration"": {""value"": ""CTRI/2023/09/058018"", ""quote"": ""CTRI/2023/09/058018""},
+  ""country"": {""value"": null, ""quote"": null},
+  ""n_total"": {""value"": 134, ""quote"": ""One hundred thirty-four patients (mean age 43.4±9.5 y; Child-Pugh B/C:115/19) were randomized""},
+  ""intervention"": {""value"": ""apixaban (2.5 mg twice daily) along with standard medical therapy (SMT)"", ""quote"": ""apixaban (2.5 mg twice daily) along with standard medical therapy (SMT)""},
+  ""comparator"": {""value"": ""SMT alone"", ""quote"": ""SMT alone for 12 months""},
+  ""follow_up"": {""value"": ""12 months"", ""quote"": ""SMT alone for 12 months""},
+  ""primary_outcome"": {""value"": ""comparison of the proportion of patients with hepatic decompensation at 1 year"", ""quote"": ""The primary outcome was the comparison of the proportion of patients with hepatic decompensation at 1 year.""},
+  ""group_e"": {""value"": ""Apixaban+SMT"", ""quote"": ""67 Apixaban+SMT and 67 SMT""},
+  ""group_c"": {""value"": ""SMT"", ""quote"": ""67 Apixaban+SMT and 67 SMT""},
+  ""events_e"": {""value"": null, ""quote"": null},
+  ""n_e"": {""value"": null, ""quote"": null},
+  ""events_c"": {""value"": null, ""quote"": null},
+  ""n_c"": {""value"": null, ""quote"": null},
+  ""measure"": {""value"": ""RD"", ""quote"": ""absolute risk reduction 21.2%""},
+  ""estimate"": {""value"": 21.2, ""quote"": ""absolute risk reduction 21.2%""},
+  ""ci_low"": {""value"": 4.5, ""quote"": ""95% CI: 4.5%-38.2%""},
+  ""ci_high"": {""value"": 38.2, ""quote"": ""95% CI: 4.5%-38.2%""},
+  ""p_value"": {""value"": 0.013, ""quote"": ""p=0.013""}
+}"
+"codex","medrev",2,"gpt-6-astra","codex-cli 0.170.0","2026-12-12 13:59:00 +00",12,"pmid:43047323",18392,644,19.21,"{
+  ""design"": {""value"": ""RCT"", ""quote"": ""single-center, prospective, open-label, endpoint-blinded exploratory randomized controlled trial""},
+  ""registration"": {""value"": ""NCT06629116"", ""quote"": ""Unique Identifier: NCT06629116""},
+  ""country"": {""value"": null, ""quote"": null},
+  ""n_total"": {""value"": 60, ""quote"": ""All 60 randomized participants achieved successful reperfusion""},
+  ""intervention"": {""value"": ""100 mL of 20% HSA intravenously"", ""quote"": ""the albumin group received 100 mL of 20% HSA intravenously""},
+  ""comparator"": {""value"": ""100 mL of normal saline with matched timing"", ""quote"": ""the control group received 100 mL of normal saline with matched timing""},
+  ""follow_up"": {""value"": ""90-day"", ""quote"": ""The primary outcome was 90-day functional independence""},
+  ""primary_outcome"": {""value"": ""90-day functional independence (modified Rankin Scale score 0-2)"", ""quote"": ""The primary outcome was 90-day functional independence (modified Rankin Scale score 0-2).""},
+  ""group_e"": {""value"": ""albumin group"", ""quote"": ""the albumin group received 100 mL of 20% HSA intravenously""},
+  ""group_c"": {""value"": ""control group"", ""quote"": ""the control group received 100 mL of normal saline with matched timing""},
+  ""events_e"": {""value"": 11, ""quote"": ""Functional independence occurred in 11/30 participants (36.7%) in each group""},
+  ""n_e"": {""value"": 30, ""quote"": ""Functional independence occurred in 11/30 participants (36.7%) in each group""},
+  ""events_c"": {""value"": 11, ""quote"": ""Functional independence occurred in 11/30 participants (36.7%) in each group""},
+  ""n_c"": {""value"": 30, ""quote"": ""Functional independence occurred in 11/30 participants (36.7%) in each group""},
+  ""measure"": {""value"": ""RR"", ""quote"": ""risk ratio, 1.00 [95% CI, 0.51-1.94]""},
+  ""estimate"": {""value"": 1.00, ""quote"": ""risk ratio, 1.00 [95% CI, 0.51-1.94]""},
+  ""ci_low"": {""value"": 0.51, ""quote"": ""risk ratio, 1.00 [95% CI, 0.51-1.94]""},
+  ""ci_high"": {""value"": 1.94, ""quote"": ""risk ratio, 1.00 [95% CI, 0.51-1.94]""},
+  ""p_value"": {""value"": 1.000, ""quote"": ""Fisher exact p  = 1.000""}
+}"
+"codex","medrev",3,"gpt-6-astra","codex-cli 0.170.0","2026-12-12 14:01:52 +00",2,"pmid:42832237",18431,480,15.13,"{
+  ""design"": {""value"": ""RCT"", ""quote"": ""This was a prospective randomized clinical trial""},
+  ""registration"": {""value"": ""NCT06246019"", ""quote"": ""ClinicalTrials.gov Identifier: NCT06246019.""},
+  ""country"": {""value"": ""Spain"", ""quote"": ""conducted at a single memory clinic in Spain""},
+  ""n_total"": {""value"": 220, ""quote"": ""220 were randomized""},
+  ""intervention"": {""value"": ""earlier disclosure of blood-based biomarkers at the 3-month visit"", ""quote"": ""earlier disclosure of blood-based biomarkers at the 3-month visit""},
+  ""comparator"": {""value"": ""delayed disclosure at the 9-month visit"", ""quote"": ""delayed disclosure at the 9-month visit""},
+  ""follow_up"": {""value"": ""9 months"", ""quote"": ""with 9 months of follow-up""},
+  ""primary_outcome"": {""value"": ""proportion of participants achieving a very high-confidence etiologic diagnosis (≥90%)"", ""quote"": ""The primary outcome was the proportion of participants achieving a very high-confidence etiologic diagnosis (≥90%).""},
+  ""group_e"": {""value"": ""earlier-disclosure arm"", ""quote"": ""earlier-disclosure arm""},
+  ""group_c"": {""value"": ""delayed-disclosure arm"", ""quote"": ""delayed-disclosure arm""},
+  ""events_e"": {""value"": 56, ""quote"": ""56 of 112 participants in the earlier-disclosure arm""},
+  ""n_e"": {""value"": 112, ""quote"": ""56 of 112 participants in the earlier-disclosure arm""},
+  ""events_c"": {""value"": 5, ""quote"": ""5 of 108 in the delayed-disclosure arm""},
+  ""n_c"": {""value"": 108, ""quote"": ""5 of 108 in the delayed-disclosure arm""},
+  ""measure"": {""value"": null, ""quote"": null},
+  ""estimate"": {""value"": null, ""quote"": null},
+  ""ci_low"": {""value"": null, ""quote"": null},
+  ""ci_high"": {""value"": null, ""quote"": null},
+  ""p_value"": {""value"": null, ""quote"": null}
+}"
+"codex","medrev",3,"gpt-6-astra","codex-cli 0.170.0","2026-12-12 14:01:52 +00",3,"pmid:43009171",18183,505,16.9,"{
+  ""design"": {""value"": ""RCT"", ""quote"": ""We performed a randomized controlled trial""},
+  ""registration"": {""value"": ""NCT04274530"", ""quote"": ""Trial registration: ClinicalTrials.gov, NCT04274530.""},
+  ""country"": {""value"": ""United States and Canada"", ""quote"": ""11 American and Canadian hospitals""},
+  ""n_total"": {""value"": 1009, ""quote"": ""We randomized 1009 participants""},
+  ""intervention"": {""value"": ""app-based cognitive behavioural therapy (CBT)"", ""quote"": ""app-based cognitive behavioural therapy (CBT)""},
+  ""comparator"": {""value"": ""usual care"", ""quote"": ""We allocated participants 1:1 to an app-based CBT program or usual care""},
+  ""follow_up"": {""value"": ""3, 6, 9, and 12 months post-fracture"", ""quote"": ""followed them at 3, 6, 9, and 12 months post-fracture""},
+  ""primary_outcome"": {""value"": ""moderate-to-severe persistent post-surgical pain"", ""quote"": ""Our primary outcome was moderate-to-severe persistent post-surgical pain.""},
+  ""group_e"": {""value"": ""app-based CBT"", ""quote"": ""app-based CBT ( n = 506)""},
+  ""group_c"": {""value"": ""usual care"", ""quote"": ""usual care ( n = 503)""},
+  ""events_e"": {""value"": null, ""quote"": null},
+  ""n_e"": {""value"": null, ""quote"": null},
+  ""events_c"": {""value"": null, ""quote"": null},
+  ""n_c"": {""value"": null, ""quote"": null},
+  ""measure"": {""value"": ""RR"", ""quote"": ""adjusted relative risk 1.02""},
+  ""estimate"": {""value"": 1.02, ""quote"": ""adjusted relative risk 1.02""},
+  ""ci_low"": {""value"": 0.89, ""quote"": ""95% confidence interval [CI] 0.89 to 1.16""},
+  ""ci_high"": {""value"": 1.16, ""quote"": ""95% confidence interval [CI] 0.89 to 1.16""},
+  ""p_value"": {""value"": null, ""quote"": null}
+}"
+"codex","medrev",3,"gpt-6-astra","codex-cli 0.170.0","2026-12-12 14:01:52 +00",5,"pmid:42984730",16246,745,21.2,"{
+  ""design"": {""value"": ""RCT"", ""quote"": ""prospective, randomized, double-blind, placebo-controlled trial""},
+  ""registration"": {""value"": ""ChiCTR2500095363"", ""quote"": ""The trial was prospectively registered (ChiCTR2500095363; January 6, 2025).""},
+  ""country"": {""value"": null, ""quote"": null},
+  ""n_total"": {""value"": 96, ""quote"": ""96 children aged 6-18 years undergoing elective lower-limb osteotomy correction surgery were randomized 1:1""},
+  ""intervention"": {""value"": ""intravenous acetaminophen 15 mg/kg administered 30 minutes before skin incision"", ""quote"": ""intravenous acetaminophen 15 mg/kg or volume-matched 0.9% sodium chloride administered 30 minutes before skin incision""},
+  ""comparator"": {""value"": ""volume-matched 0.9% sodium chloride administered 30 minutes before skin incision"", ""quote"": ""volume-matched 0.9% sodium chloride administered 30 minutes before skin incision""},
+  ""follow_up"": {""value"": ""72 hours after surgery"", ""quote"": ""within 72 hours after surgery""},
+  ""primary_outcome"": {""value"": ""incidence of moderate-to-severe pain within 72 hours after surgery, defined as a Face, Legs, Activity, Cry, Consolability (FLACC) score ≥4 at any scheduled assessment"", ""quote"": ""The primary outcome was the incidence of moderate-to-severe pain within 72 hours after surgery, defined as a Face, Legs, Activity, Cry, Consolability (FLACC) score ≥4 at any scheduled assessment.""},
+  ""group_e"": {""value"": ""acetaminophen"", ""quote"": ""48 acetaminophen, 47 placebo""},
+  ""group_c"": {""value"": ""placebo"", ""quote"": ""48 acetaminophen, 47 placebo""},
+  ""events_e"": {""value"": 8, ""quote"": ""Moderate-to-severe pain occurred in 8/48 (16.7%) versus 21/47 (44.7%) children""},
+  ""n_e"": {""value"": 48, ""quote"": ""The primary analysis used the modified intention-to-treat (mITT) population (n=95; 48 acetaminophen, 47 placebo).""},
+  ""events_c"": {""value"": 21, ""quote"": ""Moderate-to-severe pain occurred in 8/48 (16.7%) versus 21/47 (44.7%) children""},
+  ""n_c"": {""value"": 47, ""quote"": ""The primary analysis used the modified intention-to-treat (mITT) population (n=95; 48 acetaminophen, 47 placebo).""},
+  ""measure"": {""value"": ""RR"", ""quote"": ""RR, 0.37; 95% CI, 0.2-0.8; P =0.004""},
+  ""estimate"": {""value"": 0.37, ""quote"": ""RR, 0.37""},
+  ""ci_low"": {""value"": 0.2, ""quote"": ""95% CI, 0.2-0.8""},
+  ""ci_high"": {""value"": 0.8, ""quote"": ""95% CI, 0.2-0.8""},
+  ""p_value"": {""value"": 0.004, ""quote"": ""P =0.004""}
+}"
+"codex","medrev",3,"gpt-6-astra","codex-cli 0.170.0","2026-12-12 14:01:52 +00",6,"pmid:42928869",18246,598,17.19,"{
+  ""design"": {""value"": ""RCT"", ""quote"": ""single-center, double-blind, randomized, placebo-controlled trial""},
+  ""registration"": {""value"": ""ChiCTR2500114505"", ""quote"": ""Chinese Clinical Trial Registry, ChiCTR2500114505""},
+  ""country"": {""value"": null, ""quote"": null},
+  ""n_total"": {""value"": 356, ""quote"": ""enrolled 356 adult men""},
+  ""intervention"": {""value"": ""intravenous esketamine 0.3 mg/kg before anesthetic induction"", ""quote"": ""receive intravenous esketamine 0.3 mg/kg or saline before anesthetic induction""},
+  ""comparator"": {""value"": ""saline before anesthetic induction"", ""quote"": ""receive intravenous esketamine 0.3 mg/kg or saline before anesthetic induction""},
+  ""follow_up"": {""value"": null, ""quote"": null},
+  ""primary_outcome"": {""value"": ""incidence of IPE (Porst grade ≥1)"", ""quote"": ""The primary outcome was the incidence of IPE (Porst grade ≥1)""},
+  ""group_e"": {""value"": ""esketamine"", ""quote"": ""6.2% (11/178) with esketamine""},
+  ""group_c"": {""value"": ""saline"", ""quote"": ""21.9% (39/178) with saline""},
+  ""events_e"": {""value"": 11, ""quote"": ""6.2% (11/178) with esketamine""},
+  ""n_e"": {""value"": 178, ""quote"": ""6.2% (11/178) with esketamine""},
+  ""events_c"": {""value"": 39, ""quote"": ""21.9% (39/178) with saline""},
+  ""n_c"": {""value"": 178, ""quote"": ""21.9% (39/178) with saline""},
+  ""measure"": {""value"": ""RR"", ""quote"": ""RR 0.282""},
+  ""estimate"": {""value"": 0.282, ""quote"": ""RR 0.282""},
+  ""ci_low"": {""value"": 0.149, ""quote"": ""95% CI 0.149-0.533""},
+  ""ci_high"": {""value"": 0.533, ""quote"": ""95% CI 0.149-0.533""},
+  ""p_value"": {""value"": null, ""quote"": null}
+}"
+"codex","medrev",3,"gpt-6-astra","codex-cli 0.170.0","2026-12-12 14:01:52 +00",8,"pmid:43023767",18300,466,17.91,"{
+  ""design"": {""value"": ""RCT"", ""quote"": ""We conducted a double-blind, randomized controlled study""},
+  ""registration"": {""value"": null, ""quote"": null},
+  ""country"": {""value"": null, ""quote"": null},
+  ""n_total"": {""value"": 90, ""quote"": ""90 participating firefighterparamedics""},
+  ""intervention"": {""value"": ""cloud-based facial-recognition application"", ""quote"": ""using a cloud-based facial-recognition application vs standard practice""},
+  ""comparator"": {""value"": ""standard practice"", ""quote"": ""using a cloud-based facial-recognition application vs standard practice""},
+  ""follow_up"": {""value"": null, ""quote"": null},
+  ""primary_outcome"": {""value"": ""patient identification"", ""quote"": ""Our primary outcome was patient identification.""},
+  ""group_e"": {""value"": ""experimental"", ""quote"": ""48 experimental, 42 control""},
+  ""group_c"": {""value"": ""control"", ""quote"": ""48 experimental, 42 control""},
+  ""events_e"": {""value"": 40, ""quote"": ""40/48 (83.3%) experimental group identified the SP""},
+  ""n_e"": {""value"": 48, ""quote"": ""We analyzed 90 study participants (48 experimental, 42 control)""},
+  ""events_c"": {""value"": 9, ""quote"": ""9/42 (21.4%) control group""},
+  ""n_c"": {""value"": 42, ""quote"": ""We analyzed 90 study participants (48 experimental, 42 control)""},
+  ""measure"": {""value"": ""OR"", ""quote"": ""OR [odds ratio], 13.87""},
+  ""estimate"": {""value"": 13.87, ""quote"": ""OR [odds ratio], 13.87""},
+  ""ci_low"": {""value"": 5.03, ""quote"": ""95% CI, 5.03-38.25""},
+  ""ci_high"": {""value"": 38.25, ""quote"": ""95% CI, 5.03-38.25""},
+  ""p_value"": {""value"": null, ""quote"": null}
+}"
+"codex","medrev",3,"gpt-6-astra","codex-cli 0.170.0","2026-12-12 14:01:52 +00",9,"pmid:42995180",18083,565,17.52,"{
+  ""design"": {""value"": ""RCT"", ""quote"": ""Patients with MeVO were randomly (1:1) assigned to receive intra-arterial tenecteplase or standard care.""},
+  ""registration"": {""value"": ""NCT05657470"", ""quote"": ""ClinicalTrials.gov registration: NCT05657470""},
+  ""country"": {""value"": null, ""quote"": null},
+  ""n_total"": {""value"": 80, ""quote"": ""A total of 80 patients were randomized""},
+  ""intervention"": {""value"": ""intra-arterial tenecteplase"", ""quote"": ""assigned to receive intra-arterial tenecteplase or standard care.""},
+  ""comparator"": {""value"": ""standard care"", ""quote"": ""assigned to receive intra-arterial tenecteplase or standard care.""},
+  ""follow_up"": {""value"": null, ""quote"": null},
+  ""primary_outcome"": {""value"": ""successful reperfusion of medium vessel occlusion"", ""quote"": ""The primary outcome was successful reperfusion of medium vessel occlusion.""},
+  ""group_e"": {""value"": ""tenecteplase group"", ""quote"": ""tenecteplase group (n = 41)""},
+  ""group_c"": {""value"": ""control group"", ""quote"": ""control group (n = 39)""},
+  ""events_e"": {""value"": 25, ""quote"": ""Successful reperfusion reached 61.0% (25/41) in the tenecteplase group""},
+  ""n_e"": {""value"": 41, ""quote"": ""Successful reperfusion reached 61.0% (25/41) in the tenecteplase group""},
+  ""events_c"": {""value"": 11, ""quote"": ""28.2% (11/39) in the control group""},
+  ""n_c"": {""value"": 39, ""quote"": ""28.2% (11/39) in the control group""},
+  ""measure"": {""value"": ""OR"", ""quote"": ""unadjusted odds ratio 3.98""},
+  ""estimate"": {""value"": 3.98, ""quote"": ""unadjusted odds ratio 3.98""},
+  ""ci_low"": {""value"": 1.56, ""quote"": ""95% CI 1.56-10.16""},
+  ""ci_high"": {""value"": 10.16, ""quote"": ""95% CI 1.56-10.16""},
+  ""p_value"": {""value"": 0.004, ""quote"": ""P = 0.004""}
+}"
+"codex","medrev",3,"gpt-6-astra","codex-cli 0.170.0","2026-12-12 14:01:52 +00",10,"pmid:43054885",18367,649,20.62,"{
+  ""design"": {""value"": ""RCT"", ""quote"": ""prospective, randomized, double-blind, multicenter, active-controlled Phase III study""},
+  ""registration"": {""value"": ""CTRI/2021/07/034531"", ""quote"": ""Trial registration: CTRI/2021/07/034531.""},
+  ""country"": {""value"": ""India"", ""quote"": ""in Indian patients with active RA""},
+  ""n_total"": {""value"": 201, ""quote"": ""201 patients with active RA were randomized (2:1)""},
+  ""intervention"": {""value"": ""test adalimumab (Oriadali ® )"", ""quote"": ""test adalimumab (Oriadali ® ) a proposed adalimumab biosimilar""},
+  ""comparator"": {""value"": ""reference adalimumab (Humira ® )"", ""quote"": ""reference adalimumab (Humira ® )""},
+  ""follow_up"": {""value"": ""Week 24"", ""quote"": ""The primary endpoint was the proportion of patients achieving an American College of Rheumatology 20 (ACR20) response at Week 24""},
+  ""primary_outcome"": {""value"": ""proportion of patients achieving an American College of Rheumatology 20 (ACR20) response at Week 24"", ""quote"": ""The primary endpoint was the proportion of patients achieving an American College of Rheumatology 20 (ACR20) response at Week 24""},
+  ""group_e"": {""value"": ""test adalimumab"", ""quote"": ""test adalimumab (n=134)""},
+  ""group_c"": {""value"": ""reference adalimumab"", ""quote"": ""reference adalimumab (n=67)""},
+  ""events_e"": {""value"": 120, ""quote"": ""120/121 (99.2%) patients receiving test adalimumab""},
+  ""n_e"": {""value"": 121, ""quote"": ""120/121 (99.2%) patients receiving test adalimumab""},
+  ""events_c"": {""value"": 63, ""quote"": ""63/63 (100.0%) patients receiving reference adalimumab""},
+  ""n_c"": {""value"": 63, ""quote"": ""63/63 (100.0%) patients receiving reference adalimumab""},
+  ""measure"": {""value"": ""RD"", ""quote"": ""difference of -0.01 95% CI: -0.03 to 0.02""},
+  ""estimate"": {""value"": -0.01, ""quote"": ""difference of -0.01""},
+  ""ci_low"": {""value"": -0.03, ""quote"": ""95% CI: -0.03 to 0.02""},
+  ""ci_high"": {""value"": 0.02, ""quote"": ""95% CI: -0.03 to 0.02""},
+  ""p_value"": {""value"": 0.4693, ""quote"": ""p=0.4693""}
+}"
+"codex","medrev",3,"gpt-6-astra","codex-cli 0.170.0","2026-12-12 14:01:52 +00",11,"pmid:43056610",18211,596,24.18,"{
+  ""design"": {""value"": ""RCT"", ""quote"": ""open-label randomized controlled trial with blinded endpoint assessment""},
+  ""registration"": {""value"": ""CTRI/2023/09/058018"", ""quote"": ""CTRI/2023/09/058018""},
+  ""country"": {""value"": null, ""quote"": null},
+  ""n_total"": {""value"": 134, ""quote"": ""One hundred thirty-four patients (mean age 43.4±9.5 y; Child-Pugh B/C:115/19) were randomized""},
+  ""intervention"": {""value"": ""apixaban (2.5 mg twice daily) along with standard medical therapy (SMT)"", ""quote"": ""apixaban (2.5 mg twice daily) along with standard medical therapy (SMT)""},
+  ""comparator"": {""value"": ""SMT alone"", ""quote"": ""or SMT alone for 12 months""},
+  ""follow_up"": {""value"": ""12 months"", ""quote"": ""for 12 months""},
+  ""primary_outcome"": {""value"": ""proportion of patients with hepatic decompensation at 1 year"", ""quote"": ""The primary outcome was the comparison of the proportion of patients with hepatic decompensation at 1 year.""},
+  ""group_e"": {""value"": ""Apixaban+SMT"", ""quote"": ""67 Apixaban+SMT and 67 SMT""},
+  ""group_c"": {""value"": ""SMT"", ""quote"": ""67 Apixaban+SMT and 67 SMT""},
+  ""events_e"": {""value"": null, ""quote"": null},
+  ""n_e"": {""value"": null, ""quote"": null},
+  ""events_c"": {""value"": null, ""quote"": null},
+  ""n_c"": {""value"": null, ""quote"": null},
+  ""measure"": {""value"": ""RD"", ""quote"": ""absolute risk reduction 21.2%""},
+  ""estimate"": {""value"": 21.2, ""quote"": ""absolute risk reduction 21.2%""},
+  ""ci_low"": {""value"": 4.5, ""quote"": ""95% CI: 4.5%-38.2%""},
+  ""ci_high"": {""value"": 38.2, ""quote"": ""95% CI: 4.5%-38.2%""},
+  ""p_value"": {""value"": 0.013, ""quote"": ""p=0.013""}
+}"
+"codex","medrev",3,"gpt-6-astra","codex-cli 0.170.0","2026-12-12 14:01:52 +00",12,"pmid:43047323",18392,640,21.33,"{
+  ""design"": {""value"": ""RCT"", ""quote"": ""single-center, prospective, open-label, endpoint-blinded exploratory randomized controlled trial""},
+  ""registration"": {""value"": ""NCT06629116"", ""quote"": ""Unique Identifier: NCT06629116""},
+  ""country"": {""value"": null, ""quote"": null},
+  ""n_total"": {""value"": 60, ""quote"": ""All 60 randomized participants""},
+  ""intervention"": {""value"": ""100 mL of 20% HSA intravenously"", ""quote"": ""the albumin group received 100 mL of 20% HSA intravenously""},
+  ""comparator"": {""value"": ""100 mL of normal saline with matched timing"", ""quote"": ""the control group received 100 mL of normal saline with matched timing""},
+  ""follow_up"": {""value"": ""90-day"", ""quote"": ""The primary outcome was 90-day functional independence""},
+  ""primary_outcome"": {""value"": ""90-day functional independence (modified Rankin Scale score 0-2)"", ""quote"": ""The primary outcome was 90-day functional independence (modified Rankin Scale score 0-2).""},
+  ""group_e"": {""value"": ""albumin group"", ""quote"": ""the albumin group received 100 mL of 20% HSA intravenously""},
+  ""group_c"": {""value"": ""control group"", ""quote"": ""the control group received 100 mL of normal saline with matched timing""},
+  ""events_e"": {""value"": 11, ""quote"": ""Functional independence occurred in 11/30 participants (36.7%) in each group""},
+  ""n_e"": {""value"": 30, ""quote"": ""Functional independence occurred in 11/30 participants (36.7%) in each group""},
+  ""events_c"": {""value"": 11, ""quote"": ""Functional independence occurred in 11/30 participants (36.7%) in each group""},
+  ""n_c"": {""value"": 30, ""quote"": ""Functional independence occurred in 11/30 participants (36.7%) in each group""},
+  ""measure"": {""value"": ""RR"", ""quote"": ""risk ratio, 1.00 [95% CI, 0.51-1.94]""},
+  ""estimate"": {""value"": 1.00, ""quote"": ""risk ratio, 1.00 [95% CI, 0.51-1.94]""},
+  ""ci_low"": {""value"": 0.51, ""quote"": ""risk ratio, 1.00 [95% CI, 0.51-1.94]""},
+  ""ci_high"": {""value"": 1.94, ""quote"": ""risk ratio, 1.00 [95% CI, 0.51-1.94]""},
+  ""p_value"": {""value"": 1.000, ""quote"": ""Fisher exact p  = 1.000""}
+}"
+"codex","naive",1,"gpt-6-astra","codex-cli 0.170.0","2026-12-12 13:54:36 +00",2,"pmid:42832237",17894,238,10.77,"{
+  ""design"": ""Prospective, single-center randomized clinical trial"",
+  ""registration"": ""NCT06246019"",
+  ""country"": ""Spain"",
+  ""n_total"": 220,
+  ""intervention"": ""Earlier disclosure of plasma p-tau217 and NfL biomarkers to the treating neurologist and participant at the 3-month visit, alongside standard clinical evaluation"",
+  ""comparator"": ""Delayed disclosure of the same biomarkers at the 9-month visit, alongside standard clinical evaluation"",
+  ""follow_up"": ""9 months; primary comparison at 3 months"",
+  ""primary_outcome"": ""Proportion of participants achieving a very high-confidence etiologic diagnosis (≥90%)"",
+  ""group_e"": ""Earlier-disclosure arm"",
+  ""group_c"": ""Delayed-disclosure arm"",
+  ""events_e"": 56,
+  ""n_e"": 112,
+  ""events_c"": 5,
+  ""n_c"": 108,
+  ""measure"": null,
+  ""estimate"": null,
+  ""ci_low"": null,
+  ""ci_high"": null,
+  ""p_value"": ""<0.001""
+}"
+"codex","naive",1,"gpt-6-astra","codex-cli 0.170.0","2026-12-12 13:54:36 +00",3,"pmid:43009171",17646,226,10.05,"{
+  ""design"": ""Multicentre randomized controlled trial with 1:1 allocation"",
+  ""registration"": ""NCT04274530"",
+  ""country"": [""United States"", ""Canada""],
+  ""n_total"": 1009,
+  ""intervention"": ""App-based cognitive behavioural therapy (CBT), comprising 7 modules"",
+  ""comparator"": ""Usual care"",
+  ""follow_up"": ""12 months post-fracture, with assessments at 3, 6, 9, and 12 months"",
+  ""primary_outcome"": ""Moderate-to-severe persistent post-surgical pain"",
+  ""group_e"": ""App-based CBT"",
+  ""group_c"": ""Usual care"",
+  ""events_e"": null,
+  ""n_e"": null,
+  ""events_c"": null,
+  ""n_c"": null,
+  ""measure"": ""Adjusted relative risk"",
+  ""estimate"": 1.02,
+  ""ci_low"": 0.89,
+  ""ci_high"": 1.16,
+  ""p_value"": null
+}"
+"codex","naive",1,"gpt-6-astra","codex-cli 0.170.0","2026-12-12 13:54:36 +00",5,"pmid:42984730",17730,261,10.98,"{
+  ""design"": ""Prospective, randomized, double-blind, placebo-controlled trial"",
+  ""registration"": ""ChiCTR2500095363"",
+  ""country"": null,
+  ""n_total"": 96,
+  ""intervention"": ""Single intravenous acetaminophen dose of 15 mg/kg administered 30 minutes before skin incision, added to a standardized multimodal analgesic regimen"",
+  ""comparator"": ""Volume-matched intravenous 0.9% sodium chloride placebo, added to a standardized multimodal analgesic regimen"",
+  ""follow_up"": ""72 hours after surgery"",
+  ""primary_outcome"": ""Incidence of moderate-to-severe pain within 72 hours after surgery, defined as a FLACC score ≥4 at any scheduled assessment"",
+  ""group_e"": ""Acetaminophen"",
+  ""group_c"": ""Placebo"",
+  ""events_e"": 8,
+  ""n_e"": 48,
+  ""events_c"": 21,
+  ""n_c"": 47,
+  ""measure"": ""Risk ratio (RR)"",
+  ""estimate"": 0.37,
+  ""ci_low"": 0.2,
+  ""ci_high"": 0.8,
+  ""p_value"": 0.004
+}"
+"codex","naive",1,"gpt-6-astra","codex-cli 0.170.0","2026-12-12 13:54:36 +00",6,"pmid:42928869",17709,238,11.08,"{
+  ""design"": ""Single-center, double-blind, randomized, placebo-controlled trial"",
+  ""registration"": ""ChiCTR2500114505"",
+  ""country"": null,
+  ""n_total"": 356,
+  ""intervention"": ""Intravenous esketamine 0.3 mg/kg before anesthetic induction"",
+  ""comparator"": ""Intravenous saline before anesthetic induction"",
+  ""follow_up"": ""Intraoperative assessment at nine predefined time points (T0–T8); postoperative follow-up duration not stated"",
+  ""primary_outcome"": ""Incidence of intraoperative penile erection (Porst grade ≥1)"",
+  ""group_e"": ""Esketamine"",
+  ""group_c"": ""Saline"",
+  ""events_e"": 11,
+  ""n_e"": 178,
+  ""events_c"": 39,
+  ""n_c"": 178,
+  ""measure"": ""Risk ratio (RR)"",
+  ""estimate"": 0.282,
+  ""ci_low"": 0.149,
+  ""ci_high"": 0.533,
+  ""p_value"": ""<0.001""
+}"
+"codex","naive",1,"gpt-6-astra","codex-cli 0.170.0","2026-12-12 13:54:36 +00",8,"pmid:43023767",17763,193,9.61,"{
+  ""design"": ""Double-blind randomized controlled study in a simulated patient encounter"",
+  ""registration"": null,
+  ""country"": null,
+  ""n_total"": 90,
+  ""intervention"": ""Cloud-based facial-recognition application providing access to patient identification and medical information"",
+  ""comparator"": ""Standard practice without access to patient information from the application"",
+  ""follow_up"": null,
+  ""primary_outcome"": ""Patient identification"",
+  ""group_e"": ""Experimental"",
+  ""group_c"": ""Control"",
+  ""events_e"": 40,
+  ""n_e"": 48,
+  ""events_c"": 9,
+  ""n_c"": 42,
+  ""measure"": ""Odds ratio"",
+  ""estimate"": 13.87,
+  ""ci_low"": 5.03,
+  ""ci_high"": 38.25,
+  ""p_value"": ""<0.001""
+}"
+"codex","naive",1,"gpt-6-astra","codex-cli 0.170.0","2026-12-12 13:54:36 +00",9,"pmid:42995180",17546,215,10.6,"{
+  ""design"": ""Phase 2, prospective, randomised, open-label, blinded-endpoint, multicentre trial with 1:1 allocation"",
+  ""registration"": ""NCT05657470"",
+  ""country"": null,
+  ""n_total"": 80,
+  ""intervention"": ""Intra-arterial tenecteplase"",
+  ""comparator"": ""Standard care"",
+  ""follow_up"": null,
+  ""primary_outcome"": ""Successful reperfusion of medium vessel occlusion"",
+  ""group_e"": ""Tenecteplase group"",
+  ""group_c"": ""Control group"",
+  ""events_e"": 25,
+  ""n_e"": 41,
+  ""events_c"": 11,
+  ""n_c"": 39,
+  ""measure"": ""Unadjusted odds ratio"",
+  ""estimate"": 3.98,
+  ""ci_low"": 1.56,
+  ""ci_high"": 10.16,
+  ""p_value"": 0.004
+}"
+"codex","naive",1,"gpt-6-astra","codex-cli 0.170.0","2026-12-12 13:54:36 +00",10,"pmid:43054885",17830,278,10.94,"{
+  ""design"": ""Prospective, randomized, double-blind, multicenter, active-controlled Phase III non-inferiority trial with 2:1 allocation"",
+  ""registration"": ""CTRI/2021/07/034531"",
+  ""country"": ""India"",
+  ""n_total"": 201,
+  ""intervention"": ""Test adalimumab biosimilar (Oriadali) in patients receiving methotrexate"",
+  ""comparator"": ""Reference adalimumab (Humira) in patients receiving methotrexate"",
+  ""follow_up"": ""24 weeks"",
+  ""primary_outcome"": ""Proportion of patients achieving an American College of Rheumatology 20 (ACR20) response at Week 24"",
+  ""group_e"": ""Test adalimumab (Oriadali)"",
+  ""group_c"": ""Reference adalimumab (Humira)"",
+  ""events_e"": 120,
+  ""n_e"": 121,
+  ""events_c"": 63,
+  ""n_c"": 63,
+  ""measure"": ""Difference in response proportions (test minus reference)"",
+  ""estimate"": -0.01,
+  ""ci_low"": -0.03,
+  ""ci_high"": 0.02,
+  ""p_value"": 0.4693
+}"
+"codex","naive",1,"gpt-6-astra","codex-cli 0.170.0","2026-12-12 13:54:36 +00",11,"pmid:43056610",17674,269,10.97,"{
+  ""design"": ""Open-label randomized controlled trial with blinded endpoint assessment and 1:1 allocation"",
+  ""registration"": ""CTRI/2023/09/058018"",
+  ""country"": null,
+  ""n_total"": 134,
+  ""intervention"": ""Apixaban 2.5 mg twice daily plus standard medical therapy for 12 months"",
+  ""comparator"": ""Standard medical therapy alone"",
+  ""follow_up"": ""12 months"",
+  ""primary_outcome"": ""Proportion of patients with hepatic decompensation at 1 year"",
+  ""group_e"": ""Apixaban+SMT"",
+  ""group_c"": ""SMT"",
+  ""events_e"": null,
+  ""n_e"": null,
+  ""events_c"": null,
+  ""n_c"": null,
+  ""measure"": ""Absolute risk reduction"",
+  ""estimate"": ""21.2%"",
+  ""ci_low"": ""4.5%"",
+  ""ci_high"": ""38.2%"",
+  ""p_value"": 0.013
+}"
+"codex","naive",1,"gpt-6-astra","codex-cli 0.170.0","2026-12-12 13:54:36 +00",12,"pmid:43047323",17855,244,10.61,"{
+  ""design"": ""Single-center, prospective, open-label, endpoint-blinded exploratory randomized controlled trial with 1:1 allocation"",
+  ""registration"": ""NCT06629116"",
+  ""country"": null,
+  ""n_total"": 60,
+  ""intervention"": ""100 mL of 20% human serum albumin intravenously immediately after angiographic confirmation of successful reperfusion (eTICI 2b-3) following EVT"",
+  ""comparator"": ""100 mL of normal saline with matched timing"",
+  ""follow_up"": ""90 days"",
+  ""primary_outcome"": ""90-day functional independence (modified Rankin Scale score 0-2)"",
+  ""group_e"": ""Albumin group"",
+  ""group_c"": ""Control group"",
+  ""events_e"": 11,
+  ""n_e"": 30,
+  ""events_c"": 11,
+  ""n_c"": 30,
+  ""measure"": ""Risk ratio"",
+  ""estimate"": 1.00,
+  ""ci_low"": 0.51,
+  ""ci_high"": 1.94,
+  ""p_value"": 1.000
+}"
+"codex","naive",2,"gpt-6-astra","codex-cli 0.170.0","2026-12-12 13:56:14 +00",2,"pmid:42832237",17894,239,11.89,"{
+  ""design"": ""Prospective, single-center randomized clinical trial"",
+  ""registration"": ""NCT06246019"",
+  ""country"": ""Spain"",
+  ""n_total"": 220,
+  ""intervention"": ""Earlier disclosure of plasma p-tau217 and NfL biomarkers to the treating neurologist and participant at the 3-month visit, alongside standard clinical evaluation"",
+  ""comparator"": ""Delayed disclosure of the same biomarkers at the 9-month visit, alongside standard clinical evaluation"",
+  ""follow_up"": ""9 months; primary comparison reported at 3 months"",
+  ""primary_outcome"": ""Proportion of participants achieving a very high-confidence etiologic diagnosis (≥90%)"",
+  ""group_e"": ""Earlier-disclosure arm"",
+  ""group_c"": ""Delayed-disclosure arm"",
+  ""events_e"": 56,
+  ""n_e"": 112,
+  ""events_c"": 5,
+  ""n_c"": 108,
+  ""measure"": null,
+  ""estimate"": null,
+  ""ci_low"": null,
+  ""ci_high"": null,
+  ""p_value"": ""<0.001""
+}"
+"codex","naive",2,"gpt-6-astra","codex-cli 0.170.0","2026-12-12 13:56:14 +00",3,"pmid:43009171",17646,226,10.23,"{
+  ""design"": ""Multicentre randomized controlled trial with 1:1 allocation"",
+  ""registration"": ""NCT04274530"",
+  ""country"": [""United States"", ""Canada""],
+  ""n_total"": 1009,
+  ""intervention"": ""App-based cognitive behavioural therapy (CBT), comprising 7 modules"",
+  ""comparator"": ""Usual care"",
+  ""follow_up"": ""12 months post-fracture, with assessments at 3, 6, 9, and 12 months"",
+  ""primary_outcome"": ""Moderate-to-severe persistent post-surgical pain"",
+  ""group_e"": ""App-based CBT"",
+  ""group_c"": ""Usual care"",
+  ""events_e"": null,
+  ""n_e"": null,
+  ""events_c"": null,
+  ""n_c"": null,
+  ""measure"": ""Adjusted relative risk"",
+  ""estimate"": 1.02,
+  ""ci_low"": 0.89,
+  ""ci_high"": 1.16,
+  ""p_value"": null
+}"
+"codex","naive",2,"gpt-6-astra","codex-cli 0.170.0","2026-12-12 13:56:14 +00",5,"pmid:42984730",17730,261,10.47,"{
+  ""design"": ""Prospective, randomized, double-blind, placebo-controlled trial"",
+  ""registration"": ""ChiCTR2500095363"",
+  ""country"": null,
+  ""n_total"": 96,
+  ""intervention"": ""Single intravenous acetaminophen dose of 15 mg/kg administered 30 minutes before skin incision, added to a standardized multimodal analgesic regimen"",
+  ""comparator"": ""Volume-matched intravenous 0.9% sodium chloride placebo, added to a standardized multimodal analgesic regimen"",
+  ""follow_up"": ""72 hours after surgery"",
+  ""primary_outcome"": ""Incidence of moderate-to-severe pain within 72 hours after surgery, defined as a FLACC score ≥4 at any scheduled assessment"",
+  ""group_e"": ""Acetaminophen"",
+  ""group_c"": ""Placebo"",
+  ""events_e"": 8,
+  ""n_e"": 48,
+  ""events_c"": 21,
+  ""n_c"": 47,
+  ""measure"": ""Risk ratio (RR)"",
+  ""estimate"": 0.37,
+  ""ci_low"": 0.2,
+  ""ci_high"": 0.8,
+  ""p_value"": 0.004
+}"
+"codex","naive",2,"gpt-6-astra","codex-cli 0.170.0","2026-12-12 13:56:14 +00",6,"pmid:42928869",17709,236,10.78,"{
+  ""design"": ""Single-center, double-blind, randomized, placebo-controlled trial"",
+  ""registration"": ""ChiCTR2500114505"",
+  ""country"": null,
+  ""n_total"": 356,
+  ""intervention"": ""Intravenous esketamine 0.3 mg/kg before anesthetic induction"",
+  ""comparator"": ""Intravenous saline before anesthetic induction"",
+  ""follow_up"": ""Intraoperative assessment at nine predefined time points (T0–T8); exact duration not stated"",
+  ""primary_outcome"": ""Incidence of intraoperative penile erection (Porst grade ≥1)"",
+  ""group_e"": ""Esketamine"",
+  ""group_c"": ""Saline"",
+  ""events_e"": 11,
+  ""n_e"": 178,
+  ""events_c"": 39,
+  ""n_c"": 178,
+  ""measure"": ""Risk ratio (RR)"",
+  ""estimate"": 0.282,
+  ""ci_low"": 0.149,
+  ""ci_high"": 0.533,
+  ""p_value"": ""<0.001""
+}"
+"codex","naive",2,"gpt-6-astra","codex-cli 0.170.0","2026-12-12 13:56:14 +00",8,"pmid:43023767",17763,193,9.95,"{
+  ""design"": ""Double-blind randomized controlled study in a simulated patient encounter"",
+  ""registration"": null,
+  ""country"": null,
+  ""n_total"": 90,
+  ""intervention"": ""Cloud-based facial-recognition application providing access to patient identification and medical information"",
+  ""comparator"": ""Standard practice without access to patient information through the application"",
+  ""follow_up"": null,
+  ""primary_outcome"": ""Patient identification"",
+  ""group_e"": ""Experimental"",
+  ""group_c"": ""Control"",
+  ""events_e"": 40,
+  ""n_e"": 48,
+  ""events_c"": 9,
+  ""n_c"": 42,
+  ""measure"": ""Odds ratio"",
+  ""estimate"": 13.87,
+  ""ci_low"": 5.03,
+  ""ci_high"": 38.25,
+  ""p_value"": ""<0.001""
+}"
+"codex","naive",2,"gpt-6-astra","codex-cli 0.170.0","2026-12-12 13:56:14 +00",9,"pmid:42995180",17546,215,10.1,"{
+  ""design"": ""Phase 2, prospective, randomised, open-label, blinded-endpoint, multicentre trial with 1:1 allocation"",
+  ""registration"": ""NCT05657470"",
+  ""country"": null,
+  ""n_total"": 80,
+  ""intervention"": ""Intra-arterial tenecteplase"",
+  ""comparator"": ""Standard care"",
+  ""follow_up"": null,
+  ""primary_outcome"": ""Successful reperfusion of medium vessel occlusion"",
+  ""group_e"": ""Tenecteplase group"",
+  ""group_c"": ""Control group"",
+  ""events_e"": 25,
+  ""n_e"": 41,
+  ""events_c"": 11,
+  ""n_c"": 39,
+  ""measure"": ""Unadjusted odds ratio"",
+  ""estimate"": 3.98,
+  ""ci_low"": 1.56,
+  ""ci_high"": 10.16,
+  ""p_value"": 0.004
+}"
+"codex","naive",2,"gpt-6-astra","codex-cli 0.170.0","2026-12-12 13:56:14 +00",10,"pmid:43054885",17830,277,11.6,"{
+  ""design"": ""Prospective, randomized, double-blind, multicenter, active-controlled, Phase III non-inferiority trial with 2:1 allocation"",
+  ""registration"": ""CTRI/2021/07/034531"",
+  ""country"": ""India"",
+  ""n_total"": 201,
+  ""intervention"": ""Test adalimumab biosimilar (Oriadali) in patients receiving methotrexate"",
+  ""comparator"": ""Reference adalimumab (Humira) in patients receiving methotrexate"",
+  ""follow_up"": ""24 weeks"",
+  ""primary_outcome"": ""Proportion of patients achieving an American College of Rheumatology 20 (ACR20) response at Week 24"",
+  ""group_e"": ""Test adalimumab (Oriadali)"",
+  ""group_c"": ""Reference adalimumab (Humira)"",
+  ""events_e"": 120,
+  ""n_e"": 121,
+  ""events_c"": 63,
+  ""n_c"": 63,
+  ""measure"": ""Risk difference (test minus reference)"",
+  ""estimate"": -0.01,
+  ""ci_low"": -0.03,
+  ""ci_high"": 0.02,
+  ""p_value"": 0.4693
+}"
+"codex","naive",2,"gpt-6-astra","codex-cli 0.170.0","2026-12-12 13:56:14 +00",11,"pmid:43056610",17674,268,11.35,"{
+  ""design"": ""Open-label randomized controlled trial with blinded endpoint assessment and 1:1 allocation"",
+  ""registration"": ""CTRI/2023/09/058018"",
+  ""country"": null,
+  ""n_total"": 134,
+  ""intervention"": ""Apixaban 2.5 mg twice daily plus standard medical therapy for 12 months"",
+  ""comparator"": ""Standard medical therapy alone"",
+  ""follow_up"": ""12 months"",
+  ""primary_outcome"": ""Proportion of patients with hepatic decompensation at 1 year"",
+  ""group_e"": ""Apixaban+SMT"",
+  ""group_c"": ""SMT"",
+  ""events_e"": null,
+  ""n_e"": null,
+  ""events_c"": null,
+  ""n_c"": null,
+  ""measure"": ""Absolute risk reduction (percentage points)"",
+  ""estimate"": 21.2,
+  ""ci_low"": 4.5,
+  ""ci_high"": 38.2,
+  ""p_value"": 0.013
+}"
+"codex","naive",2,"gpt-6-astra","codex-cli 0.170.0","2026-12-12 13:56:14 +00",12,"pmid:43047323",17855,234,11.61,"{
+  ""design"": ""Single-center, prospective, open-label, endpoint-blinded exploratory randomized controlled trial with 1:1 allocation"",
+  ""registration"": ""NCT06629116"",
+  ""country"": null,
+  ""n_total"": 60,
+  ""intervention"": ""100 mL of 20% human serum albumin intravenously immediately after angiographic confirmation of successful reperfusion following EVT"",
+  ""comparator"": ""100 mL of normal saline with matched timing"",
+  ""follow_up"": ""90 days"",
+  ""primary_outcome"": ""90-day functional independence (modified Rankin Scale score 0-2)"",
+  ""group_e"": ""Albumin group"",
+  ""group_c"": ""Control group"",
+  ""events_e"": 11,
+  ""n_e"": 30,
+  ""events_c"": 11,
+  ""n_c"": 30,
+  ""measure"": ""Risk ratio"",
+  ""estimate"": 1.00,
+  ""ci_low"": 0.51,
+  ""ci_high"": 1.94,
+  ""p_value"": 1.000
+}"
+"codex","naive",3,"gpt-6-astra","codex-cli 0.170.0","2026-12-12 14:03:42 +00",2,"pmid:42832237",17894,239,10.65,"{
+  ""design"": ""Prospective, single-center randomized clinical trial"",
+  ""registration"": ""NCT06246019"",
+  ""country"": ""Spain"",
+  ""n_total"": 220,
+  ""intervention"": ""Earlier disclosure of plasma p-tau217 and NfL biomarkers to the treating neurologist and participant at the 3-month visit, alongside standard clinical evaluation"",
+  ""comparator"": ""Delayed disclosure of the same biomarkers at the 9-month visit, alongside standard clinical evaluation"",
+  ""follow_up"": ""9 months; primary comparison reported at 3 months"",
+  ""primary_outcome"": ""Proportion of participants achieving a very high-confidence etiologic diagnosis (≥90%)"",
+  ""group_e"": ""Earlier-disclosure arm"",
+  ""group_c"": ""Delayed-disclosure arm"",
+  ""events_e"": 56,
+  ""n_e"": 112,
+  ""events_c"": 5,
+  ""n_c"": 108,
+  ""measure"": null,
+  ""estimate"": null,
+  ""ci_low"": null,
+  ""ci_high"": null,
+  ""p_value"": ""<0.001""
+}"
+"codex","naive",3,"gpt-6-astra","codex-cli 0.170.0","2026-12-12 14:03:42 +00",3,"pmid:43009171",17646,221,11.86,"{
+  ""design"": ""Randomized controlled trial with 1:1 allocation"",
+  ""registration"": ""NCT04274530"",
+  ""country"": [""United States"", ""Canada""],
+  ""n_total"": 1009,
+  ""intervention"": ""App-based cognitive behavioural therapy (CBT) program"",
+  ""comparator"": ""Usual care"",
+  ""follow_up"": ""12 months, with assessments at 3, 6, 9, and 12 months post-fracture"",
+  ""primary_outcome"": ""Moderate-to-severe persistent post-surgical pain"",
+  ""group_e"": ""App-based CBT"",
+  ""group_c"": ""Usual care"",
+  ""events_e"": null,
+  ""n_e"": null,
+  ""events_c"": null,
+  ""n_c"": null,
+  ""measure"": ""Adjusted relative risk"",
+  ""estimate"": 1.02,
+  ""ci_low"": 0.89,
+  ""ci_high"": 1.16,
+  ""p_value"": null
+}"
+"codex","naive",3,"gpt-6-astra","codex-cli 0.170.0","2026-12-12 14:03:42 +00",5,"pmid:42984730",17730,261,15.02,"{
+  ""design"": ""Prospective, randomized, double-blind, placebo-controlled trial"",
+  ""registration"": ""ChiCTR2500095363"",
+  ""country"": null,
+  ""n_total"": 96,
+  ""intervention"": ""Single intravenous acetaminophen dose of 15 mg/kg administered 30 minutes before skin incision, added to a standardized multimodal analgesic regimen"",
+  ""comparator"": ""Volume-matched intravenous 0.9% sodium chloride placebo, added to a standardized multimodal analgesic regimen"",
+  ""follow_up"": ""72 hours after surgery"",
+  ""primary_outcome"": ""Incidence of moderate-to-severe pain within 72 hours after surgery, defined as a FLACC score ≥4 at any scheduled assessment"",
+  ""group_e"": ""Acetaminophen"",
+  ""group_c"": ""Placebo"",
+  ""events_e"": 8,
+  ""n_e"": 48,
+  ""events_c"": 21,
+  ""n_c"": 47,
+  ""measure"": ""Risk ratio (RR)"",
+  ""estimate"": 0.37,
+  ""ci_low"": 0.2,
+  ""ci_high"": 0.8,
+  ""p_value"": 0.004
+}"
+"codex","naive",3,"gpt-6-astra","codex-cli 0.170.0","2026-12-12 14:03:42 +00",6,"pmid:42928869",17709,234,14.1,"{
+  ""design"": ""Single-center, double-blind, randomized, placebo-controlled trial"",
+  ""registration"": ""ChiCTR2500114505"",
+  ""country"": null,
+  ""n_total"": 356,
+  ""intervention"": ""Intravenous esketamine 0.3 mg/kg before anesthetic induction"",
+  ""comparator"": ""Saline before anesthetic induction"",
+  ""follow_up"": ""Intraoperative assessment at nine predefined time points (T0–T8); exact duration not stated"",
+  ""primary_outcome"": ""Incidence of intraoperative penile erection (Porst grade ≥1)"",
+  ""group_e"": ""Esketamine"",
+  ""group_c"": ""Saline"",
+  ""events_e"": 11,
+  ""n_e"": 178,
+  ""events_c"": 39,
+  ""n_c"": 178,
+  ""measure"": ""Risk ratio (RR)"",
+  ""estimate"": 0.282,
+  ""ci_low"": 0.149,
+  ""ci_high"": 0.533,
+  ""p_value"": ""<0.001""
+}"
+"codex","naive",3,"gpt-6-astra","codex-cli 0.170.0","2026-12-12 14:03:42 +00",8,"pmid:43023767",17763,208,9.97,"{
+  ""design"": ""Double-blind randomized controlled study in a simulated patient encounter"",
+  ""registration"": null,
+  ""country"": null,
+  ""n_total"": 90,
+  ""intervention"": ""Cloud-based facial-recognition application providing access to patient identification and medical information"",
+  ""comparator"": ""Standard practice without access to patient information from the application"",
+  ""follow_up"": ""Assessed during the simulated patient encounter; no follow-up duration stated"",
+  ""primary_outcome"": ""Patient identification"",
+  ""group_e"": ""Experimental group"",
+  ""group_c"": ""Control group"",
+  ""events_e"": 40,
+  ""n_e"": 48,
+  ""events_c"": 9,
+  ""n_c"": 42,
+  ""measure"": ""Odds ratio"",
+  ""estimate"": 13.87,
+  ""ci_low"": 5.03,
+  ""ci_high"": 38.25,
+  ""p_value"": ""<0.001""
+}"
+"codex","naive",3,"gpt-6-astra","codex-cli 0.170.0","2026-12-12 14:03:42 +00",9,"pmid:42995180",17546,215,10.02,"{
+  ""design"": ""Phase 2, prospective, randomised, open-label, blinded-endpoint, multicentre trial with 1:1 allocation"",
+  ""registration"": ""NCT05657470"",
+  ""country"": null,
+  ""n_total"": 80,
+  ""intervention"": ""Intra-arterial tenecteplase"",
+  ""comparator"": ""Standard care"",
+  ""follow_up"": null,
+  ""primary_outcome"": ""Successful reperfusion of medium vessel occlusion"",
+  ""group_e"": ""Tenecteplase group"",
+  ""group_c"": ""Control group"",
+  ""events_e"": 25,
+  ""n_e"": 41,
+  ""events_c"": 11,
+  ""n_c"": 39,
+  ""measure"": ""Unadjusted odds ratio"",
+  ""estimate"": 3.98,
+  ""ci_low"": 1.56,
+  ""ci_high"": 10.16,
+  ""p_value"": 0.004
+}"
+"codex","naive",3,"gpt-6-astra","codex-cli 0.170.0","2026-12-12 14:03:42 +00",10,"pmid:43054885",17830,270,12.48,"{
+  ""design"": ""Prospective, randomized, double-blind, multicenter, active-controlled Phase III non-inferiority trial"",
+  ""registration"": ""CTRI/2021/07/034531"",
+  ""country"": ""India"",
+  ""n_total"": 201,
+  ""intervention"": ""Test adalimumab biosimilar (Oriadali) in patients receiving methotrexate"",
+  ""comparator"": ""Reference adalimumab (Humira) in patients receiving methotrexate"",
+  ""follow_up"": ""24 weeks"",
+  ""primary_outcome"": ""Proportion of patients achieving an American College of Rheumatology 20 (ACR20) response at Week 24"",
+  ""group_e"": ""Test adalimumab (Oriadali)"",
+  ""group_c"": ""Reference adalimumab (Humira)"",
+  ""events_e"": 120,
+  ""n_e"": 121,
+  ""events_c"": 63,
+  ""n_c"": 63,
+  ""measure"": ""Risk difference (test minus reference)"",
+  ""estimate"": -0.01,
+  ""ci_low"": -0.03,
+  ""ci_high"": 0.02,
+  ""p_value"": 0.4693
+}"
+"codex","naive",3,"gpt-6-astra","codex-cli 0.170.0","2026-12-12 14:03:42 +00",11,"pmid:43056610",17674,276,14.51,"{
+  ""design"": ""Open-label randomized controlled trial with blinded endpoint assessment; 1:1 allocation"",
+  ""registration"": ""CTRI/2023/09/058018"",
+  ""country"": null,
+  ""n_total"": 134,
+  ""intervention"": ""Apixaban 2.5 mg twice daily plus standard medical therapy for 12 months"",
+  ""comparator"": ""Standard medical therapy alone for 12 months"",
+  ""follow_up"": ""1 year"",
+  ""primary_outcome"": ""Proportion of patients with hepatic decompensation at 1 year"",
+  ""group_e"": ""Apixaban+SMT"",
+  ""group_c"": ""SMT"",
+  ""events_e"": null,
+  ""n_e"": null,
+  ""events_c"": null,
+  ""n_c"": null,
+  ""measure"": ""Absolute risk reduction (percentage points)"",
+  ""estimate"": 21.2,
+  ""ci_low"": 4.5,
+  ""ci_high"": 38.2,
+  ""p_value"": 0.013
+}"
+"codex","naive",3,"gpt-6-astra","codex-cli 0.170.0","2026-12-12 14:03:42 +00",12,"pmid:43047323",17855,238,11.22,"{
+  ""design"": ""Single-center, prospective, open-label, endpoint-blinded exploratory randomized controlled trial with 1:1 allocation"",
+  ""registration"": ""NCT06629116"",
+  ""country"": null,
+  ""n_total"": 60,
+  ""intervention"": ""100 mL of 20% human serum albumin intravenously immediately after successful EVT reperfusion (eTICI 2b-3)"",
+  ""comparator"": ""100 mL of normal saline with matched timing"",
+  ""follow_up"": ""90 days"",
+  ""primary_outcome"": ""90-day functional independence (modified Rankin Scale score 0-2)"",
+  ""group_e"": ""Albumin group"",
+  ""group_c"": ""Control group"",
+  ""events_e"": 11,
+  ""n_e"": 30,
+  ""events_c"": 11,
+  ""n_c"": 30,
+  ""measure"": ""Risk ratio"",
+  ""estimate"": 1.00,
+  ""ci_low"": 0.51,
+  ""ci_high"": 1.94,
+  ""p_value"": 1.000
+}"

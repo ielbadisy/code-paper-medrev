@@ -1,8 +1,8 @@
-# 10-recent-sample.R: trials that cannot have been in the training data of the models.
+# 10-recent-sample.R: trials published after both models were in use, so not in their training data.
 # Same query and pre-filter as 01-sample.R, for records first published from 20 October 2026 on.
-# Both models were already released and in use on 19 October 2026.
+# The same model versions had already been run on 19 October 2026, in the discarded first runs.
 # Output: data/recent-candidates.csv (pre-filtered, randomly ordered records).
-# The first 10 eligible records, by the same criteria, form the sample (data/recent-screening.csv).
+# Fourteen records pass; all were screened with the same criteria and 9 are eligible (data/recent-screening.csv).
 
 library(medrev)
 here <- function(...) file.path(...)  # run from medrev-paper/

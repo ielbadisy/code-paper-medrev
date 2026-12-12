@@ -42,7 +42,7 @@ manual <- data.frame(
   reason = c("'Nine'", "'Two hundred and sixty-two'", "'Two hundred'",
              "'Two hundred twenty-nine'", "'Two of the placebo group'", "'1,225'")
 )
-if (nzchar(SET)) manual <- manual[0, ]
+if (nzchar(SET)) manual <- data.frame(order = 11, field = "n_total", reason = "'One hundred thirty-four'")
 if (!is.null(miss)) {
   miss <- merge(miss, manual, all.x = TRUE)
   cat(sprintf("%d values confirmed by hand (words or separators)\n", sum(!is.na(miss$reason))))

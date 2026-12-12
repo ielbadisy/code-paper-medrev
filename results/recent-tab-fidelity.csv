@@ -1,0 +1,5 @@
+"tool","arm","as_written","null_when_absent","vocab","completeness"
+"claude","medrev",1,1,1,0.955056179775281
+"codex","medrev",1,1,1,0.921348314606742
+"claude","naive",1,1,0.25,0.962546816479401
+"codex","naive",1,1,0,0.955056179775281

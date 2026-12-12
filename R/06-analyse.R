@@ -2,9 +2,11 @@
 # Input:  results/values.csv, results/responses.csv (from 05-score.R), data/gold.csv
 # Output: results/tab-*.csv (one table per metric family)
 
+# SET=recent in the environment runs the same step on the recent trials (10-recent-sample.R).
+SET <- if (Sys.getenv("SET") == "recent") "recent-" else ""
 set.seed(20261211)
-v <- read.csv("results/values.csv"); r <- read.csv("results/responses.csv")
-gold <- read.csv("data/gold.csv")
+v <- read.csv(paste0("results/", SET, "values.csv")); r <- read.csv(paste0("results/", SET, "responses.csv"))
+gold <- read.csv(paste0("data/", SET, "gold.csv"))
 B <- 2000L
 SCORED <- c("registration", "n_total", "events_e", "n_e", "events_c", "n_c",
             "measure", "estimate", "ci_low", "ci_high", "p_value")
@@ -119,5 +121,5 @@ tabs <- list(parse = parse, accuracy = acc, accuracy_field = acc_field, errors =
              trial_exact = trial_exact, diff = diff, esdev = esdev, es_ok = es_ok, verbosity = verb,
              traceability = trace, fidelity = fid, detect = detect, burden = burden,
              agreement = agree, acc_sd = acc_sd, kappa = kap)
-for (n in names(tabs)) write.csv(tabs[[n]], sprintf("results/tab-%s.csv", n),
+for (n in names(tabs)) write.csv(tabs[[n]], sprintf("results/%stab-%s.csv", SET, n),
                                  row.names = n == "errors")
