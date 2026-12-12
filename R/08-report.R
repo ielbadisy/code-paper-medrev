@@ -3,6 +3,8 @@
 # Output: manuscript/figures/{accuracy,errors,fidelity}.pdf, manuscript/tables/{tab-main,tab-valid,tabS1,tabS2}.tex,
 #         manuscript/numbers.tex, results/session-info.txt
 
+for (d in c("figures", "tables")) dir.create(file.path("manuscript", d), recursive = TRUE, showWarnings = FALSE)
+
 TABS <- c("accuracy", "accuracy_field", "trial_exact", "diff", "fidelity", "traceability", "agreement",
           "kappa", "burden", "verbosity")
 x <- setNames(lapply(TABS, function(n) read.csv(sprintf("results/tab-%s.csv", n))), TABS)
