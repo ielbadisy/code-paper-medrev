@@ -56,6 +56,6 @@ folder with `Rscript example/medrev-end-to-end.R`; it needs network access and a
 
 ## Software
 
-R 4.5.1, medrev 0.8.5, metafor 4.8.0, basetable 1.5.1. `results/session-info.txt` lists every
+R 4.5.1, medrev 0.9.0, metafor 4.8.0, basetable 1.5.1. `results/session-info.txt` lists every
 package version. Step 5 re-runs `verify()` with the installed medrev on the stored extractions; the
 model outputs are fixed.
