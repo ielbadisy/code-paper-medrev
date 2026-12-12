@@ -9,6 +9,8 @@
 # Add "smoke" as a third argument for a 2-trial test run.
 # Output: results/runs/<tool>-<arm>-r<rep>.rds (skipped if already present).
 
+# SET=recent in the environment runs the same step on the recent trials (10-recent-sample.R).
+SET <- if (Sys.getenv("SET") == "recent") "recent-" else ""
 suppressMessages(library(medrev))
 source("R/llm.R")
 
@@ -16,11 +18,11 @@ args <- commandArgs(trailingOnly = TRUE)
 tool <- args[[1]]
 reps <- if (length(args) > 1) as.integer(args[[2]]) else 3L
 smoke <- length(args) > 2 && args[[3]] == "smoke"   # 2 trials, scratch output
-outdir <- if (smoke) "results/smoke" else "results/runs"
+outdir <- if (smoke) "results/smoke" else paste0("results/", SET, "runs")
 dir.create(outdir, recursive = TRUE, showWarnings = FALSE)
 
-cand <- read.csv("data/candidates.csv", colClasses = c(pmid = "character"))
-gold <- read.csv("data/gold.csv")
+cand <- read.csv(paste0("data/", SET, "candidates.csv"), colClasses = c(pmid = "character"))
+gold <- read.csv(paste0("data/", SET, "gold.csv"))
 s <- cand[cand$order %in% gold$order, ]
 s <- s[match(gold$order, s$order), ]
 if (smoke) s <- s[1:2, ]
