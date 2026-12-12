@@ -5,14 +5,16 @@
 #         results/issues.csv    verify() issues of the medrev arm (re-run with installed medrev)
 # Metric definitions: protocol section 4.
 
+# SET=recent in the environment runs the same step on the recent trials (10-recent-sample.R).
+SET <- if (Sys.getenv("SET") == "recent") "recent-" else ""
 suppressMessages(library(medrev))
 mr <- function(n) getFromNamespace(n, "medrev")
 parse_form <- mr("mr_parse_form"); json_block <- mr("mr_json_block")
 norm_text <- mr("mr_norm_text"); number_in <- mr("mr_number_in")
 
 source("R/form.R")
-gold <- read.csv("data/gold.csv", colClasses = c(registration = "character"))
-cand <- read.csv("data/candidates.csv", colClasses = c(pmid = "character"))
+gold <- read.csv(paste0("data/", SET, "gold.csv"), colClasses = c(registration = "character"))
+cand <- read.csv(paste0("data/", SET, "candidates.csv"), colClasses = c(pmid = "character"))
 abstract <- setNames(cand$abstract, cand$order)
 
 # verify() is deterministic, so it is re-run here on the stored extractions with
@@ -46,8 +48,8 @@ in_source <- function(v, txt) !is.na(v) && number_in(v, txt)
 eqn <- function(a, b) !is.na(a) && !is.na(b) && abs(a - b) <= 1e-6 * max(1, abs(b))
 
 # ---- collect values ---------------------------------------------------------
-calls <- read.csv("results/calls.csv")
-ext <- read.csv("results/extractions.csv")
+calls <- read.csv(paste0("results/", SET, "calls.csv"))
+ext <- read.csv(paste0("results/", SET, "extractions.csv"))
 new_ins <- mr("new_medrev_insights")
 vals <- list(); resp <- list(); iss <- list()
 for (k in seq_len(nrow(calls))) {
@@ -68,7 +70,9 @@ for (g in split(ext, ext[c("tool", "rep")], drop = TRUE)) {
   iss[[length(iss) + 1]] <- cbind(tool = g$tool[1], rep = g$rep[1], i[, c("order", "field", "check", "severity", "value")])
 }
 v <- do.call(rbind, vals); r <- do.call(rbind, resp)
-issues <- if (length(iss)) do.call(rbind, iss) else data.frame()
+issues <- if (length(iss)) do.call(rbind, iss) else
+  data.frame(tool = character(), rep = integer(), order = integer(), field = character(),
+             check = character(), severity = character(), value = character())
 
 # A value not written in the abstract but computable from it: a total from the
 # two arms, or an event count from a reported percentage and arm size.
@@ -170,7 +174,7 @@ if (!"flagged" %in% names(v)) v$flagged <- NA
 v$flagged[v$arm == "medrev" & is.na(v$flagged)] <- FALSE
 
 v$key <- NULL
-write.csv(v, "results/values.csv", row.names = FALSE)
-write.csv(r, "results/responses.csv", row.names = FALSE)
-write.csv(issues, "results/issues.csv", row.names = FALSE)
+write.csv(v, paste0("results/", SET, "values.csv"), row.names = FALSE)
+write.csv(r, paste0("results/", SET, "responses.csv"), row.names = FALSE)
+write.csv(issues, paste0("results/", SET, "issues.csv"), row.names = FALSE)
 cat(sprintf("%d values, %d responses, %d issues\n", nrow(v), nrow(r), nrow(issues)))

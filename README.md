@@ -28,6 +28,15 @@ Rscript R/05-score.R && Rscript R/06-analyse.R && Rscript R/07-validate.R && Rsc
 | 7 | `07-validate.R` | `data/`, `results/extractions.csv`, `results/issues.csv` | `results/tab-escalc.csv`, `results/tab-seeded.csv`, `results/seeded-errors.csv`, `results/tab-hand.csv` |
 | 8 | `08-report.R` | `results/` | figures, tables, `results/session-info.txt` |
 | 9 | `09-prompts.R` | `data/`, `R/form.R` | `results/prompt-medrev.txt`, `results/prompt-plain.txt` |
+| 10 | `10-recent-sample.R` | Europe PMC (network) | `data/recent-candidates.csv` |
+
+**Recent trials.** Nine trials first published after both models were in use repeat the evaluation on
+text that cannot be in the training data. Steps 2 to 6 run on them with `SET=recent`, and every file
+then starts with `recent-`:
+
+```sh
+SET=recent Rscript R/05-score.R && SET=recent Rscript R/06-analyse.R
+```
 
 Shared code: `R/form.R` (the extraction form of both conditions and the plain prompt), `R/llm.R`
 (model calls through the vendor CLIs, used by step 3 only).
@@ -47,6 +56,8 @@ folder with `Rscript example/medrev-end-to-end.R`; it needs network access and a
 - `data/candidates.csv`: 211 pre-filtered records in random order (seed 20261019), with abstracts.
 - `data/screening.csv`: eligibility decisions on the first 75 records.
 - `data/gold.csv`: reference standard, 30 trials x 11 fields, values as written in the abstract.
+- `data/recent-*.csv`: the same three files for the recent trials (14 candidates, 9 eligible). These
+  reference values were drafted by an AI assistant before any model call.
 - `results/calls.csv`: one row per model call (360): model, CLI version, time of run, tokens,
   seconds and the raw reply.
 - `results/extractions.csv`: medrev condition, the extraction stored by `extract()` for each call

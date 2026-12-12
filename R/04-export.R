@@ -4,7 +4,9 @@
 #         results/extractions.csv  medrev condition: the parsed extraction of each call, as
 #                                  stored by extract() (JSON with a value and a quote per field)
 
-files <- list.files("results/runs", pattern = "\\.rds$", full.names = TRUE)
+# SET=recent in the environment runs the same step on the recent trials (10-recent-sample.R).
+SET <- if (Sys.getenv("SET") == "recent") "recent-" else ""
+files <- list.files(paste0("results/", SET, "runs"), pattern = "\\.rds$", full.names = TRUE)
 runs <- lapply(files, readRDS)
 calls <- do.call(rbind, lapply(runs, function(x) with(x$meta, data.frame(
   tool, arm, rep, model, cli, run_at = at,
@@ -18,5 +20,5 @@ ext <- do.call(rbind, lapply(Filter(function(x) x$meta$arm == "medrev", runs), f
 }))
 o <- with(calls, order(tool, arm, rep, order)); calls <- calls[o, ]
 ext <- ext[with(ext, order(tool, rep, record_id)), ]
-write.csv(calls, "results/calls.csv", row.names = FALSE)
-write.csv(ext, "results/extractions.csv", row.names = FALSE)
+write.csv(calls, paste0("results/", SET, "calls.csv"), row.names = FALSE)
+write.csv(ext, paste0("results/", SET, "extractions.csv"), row.names = FALSE)

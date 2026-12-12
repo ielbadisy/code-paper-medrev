@@ -1,7 +1,9 @@
 # 08-report.R: figures and tables of the manuscript (the two diagrams are drawn in LaTeX).
 # Input:  results/tab-*.csv (06-analyse.R), results/values.csv, results/tab-escalc.csv, results/tab-seeded.csv
-# Output: manuscript/figures/{accuracy,errors,fidelity}.pdf, manuscript/tables/{tab-main,tab-valid,tabS1}.tex,
+# Output: manuscript/figures/{accuracy,errors,fidelity}.pdf, manuscript/tables/{tab-main,tab-valid,tabS1,tabS2}.tex,
 #         manuscript/numbers.tex, results/session-info.txt
+
+for (d in c("figures", "tables")) dir.create(file.path("manuscript", d), recursive = TRUE, showWarnings = FALSE)
 
 TABS <- c("accuracy", "accuracy_field", "trial_exact", "diff", "fidelity", "traceability", "agreement",
           "kappa", "burden", "verbosity")
@@ -210,4 +212,21 @@ def("seedSwapVis", sprintf("%d of %d", sd$eligible.detected[sd$type == "arm_swap
 def("seedSwapAll", sprintf("%d of %d", sd$detected.detected[sd$type == "arm_swap"], sd$detected.n[sd$type == "arm_swap"]))
 def("seedOther", sum(sd$detected.detected[sd$type != "arm_swap"]))
 def("seedOtherN", sum(sd$detected.n[sd$type != "arm_swap"]))
+
+# ---- recent trials (10-recent-sample.R; steps 4 to 6 run with SET=recent) --------------
+rt <- function(n, ...) read.csv(sprintf("results/recent-tab-%s.csv", n), ...)
+ra <- rt("accuracy"); rf <- rt("fidelity"); rd <- rt("diff"); re <- read.csv("results/recent-values.csv")
+rows <- vapply(1:4, function(j) with(CELLS[j, ], {
+  a <- ra[ra$tool == tool & ra$arm == arm, ]; e <- re$error[re$tool == tool & re$arm == arm]
+  def(paste0("recacc", TL[tool], AL[arm]), paste0(pct(a$est), "\\%"))
+  paste(c(claude = "Claude Sonnet 5.5", codex = "GPT-6 Astra")[[tool]], c(medrev = "medrev", naive = "Plain")[[arm]],
+        sprintf("%s (%s--%s)", pct(a$est), pct(a$lo), pct(a$hi)), sum(e %in% "omission"), sum(e %in% "wrong value"),
+        sum(e %in% c("hallucination", "derived value", "value not in source")),
+        pct(get(rf, "vocab", tool, arm)), sep = " & ")
+}), "")
+for (t in names(TL)) with(rd[rd$tool == t, ],
+  def(paste0("recdiff", TL[t]), sprintf("%s percentage points (95\\%% CI %s to %s)", pct(diff), pct(lo), pct(hi))))
+writeLines(c("\\begin{tabular}{llccccc}", "\\toprule",
+             "Model & Condition & Accuracy, \\% (95\\% CI) & Omitted & Wrong & Not in abstract & Standard code, \\% \\\\",
+             "\\midrule", paste(rows, "\\\\"), "\\bottomrule", "\\end{tabular}"), "manuscript/tables/tabS2.tex")
 writeLines(mac, "manuscript/numbers.tex")

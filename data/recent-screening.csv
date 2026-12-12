@@ -1,0 +1,15 @@
+order,decision,reason
+1,exclude,primary outcome continuous
+2,include,
+3,include,
+4,exclude,primary outcome continuous
+5,include,
+6,include,
+7,exclude,primary effect time-to-event (hazard ratio)
+8,include,
+9,include,
+10,include,
+11,include,
+12,include,
+13,exclude,alerts analysed not individuals; no per-arm results for the primary outcome
+14,exclude,three arms

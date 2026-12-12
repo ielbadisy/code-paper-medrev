@@ -1,0 +1,5 @@
+"tool","arm","chars","outside_json","prompt_tokens","output_tokens","seconds","any_outside"
+"claude","medrev",1764,0,2544,988,7,0
+"codex","medrev",1702,0,18267,565,17.91,0
+"claude","naive",1254,464,1807,730,6.28,1
+"codex","naive",734,0,17730,238,10.94,0

@@ -1,0 +1,10 @@
+order,registration,n_total,group_e,group_c,events_e,n_e,events_c,n_c,measure,estimate,ci_low,ci_high,p_value,note,alt_measure,alt_estimate,alt_ci_low,alt_ci_high
+2,NCT06246019,220,earlier disclosure,delayed disclosure,56,112,5,108,,,,,0.001,no effect estimate for the primary outcome; P < .001,,,,
+3,NCT04274530,1009,app-based CBT,usual care,,506,,503,RR,1.02,0.89,1.16,,events given as percentages only; arm sizes are numbers randomised,,,,
+5,ChiCTR2500095363,96,intravenous acetaminophen,placebo,8,48,21,47,RR,0.37,0.2,0.8,0.004,absolute risk reduction also reported without interval,RD,28.0,,
+6,ChiCTR2500114505,356,esketamine,saline,11,178,39,178,RR,0.282,0.149,0.533,0.001,P < 0.001; absolute risk reduction also reported without interval,RD,15.7,,
+8,,90,facial recognition access,standard practice,40,48,9,42,OR,13.87,5.03,38.25,0.001,P < .001,,,,
+9,NCT05657470,80,intra-arterial tenecteplase,standard care,25,41,11,39,OR,3.98,1.56,10.16,0.004,unadjusted odds ratio,,,,
+10,CTRI/2021/07/034531,201,test adalimumab,reference adalimumab,120,121,63,63,RD,-0.01,-0.03,0.02,0.4693,difference in proportions,,,,
+11,CTRI/2023/09/058018,134,apixaban plus standard therapy,standard therapy,,67,,67,RD,21.2,4.5,38.2,0.013,events given as percentages only; absolute risk reduction in percent,,,,
+12,NCT06629116,60,human serum albumin,normal saline,11,30,11,30,RR,1.00,0.51,1.94,1.000,three measures reported,RD,0.0,-24.4,24.4

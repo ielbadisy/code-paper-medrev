@@ -3,9 +3,11 @@
 # Unicode minus/middle dot); registrations are matched as substrings.
 # Output: results/gold-check.csv (one row per gold value not found).
 
+# SET=recent in the environment runs the same step on the recent trials (10-recent-sample.R).
+SET <- if (Sys.getenv("SET") == "recent") "recent-" else ""
 here <- function(...) file.path(...)  # run from medrev-paper/
-cand <- read.csv(here("data", "candidates.csv"))
-gold <- read.csv(here("data", "gold.csv"), colClasses = c(registration = "character"))
+cand <- read.csv(here("data", paste0(SET, "candidates.csv")))
+gold <- read.csv(here("data", paste0(SET, "gold.csv")), colClasses = c(registration = "character"))
 
 norm_text <- function(x) {
   x <- gsub("−|–", "-", x)
@@ -40,12 +42,13 @@ manual <- data.frame(
   reason = c("'Nine'", "'Two hundred and sixty-two'", "'Two hundred'",
              "'Two hundred twenty-nine'", "'Two of the placebo group'", "'1,225'")
 )
+if (nzchar(SET)) manual <- data.frame(order = 11, field = "n_total", reason = "'One hundred thirty-four'")
 if (!is.null(miss)) {
   miss <- merge(miss, manual, all.x = TRUE)
   cat(sprintf("%d values confirmed by hand (words or separators)\n", sum(!is.na(miss$reason))))
   miss <- miss[is.na(miss$reason), c("order", "field", "value")]
 }
 if (is.null(miss)) miss <- data.frame(order = integer(), field = character(), value = numeric())
-write.csv(miss, here("results", "gold-check.csv"), row.names = FALSE)
+write.csv(miss, here("results", paste0(SET, "gold-check.csv")), row.names = FALSE)
 cat(sprintf("%d trials, %d gold values not found verbatim\n", nrow(gold), nrow(miss)))
 print(miss)
